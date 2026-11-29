@@ -1,7 +1,7 @@
-# Parkhu research pack — 2026-11-28
+# Parkhu research pack — 2026-11-29
 
 - **session_date:** 2026-07-24 (trading day: False)
-- **generated_at_ist:** 2026-11-28T18:10:21.414999+05:30
+- **generated_at_ist:** 2026-11-29T06:10:05.796363+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -15,36 +15,37 @@
 ## Funnel
 
 - universe: 3250
-- trend = Bullish: 967
-- price > SMA200: 732
-- price > EMA50: 720
-- ADX14 > 25: 359
-- RSI14 in 40-80: 347
+- trend = Bullish: 965
+- price > SMA200: 730
+- price > EMA50: 718
+- ADX14 > 25: 362
+- RSI14 in 40-80: 350
 - RS > 0 vs NIFTY and sector: 152
 - delivery% >= 40: 86
 - relative_volume >= 1: 18
 - no earnings within 21d: 18
-- event_risk_score <= 1: 17
-- TV rating not Sell: 17
+- event_risk_score <= 1: 18
+- TV rating not Sell: 18
 
-## Survivors (top 17 of 17)
+## Survivors (top 18 of 18)
 
-- **AGIIL** [rejected] score 93.2 — T1 needs more than 22 trading days (~1 month)
+- **AGIIL** [rejected] score 93.8 — T1 needs more than 22 trading days (~1 month)
 - **HINDUNILVR** [rejected] score 90.9 — T1 needs more than 22 trading days (~1 month)
 - **J&KBANK** [rejected] score 88.7 — T1 needs more than 22 trading days (~1 month)
 - **HMVL** [idea] score 87.7 — selected as idea
-- **SUNTECK** [rejected] score 86.4 — T1 needs more than 22 trading days (~1 month)
-- **LODHA** [idea] score 84.8 — selected as idea
+- **SUNTECK** [rejected] score 87.0 — T1 needs more than 22 trading days (~1 month)
+- **LODHA** [idea] score 85.4 — selected as idea
 - **NINSYS** [idea] score 84.4 — selected as idea
 - **AFFLE** [rejected] score 81.8 — T1 needs more than 22 trading days (~1 month)
 - **MOTILALOFS** [watchlist] score 79.5 — score in Watch band (70–80)
-- **AGARWALEYE** [watchlist] score 73.6 — score in Watch band (70–80)
-- **ANTHEM** [watchlist] score 73.5 — score in Watch band (70–80)
-- **GLAND** [watchlist] score 73.0 — score in Watch band (70–80)
+- **AGARWALEYE** [watchlist] score 73.3 — score in Watch band (70–80)
+- **ANTHEM** [watchlist] score 73.2 — score in Watch band (70–80)
+- **GLAND** [watchlist] score 72.6 — score in Watch band (70–80)
 - **UNIENTER** [rejected] score 65.3 — T1 needs more than 22 trading days (~1 month)
+- **ORTINGLOBE** [rejected] score 60.5 — score below Watch band
+- **PRESTIGE** [rejected] score 60.3 — score below Watch band
 - **ULTRACEMCO** [rejected] score 59.9 — score below Watch band
-- **PRESTIGE** [rejected] score 59.8 — score below Watch band
-- **GODREJPROP** [rejected] score 56.5 — score below Watch band
+- **GODREJPROP** [rejected] score 57.0 — score below Watch band
 - **THELEELA** [rejected] score 54.3 — score below Watch band
 
 ## Ideas
@@ -54,7 +55,7 @@
 - entry 102.97 | stop 94.73 | t1 119.45 | t2 127.68 | t3 135.92 | R:R 2.0
 - qty 97 | deployed 9988.0 (9.99%) | risk ₹799.0
 
-### LODHA — Buy (score 84.8)
+### LODHA — Buy (score 85.4)
 - Lodha Developers Ltd. | risk_sector: Real Estate
 - entry 1251.8 | stop 1159.58 | t1 1436.25 | t2 1528.47 | t3 1620.7 | R:R 2.0
 - qty 7 | deployed 8763.0 (8.76%) | risk ₹646.0
@@ -119,20 +120,20 @@
 ## Swing candidates (top)
 
 - LODHA: score=14 rs_nifty=12.05 deliv=51.7
-- AFFLE: score=14 rs_nifty=8.86 deliv=65.25
 - PRESTIGE: score=14 rs_nifty=12.71 deliv=45.15
+- AFFLE: score=14 rs_nifty=8.86 deliv=65.25
 - HMVL: score=14 rs_nifty=24.37 deliv=71.63
 - CDSL: score=14 rs_nifty=6.97 deliv=33.98
-- APOLLOHOSP: score=13 rs_nifty=4.47 deliv=45.6
-- SANATHAN: score=13 rs_nifty=2.47 deliv=60.05
-- PDSL: score=13 rs_nifty=15.38 deliv=54.56
-- SHARDAMOTR: score=13 rs_nifty=10.82 deliv=55.61
-- NGIL: score=13 rs_nifty=4.3 deliv=49.36
-- HIKAL: score=13 rs_nifty=1.99 deliv=49.6
 - HINDOILEXP: score=13 rs_nifty=26.39 deliv=42.41
-- MMFL: score=13 rs_nifty=16.05 deliv=53.29
 - SATIN: score=13 rs_nifty=1.54 deliv=49.44
-- SANGHVIMOV: score=13 rs_nifty=8.75 deliv=46.25
+- HIKAL: score=13 rs_nifty=1.99 deliv=49.6
+- SANATHAN: score=13 rs_nifty=2.47 deliv=60.05
+- RAMCOIND: score=13 rs_nifty=0.24 deliv=53.95
+- SIMPLEXINF: score=13 rs_nifty=3.73 deliv=50.83
+- BAJFINANCE: score=13 rs_nifty=6.78 deliv=68.49
+- SHARDAMOTR: score=13 rs_nifty=10.82 deliv=55.61
+- ROTO: score=13 rs_nifty=6.45 deliv=42.48
+- UNOMINDA: score=13 rs_nifty=12.23 deliv=51.79
 
 ## World markets (India cues)
 
@@ -168,48 +169,48 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** selective_aggressive
 
-The Indian equity market remains in a bearish regime with Nifty down 1.07% and VIX at a medium 16.55. FII inflows are positive while DII remain net sellers, adding to downside pressure. Asian and European cues are bullish but have limited impact on the domestic trend. Risk appetite is moderate, urging caution on new entries.
+The Indian equity market remains in a bearish regime with Nifty down 1.07% and VIX at a medium 16.55, indicating heightened volatility. While macro risk is medium, Asian and European cues are bullish, offering selective upside. Parkhu’s scoring highlights three high‑conviction long ideas in consumer services, real estate and technology services. Existing positions show mixed performance, with several requiring stop tightening or partial profit booking.
 
-- **HMVL** [consider_entry/high] entry=102.97 stop=94.73 t1=119.45 hold=9d — Parkhu score 87.7, buy band, RR≈2, entry 102.97, stop 94.73, T1 119.45
-- **LODHA** [consider_entry/high] entry=1251.8 stop=1159.58 t1=1436.25 hold=17d — Parkhu score 84.8, buy band, RR≈2, entry 1251.8, stop 1159.58, T1 1436.25
-- **NINSYS** [consider_entry/high] entry=1005.15 stop=927.19 t1=1161.08 hold=16d — Parkhu score 84.4, buy band, RR≈2, entry 1005.15, stop 927.19, T1 1161.08
-- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 reached, bank partial, trail stop to breakeven 2481.8
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, bank partial, trail stop to breakeven 1477.3
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, bank partial, trail stop to breakeven 459.0
-- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX fell below trend threshold, tighten stop and review thesis
-- **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX fell below trend threshold, tighten stop and review thesis
-- **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX fell below trend threshold, tighten stop and review thesis
+- **HMVL** [consider_entry/high] entry=102.97 stop=94.73 t1=119.45 hold=9d — Parkhu score 87.7, RR2, entry 102.97 aligns with bullish sector momentum
+- **LODHA** [consider_entry/high] entry=1251.8 stop=1159.58 t1=1436.25 hold=17d — Score 85.4, RR2, entry 1251.8 in real estate despite broader bearish trend
+- **NINSYS** [consider_entry/high] entry=1005.15 stop=927.19 t1=1161.08 hold=16d — Score 84.4, RR2, entry 1005.15 in tech services
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 reached, partial bank advised, move stop to breakeven
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, partial bank advised, move stop to breakeven
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial bank advised, move stop to breakeven
+- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX weakening trend, tighten stop and review
+- **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX weakening trend, tighten stop and review
+- **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX weakening trend, tighten stop and review
 
 ### AI stock reviews
 
-- **HMVL** [high] The stock shows a strong bullish technical setup with a 2:1 risk‑reward target reachable in about nine trading days, aligning with a sub‑month swing horizon. High ADX, elevated RSI, and robust delivery indicate strong momentum, while recent outperformance versus the Nifty and sector supports upside potential.
-  - catalysts: Positive earnings surprise, Advertising spend recovery, New content or digital platform launch, Favorable regulatory environment for media
-  - risks: Bearish broader market pressure, Potential earnings miss, Valuation compression after rapid run‑up, Regulatory or policy headwinds
-  - watch: A break below the stop level (94.73) or a sharp drop in ADX/RSSI would invalidate the trade, while a clean move toward the t1 target (119.45) confirms the thesis.
-- **LODHA** [high] Lodha Developers shows a strong bullish momentum with a 24.6% one‑month price gain, ADX above 25 indicating a firm trend, and RSI at 65 suggesting room for upside. The stock’s relative strength (+12% vs Nifty) and high delivery percentage (>50%) support a short‑term swing, while the projected target of 1,436.25 can be reached within the 17‑day hold horizon, fitting a ≤1‑month trade.
-  - catalysts: Strong earnings momentum in upcoming quarter, Potential project approvals boosting demand, Improving macro sentiment in real estate sector
-  - risks: Bearish overall market regime, Sector slowdown risk, Possible earnings miss or guidance downgrade
-  - watch: A break below the stop level of 1,159.58 or RSI moving above 70 would invalidate the trade, as would a drop in ADX below 20 indicating weakening trend.
-- **NINSYS** [high] NINtec Systems Ltd shows a strong bullish technical setup with a 27.6 ADX, RSI 73, and a delivery of 66%, outpacing both Nifty (+1.66%) and its sector (+12.45%) over the past month. The stock is trading near its 52‑week high and offers a 2:1 risk‑reward to the target of 1161.08, making it suitable for a sub‑month swing.
-  - catalysts: Upcoming technology services contract wins, Quarterly earnings beat expectations, Positive sector tailwinds from digital transformation
-  - risks: Broader market bearishness could suppress upside, Potential earnings miss, Regulatory changes affecting tech services
-  - watch: A break below the stop at 927.19 or a failure to hold above the entry level would invalidate the trade; a move past the 1161.08 target confirms the upside.
+- **HMVL** [high] The stock shows a strong bullish technical setup with a 9‑day hold horizon, ADX above 35 indicating a robust uptrend, and RSI near 70 suggesting momentum without severe overbought pressure. Relative strength outperforms both the Nifty and its sector, and delivery is high, supporting genuine buying interest, making it suitable for a ≤1‑month swing.
+  - catalysts: Quarterly earnings release in ~51 days, Seasonal advertising spend increase, Positive media sector sentiment, Potential new content partnerships
+  - risks: Bearish broader market regime, Earnings miss or guidance downgrade, Ad spend slowdown, Technical reversal if price breaches stop level
+  - watch: A break below the stop level of 94.73 or a sharp drop in ADX below 25 would invalidate the trade; a move above the T1 target of 119.45 confirms the upside thesis.
+- **LODHA** [high] Lodha Developers shows a strong bullish technical setup with a 24.6% one‑month price gain, ADX above 25 indicating a firm uptrend, and RSI at 65 suggesting room for further upside. The relative strength of +12% versus the Nifty and a high delivery percentage point to strong buying interest, while the projected target can be reached in about 17 trading days, fitting a sub‑month swing.
+  - catalysts: Quarterly earnings release in ~2 months (potential upside), Favorable housing policy announcements, Improving macro sentiment in real‑estate sector, Seasonal demand for residential projects
+  - risks: Bearish broader market regime, Real‑estate sector slowdown, Policy tightening on housing loans, Price approaching resistance near target may trigger profit taking
+  - watch: A break below the stop level of 1159.58 or a drop in ADX below 20 would invalidate the trade; a sharp rally in the Nifty could also cap upside.
+- **NINSYS** [high] NINtec Systems Ltd shows a strong bullish technical setup with a 27.6 ADX indicating a firm uptrend, RSI at 73 signalling momentum, and a delivery rate above 66% supporting buying interest. The entry at 1005.15 with a target of 1161.08 offers a 2:1 risk‑reward and the projected hold time of 16 days fits a sub‑month swing.
+  - catalysts: Quarterly earnings beat expected, Growing demand for technology services in India, Potential contract wins in the telecom sector
+  - risks: Broader market weakness in a bearish regime, Higher valuation relative to peers, Execution risk on new projects
+  - watch: A break below the stop at 927.19 or a rapid drop in ADX below 20 would invalidate the trade; conversely, a move above 1100 with sustained volume confirms the upside.
 
 ### Claude feed
 
-Regime: Bearish (Nifty -1.07%, VIX 16.55, Medium risk). Stance: Defensive. Top ideas: HMVL, LODHA, NINSYS – all high conviction buy band with ~2R reward. Open positions require management: GLENMARK, ICICIBANK, KOTAKBANK partial bank; ACUTAAS, ALIVUS, TFCILTD tighten/review. Caveats: score coverage only 65%, many score components missing, R:R based on static 2R floor, hold periods are estimates, no win‑rate history.
+Regime: Bearish market, Nifty -1.07%, VIX 16.55 (Medium). Stance: selective_aggressive. Top ideas: HMVL, LODHA, NINSYS (high scores, RR2). Caveats: score coverage 65%, provisional scores, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Corporate Insolvency Resolution Process (ASTRON) — The insolvency filing signals potential credit losses and supply chain disruption in the paper & board sector, weighing on broader market risk sentiment amid a bearish regime.
-2. **[high]** Intimation of fine under regulation 30 of SEBI (LODR) Regulations, 2015 (IRFC) — A regulatory fine on a key government‑linked finance entity raises concerns about compliance risk in the financial sector and could pressure related stocks and bond yields.
-3. **[medium]** Analysts/Institutional Investor Meet/Con. Call Updates (SAKAR) — Analyst and investor meetings often precede earnings guidance or strategic shifts; for a healthcare firm this can move sector sentiment and affect related stocks.
-4. **[medium]** Establishment of Euro Medium Term Note Programme (MTN Programme) (BAJFINANCE) — Launching an MTN programme expands funding options for the lender, influencing the corporate bond market and signaling confidence in credit conditions.
-5. **[low]** Bagging/Receiving of orders/contracts (RAILTEL) — New orders for the telecom infrastructure arm may boost its pipeline, but the impact is limited to the niche telecom‑infrastructure sector.
-6. **[low]** Outcome of Board Meeting (ORTINGLOBE) — Board outcomes typically affect company‑specific governance; without material strategic change, market impact remains minimal.
+1. **[high]** Action(s) taken or orders passed (TURTLEMINT) — Regulatory action may signal compliance issues or potential penalties, affecting defense sector sentiment and overall market risk.
+2. **[high]** Action(s) initiated or orders passed (ONGC) — Regulatory action on a major oil & gas company can alter energy sector dynamics and influence risk appetite across the market.
+3. **[high]** Credit Rating- New (YESBANK) — New credit rating excluding government support may shift investor perception of banking sector risk, impacting indices and risk sentiment.
+4. **[medium]** Outcome of Board Meeting (CGCL) — ₹200 crore investment in equity shares signals confidence in construction/real‑estate sector, potentially boosting related indices.
+5. **[medium]** Acquisition (SWELECTES) — Investment in GNU SOLAR ASSETCO indicates expansion in renewable energy, supporting green‑energy sector and possibly lifting related indices.
+6. **[low]** Spurt in Volume (DODLA) — Significant volume increase may indicate short‑term trading activity but has limited impact on overall market indices.
 
 ## Deep-dive URLs (after push)
 
@@ -222,6 +223,6 @@ Regime: Bearish (Nifty -1.07%, VIX 16.55, Medium risk). Stance: Defensive. Top i
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-11-28/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-11-29/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
