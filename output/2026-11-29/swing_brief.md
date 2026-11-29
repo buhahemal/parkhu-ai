@@ -140,7 +140,7 @@ Real Estate (Real Estate Development) · CMP ₹1,252 · score **85.4** (Buy)
 
 **Position:** 7 shares · deploy ₹8,763 (8.76% of capital) · risk ₹646 (0.65%) if stopped · profit ₹1,291 at T1, ₹1,937 at T2 · size set by exposure cap (10%/name)
 
-**Evidence:** ADX 25.6 · RSI 65.2 · delivery 51.7% · RS vs Nifty 12.1%, vs sector 5.5% · 1m 24.6%, 3m -0.7% · -6.9% from 52w high · ATR 3.7% of price · factor rank 44 · TV Strong buy · next earnings in 58d
+**Evidence:** ADX 25.6 · RSI 65.2 · delivery 51.7% · RS vs Nifty 12.1%, vs sector 5.5% · 1m 24.6%, 3m -0.7% · -6.9% from 52w high · ATR 3.7% of price · factor rank 43 · TV Strong buy · next earnings in 58d
 
 **Invalidation:** a close below ₹1,160; the real structural invalidation is lower, at ₹1,147 — the stop can trigger while the thesis is still intact; T1 needs a break to new highs; the 52-week high is 7.45% above entry.
 
@@ -177,9 +177,9 @@ Skipped — T1 beyond 22 trading-day (~1 month) mandate: HINDUNILVR (~58d), AFFL
 | Symbol | Sector | CMP | Score | Entry if triggered | Stop | T1 | Profit % |
 |---|---|---|---|---|---|---|---|
 | MOTILALOFS | NBFC & Capital Markets | ₹1,222 | 79.5 | ₹1,222 | ₹1,131 | ₹1,404 | 14.91% |
-| AGARWALEYE | Health Services | ₹581 | 73.3 | ₹581 | ₹543 | ₹658 | 13.24% |
-| ANTHEM | Health Technology | ₹984 | 73.2 | ₹984 | ₹932 | ₹1,089 | 10.62% |
-| GLAND | Health Technology | ₹3,362 | 72.6 | ₹3,362 | ₹3,171 | ₹3,743 | 11.34% |
+| AGARWALEYE | Health Services | ₹581 | 73.4 | ₹581 | ₹543 | ₹658 | 13.24% |
+| ANTHEM | Health Technology | ₹984 | 73.3 | ₹984 | ₹932 | ₹1,089 | 10.62% |
+| GLAND | Health Technology | ₹3,362 | 72.7 | ₹3,362 | ₹3,171 | ₹3,743 | 11.34% |
 
 These need a score of 80 or above to become positions (KB-14 Fig 3-1).
 
