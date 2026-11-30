@@ -5,36 +5,36 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-11-30",
-  "generated_at_ist": "2026-11-30T14:31:37.702571+05:30",
-  "duration_seconds": 318.4,
+  "generated_at_ist": "2026-11-30T18:10:11.302178+05:30",
+  "duration_seconds": 325.5,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
     {
       "agent": "tradingview",
       "status": "ok",
-      "rows": 3235,
-      "seconds": 3.3
+      "rows": 3236,
+      "seconds": 3.6
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14589,
-      "cache_rows": 8026545,
-      "symbols": 2926,
+      "rows": 14617,
+      "cache_rows": 8031689,
+      "symbols": 2930,
       "failed": 38,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2527,
-      "cold": 434,
-      "new_symbols": 40,
+      "warm": 2534,
+      "cold": 433,
+      "new_symbols": 39,
       "retries": 2,
-      "seconds": 226.8
+      "seconds": 238.5
     },
     {
       "agent": "earnings",
       "status": "ok",
-      "rows": 3235,
+      "rows": 3236,
       "seconds": 0.1
     },
     {
@@ -48,25 +48,25 @@
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.1
+      "seconds": 1.3
     },
     {
       "agent": "smartmoney",
       "status": "ok",
       "rows": 6,
-      "seconds": 4.2
+      "seconds": 5.6
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 5.0
+      "seconds": 5.3
     },
     {
       "agent": "derivatives",
       "status": "ok",
       "rows": 468,
-      "seconds": 5.3
+      "seconds": 6.0
     },
     {
       "agent": "stock_options",
@@ -78,37 +78,37 @@
     {
       "agent": "delivery",
       "status": "ok",
-      "rows": 2410,
-      "seconds": 17.6
+      "rows": 2422,
+      "seconds": 5.1
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 4.8
+      "seconds": 3.9
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 4.7
+      "seconds": 2.9
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 3.1
+      "seconds": 3.4
     },
     {
       "agent": "relative_strength",
       "status": "ok",
-      "rows": 3235,
+      "rows": 3236,
       "seconds": 0.3
     },
     {
       "agent": "event_risk",
       "status": "ok",
-      "rows": 3235,
+      "rows": 3236,
       "seconds": 1.0
     },
     {
@@ -138,41 +138,42 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2920,
-      "with_structure": 2916,
+      "rows": 2925,
+      "with_structure": 2922,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 17.1
+      "seconds": 17.4
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3251,
-      "seconds": 8.3
+      "rows": 3246,
+      "seconds": 8.4
     },
     {
       "agent": "swing_brief",
       "status": "ok",
-      "rows": 3,
+      "rows": 5,
       "ideas": [
+        "ICICIBANK",
+        "PNB",
+        "EMCURE",
         "LODHA",
-        "AFFLE",
-        "ITCHOTELS"
+        "MCX"
       ],
-      "watchlist": 6,
-      "open_positions": 39,
+      "watchlist": 7,
+      "open_positions": 40,
       "needing_action": [
         "ACUTAAS",
         "ALIVUS",
-        "GLENMARK",
+        "DCBBANK",
         "ICICIBANK",
         "KOTAKBANK",
         "LAURUSLABS",
-        "ORIENTELEC",
         "TFCILTD"
       ],
       "closed_today": [
-        "ORIENTELEC"
+        "DCBBANK"
       ],
       "seconds": 0.5
     }
