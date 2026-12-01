@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-01
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-01T18:09:41.704717+05:30
+- **generated_at_ist:** 2026-12-01T22:08:52.223078+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -9,17 +9,17 @@
 - market_regime: **Bearish**
 - nifty: Bearish (-0.98%)
 - india_vix: 15.77 (Medium)
-- fii_net: 6305.37 | dii_net: -2305.55
+- fii_net: 604.06 | dii_net: -119.36
 - overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
-- universe: 3252
-- trend = Bullish: 1100
-- price > SMA200: 822
-- price > EMA50: 804
-- ADX14 > 25: 387
-- RSI14 in 40-80: 369
+- universe: 3248
+- trend = Bullish: 1103
+- price > SMA200: 826
+- price > EMA50: 808
+- ADX14 > 25: 392
+- RSI14 in 40-80: 374
 - RS > 0 vs NIFTY and sector: 146
 - delivery% >= 40: 88
 - relative_volume >= 1: 32
@@ -31,35 +31,35 @@
 
 - **ICICIBANK** [idea] score 93.0 — selected as idea
 - **AGIIL** [rejected] score 92.7 — T1 needs more than 22 trading days (~1 month)
-- **NDGL** [idea] score 90.4 — selected as idea
 - **MAHABANK** [idea] score 88.0 — selected as idea
+- **NDGL** [idea] score 87.9 — selected as idea
 - **LODHA** [idea] score 85.3 — selected as idea
 - **EMCURE** [idea] score 84.9 — selected as idea
 - **KRISHNADEF** [rejected] score 84.8 — not selected
-- **STEL** [rejected] score 82.2 — not selected
+- **STEL** [watchlist] score 79.7 — score in Watch band (70–80)
+- **EIHOTEL** [watchlist] score 79.4 — score in Watch band (70–80)
 - **PETRONET** [watchlist] score 79.4 — score in Watch band (70–80)
-- **EIHOTEL** [watchlist] score 78.8 — score in Watch band (70–80)
 - **BALKRISIND** [rejected] score 77.0 — T1 needs more than 22 trading days (~1 month)
 - **GAIL** [watchlist] score 76.4 — score in Watch band (70–80)
-- **POONAWALLA** [watchlist] score 76.0 — score in Watch band (70–80)
-- **ABCAPITAL** [rejected] score 75.4 — T1 needs more than 22 trading days (~1 month)
 - **SHYAMMETL** [watchlist] score 75.1 — score in Watch band (70–80)
 - **ANTHEM** [watchlist] score 75.0 — score in Watch band (70–80)
 - **AGARWALEYE** [watchlist] score 74.3 — score in Watch band (70–80)
-- **INDHOTEL** [watchlist] score 73.7 — score in Watch band (70–80)
+- **INDHOTEL** [watchlist] score 74.2 — score in Watch band (70–80)
+- **POONAWALLA** [watchlist] score 73.5 — score in Watch band (70–80)
+- **ABCAPITAL** [rejected] score 72.9 — T1 needs more than 22 trading days (~1 month)
 - **M&M** [rejected] score 72.4 — T1 needs more than 22 trading days (~1 month)
 - **EIMCOELECO** [watchlist] score 71.8 — score in Watch band (70–80)
 - **MMFL** [watchlist] score 70.1 — score in Watch band (70–80)
-- **BECTORFOOD** [rejected] score 65.7 — T1 needs more than 22 trading days (~1 month)
+- **BECTORFOOD** [rejected] score 66.2 — T1 needs more than 22 trading days (~1 month)
 - **SOBHA** [rejected] score 64.3 — T1 needs more than 22 trading days (~1 month)
+- **PARAGMILK** [rejected] score 63.7 — score below Watch band
 - **NAVKARURB** [rejected] score 63.4 — score below Watch band
-- **PARAGMILK** [rejected] score 63.2 — score below Watch band
 - **RELIANCE** [rejected] score 62.5 — T1 needs more than 22 trading days (~1 month)
+- **GFLLIMITED** [rejected] score 60.4 — score below Watch band
 - **RKFORGE** [rejected] score 60.3 — score below Watch band
-- **GFLLIMITED** [rejected] score 59.8 — score below Watch band
-- **DBSTOCKBRO** [rejected] score 58.0 — T1 needs more than 22 trading days (~1 month)
 - **UNIENTER** [rejected] score 57.2 — T1 needs more than 22 trading days (~1 month)
-- **RADIOCITY** [rejected] score 53.3 — score below Watch band
+- **DBSTOCKBRO** [rejected] score 55.5 — T1 needs more than 22 trading days (~1 month)
+- **RADIOCITY** [rejected] score 53.9 — score below Watch band
 - **SAATVIKGL** [rejected] score 50.4 — score below Watch band
 
 ## Ideas
@@ -69,15 +69,15 @@
 - entry 1646.0 | stop 1566.15 | t1 1805.7 | t2 1885.55 | t3 1965.4 | R:R 2.0
 - qty 6 | deployed 9876.0 (9.88%) | risk ₹479.0
 
-### NDGL — Buy (score 90.4)
-- Naga Dhunseri Group Ltd | risk_sector: NBFC & Capital Markets
-- entry 2769.3 | stop 2637.76 | t1 3309.9 | t2 3441.44 | t3 3572.98 | R:R 4.11
-- qty 3 | deployed 8308.0 (8.31%) | risk ₹395.0
-
 ### MAHABANK — Buy (score 88.0)
 - Bank of Maharashtra | risk_sector: Banks
 - entry 99.72 | stop 93.53 | t1 112.1 | t2 118.29 | t3 124.47 | R:R 2.0
 - qty 100 | deployed 9972.0 (9.97%) | risk ₹619.0
+
+### NDGL — Buy (score 87.9)
+- Naga Dhunseri Group Ltd | risk_sector: NBFC & Capital Markets
+- entry 2769.3 | stop 2637.76 | t1 3309.9 | t2 3441.44 | t3 3572.98 | R:R 4.11
+- qty 3 | deployed 8308.0 (8.31%) | risk ₹395.0
 
 ### LODHA — Buy (score 85.3)
 - Lodha Developers Ltd. | risk_sector: Real Estate
@@ -132,7 +132,7 @@
 - **ITCHOTELS** status=open entry=197.8 last=201.03 mfe=4.1 mae=-3.44 opened=2026-11-30
 - **MCX** status=open entry=4100.7 last=3990.0 mfe=0.0 mae=-4.46 opened=2026-11-30
 - **PNB** status=open entry=149.5 last=150.14 mfe=2.08 mae=-1.84 opened=2026-11-30
-- **NDGL** status=open entry=2769.3 last=2769.3 mfe=0.0 mae=0.0 opened=2026-12-01
+- **NDGL** status=open entry=2769.3 last=2769.3 mfe=1.11 mae=-0.7 opened=2026-12-01
 
 ## Needs action
 
@@ -146,98 +146,117 @@
 
 ## Swing candidates (top)
 
-- ABCAPITAL: score=14 rs_nifty=4.36 deliv=51.52
+- ICICIBANK: score=14 rs_nifty=5.53 deliv=40.06
 - DBSTOCKBRO: score=14 rs_nifty=5.14 deliv=77.46
-- KRISHNADEF: score=14 rs_nifty=6.98 deliv=42.71
-- PARAGMILK: score=14 rs_nifty=24.89 deliv=41.02
+- BECTORFOOD: score=14 rs_nifty=4.88 deliv=45.06
+- ABCAPITAL: score=14 rs_nifty=4.36 deliv=51.52
+- AGARWALEYE: score=14 rs_nifty=1.14 deliv=48.06
 - LODHA: score=14 rs_nifty=9.45 deliv=56.37
 - STEL: score=14 rs_nifty=15.0 deliv=75.26
-- BECTORFOOD: score=14 rs_nifty=4.88 deliv=45.06
+- KRISHNADEF: score=14 rs_nifty=6.98 deliv=42.71
 - MMFL: score=14 rs_nifty=20.28 deliv=45.68
-- AGARWALEYE: score=14 rs_nifty=1.14 deliv=48.06
-- ICICIBANK: score=14 rs_nifty=5.53 deliv=40.06
-- PRESTIGE: score=13 rs_nifty=12.63 deliv=37.65
-- JAYBARMARU: score=13 rs_nifty=3.6 deliv=45.03
-- ALICON: score=13 rs_nifty=4.6 deliv=53.41
-- EIMCOELECO: score=13 rs_nifty=16.03 deliv=56.46
-- SANATHAN: score=13 rs_nifty=0.36 deliv=52.51
+- PARAGMILK: score=14 rs_nifty=24.89 deliv=41.02
+- SAKHTISUG: score=13 rs_nifty=4.51 deliv=64.99
+- GAIL: score=13 rs_nifty=2.13 deliv=58.04
+- INDHOTEL: score=13 rs_nifty=0.51 deliv=53.2
+- APLLTD: score=13 rs_nifty=16.05 deliv=56.66
+- TEXRAIL: score=13 rs_nifty=8.53 deliv=43.89
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +0.47% (bull)
-- Hang Seng: -0.44% (bear)
-- Shanghai: -0.58% (bear)
-- Kospi: +1.21% (bull)
-- Taiwan: +1.02% (bull)
+- Nikkei: +2.32% (bull)
+- Hang Seng: +0.92% (bull)
+- Shanghai: +1.89% (bull)
+- Kospi: +6.21% (bull)
+- Taiwan: +4.61% (bull)
 - ASX 200: +0.78% (bull)
 
 ### Europe
-- FTSE 100: +0.40% (bull)
-- DAX: +0.73% (bull)
-- Euro Stoxx 50: +0.58% (bull)
+- FTSE 100: +0.77% (bull)
+- DAX: +0.77% (bull)
+- Euro Stoxx 50: +0.67% (bull)
 
 ### US
-- S&P 500: +0.65% (bull)
-- Nasdaq: +1.45% (bull)
-- Dow: +0.10% (neutral)
-- US VIX: -5.97% (bull)
+- S&P 500: +0.61% (bull)
+- Nasdaq: +0.86% (bull)
+- Dow: +0.27% (bull)
+- US VIX: -9.38% (bull)
 
 ### Macro
-- USDINR: -0.64% (bull)
-- Crude WTI: +1.78% (bull)
-- Brent: -6.07% (bear)
-- DXY: -0.18% (neutral)
-- US 10Y: -0.26% (neutral)
-- India ETF: +1.25% (bull)
-- EM ETF: +2.86% (bull)
+- USDINR: -0.54% (bull)
+- Crude WTI: +4.75% (bull)
+- Brent: -3.95% (bear)
+- DXY: +0.26% (neutral)
+- US 10Y: +2.62% (bear)
+- India ETF: -0.67% (bear)
+- EM ETF: +0.94% (bull)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** selective_aggressive
 
-The Indian market remains in a bearish regime with Nifty down nearly 1% and VIX at a medium 15.8, reflecting cautious sentiment. FII inflows are strong while DII remain net sellers, adding to the downside bias. Sector filters have trimmed many names, leaving a focused set of high‑scoring opportunities. Risk remains medium as macro cues are mixed across regions.
+The Indian market remains in a bearish regime with Nifty down nearly 1% and VIX at a medium level. FII inflows are positive while DII remain net sellers, keeping overall risk medium. Despite the downside bias, select banks and high‑score NBFC/real‑estate names show strong risk‑reward setups.
 
-- **NDGL** [consider_entry/high] entry=2769.3 stop=2637.76 t1=3309.9 hold=21d — Parkhu score 90.4, 4.1R target and strong bank‑linked exposure; aligns with defensive bias despite overall bearish trend.
-- **MAHABANK** [consider_entry/medium] entry=99.72 stop=93.53 t1=112.1 hold=17d — Score 88, 2R target in a bank that still offers upside; acceptable risk‑reward for selective adds.
-- **LODHA** [consider_entry/medium] entry=1270.9 stop=1175.7 t1=1461.31 hold=16d — Score 85.3, 2R target in real estate; sector risk is higher but price is attractive.
-- **EMCURE** [consider_entry/medium] entry=2352.3 stop=2206.86 t1=2643.18 hold=16d — Score 84.9, health‑tech play with 2R upside; fits defensive tilt as a diversifier.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached; trail stop to breakeven (₹459) and lock partial gains.
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 hit; move stop to breakeven (₹2,481.8) and trail remainder.
-- **ICICIBANK** [manage_open/high] entry=1646.0 stop=1566.15 t1=1805.7 hold=16d — T1 breached; shift stop to breakeven (₹1,477.3) and protect gains.
-- **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX fell below 25; trend thinning – tighten stop and review thesis.
-- **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX 11 signals loss of trend; tighten stop and reassess exposure.
-- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX 23 and thinning trend; tighten stop and monitor for further decay.
+- **ICICIBANK** [consider_entry/high] entry=1646.0 stop=1566.15 t1=1805.7 hold=16d — Parkhu score 93, entry 1646, stop 1566.15, T1 1805.7 gives 2R target in a bearish backdrop
+- **MAHABANK** [consider_entry/high] entry=99.72 stop=93.53 t1=112.1 hold=17d — Score 88, entry 99.72, stop 93.53, T1 112.1 offers 2R upside
+- **NDGL** [consider_entry/high] entry=2769.3 stop=2637.76 t1=3309.9 hold=21d — Score 87.9, entry 2769.3, stop 2637.76, T1 3309.9 provides >4R reward
+- **LODHA** [consider_entry/high] entry=1270.9 stop=1175.7 t1=1461.31 hold=16d — Score 85.3, entry 1270.9, stop 1175.7, T1 1461.31 gives 2R in recovering real‑estate
+- **EMCURE** [consider_entry/high] entry=2352.3 stop=2206.86 t1=2643.18 hold=16d — Score 84.9, entry 2352.3, stop 2206.86, T1 2643.18 offers 2R in health‑tech
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven 459 and take partial profit
+- **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX trend lost, tighten stop and review exposure
+- **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX trend lost, tighten stop and monitor
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 hit at 2915, bank part taken, move stop to 2481.8
+- **ICICIBANK** [manage_open/high] entry=1646.0 stop=1566.15 t1=1805.7 hold=16d — T1 hit at 1646, bank part taken, move stop to 1477.3
+- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX trend lost, tighten stop and consider exit due to -6.9% MAE
+- **CHOLAFIN** [watch/low] entry=1766.2 stop=1659.89 t1=1978.82 hold=16d — Position up 7.7% MFE, no immediate action
+- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — Position up 10.5% MFE, monitor for pull‑back
+- **SOUTHBANK** [watch/low] entry=58.68 stop=54.9 t1=66.23 hold=16d — Near stop, modest gain, hold
+- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Small upside, stay on the sidelines
+- **BAJFINANCE** [watch/low] entry=1115.0 stop=1053.76 t1=1237.49 hold=17d — Flat performance, no trigger
 
 ### AI stock reviews
 
-- **ICICIBANK** [high] ICICI Bank is in a strong bullish momentum with an ADX above 50 and RSI in the mid‑60s, out‑performing both the Nifty and its banking peers over the past month. The stock trades just 2.3% below its 52‑week high and has a high delivery percentage, indicating solid buying interest. With a target of 1805.7 reachable in roughly 16 days, the setup aligns well with a sub‑one‑month swing trade.
-  - catalysts: Upcoming earnings release in ~48 days, Potential RBI policy easing, Accelerating loan growth and credit‑card acquisition, Positive macro data supporting banking sector
-  - risks: Overall bearish market regime could pressure banks, Rising interest rates impacting net interest margins, Credit quality deterioration or higher NPA levels, Earnings miss or guidance downgrade
-  - watch: A break below the stop level of 1566.15 would invalidate the trade, while failure to breach the 1700 resistance within the next two weeks may delay the target.
-- **NDGL** [high] NDGL is showing strong short‑term bullish momentum with a high ADX (37) and RSI near 70, indicating a robust uptrend that aligns with the 21‑day target horizon. The stock outperformed both the Nifty and its sector over the past month and offers a risk‑reward of over 4:1, making it suitable for a ≤1‑month swing trade.
-  - catalysts: Positive earnings surprise, Improving credit demand in NBFC sector, Favorable regulatory announcements, Seasonal loan growth
-  - risks: Bearish overall market pressure, NBFC sector stress or defaults, Potential overbought pullback, Policy tightening affecting capital markets
-  - watch: A break below the stop at 2637.76 or a sharp decline in ADX below 20 would invalidate the setup; watch for weakening delivery percentages or a sudden drop in RSI as early warning signs.
-- **MAHABANK** [high] Bank of Maharashtra shows a strong bullish technical setup with ADX above 30, RSI near 70 and delivery at 44.8%, indicating robust buying interest. It is outperforming both the Nifty and its banking peers by double‑digit percentages and sits just 1.7% below its 52‑week high, making a short‑term upside to the next resistance at 112.1 plausible within a month.
-  - catalysts: RBI policy easing, Improving credit growth in MSME segment, Positive earnings momentum
-  - risks: Bearish overall market regime, Potential earnings miss, Higher than expected NPA levels
-  - watch: A break below the stop level of 93.53 or failure to hold above the 100‑point moving average would invalidate the swing thesis; a decisive move past 112.1 would confirm the target.
-- **LODHA** [high] Lodha Developers Ltd. exhibits a bullish trend (ADX 27.5, RSI 65) and strong delivery (56%) while trading near its 52‑week high, making the 1461.31 target achievable within the projected 16‑day horizon, suitable for a ≤1‑month swing.
-  - catalysts: Quarterly earnings release in ~2 months, Potential government housing policy boost, Approval of new residential projects, Improving credit conditions for homebuyers
-  - risks: Bearish macro environment, Real‑estate sector slowdown, Rising interest rates, Execution delays in project launches
-  - watch: A break below the stop level of 1175.7 or a fall in ADX below 20 would invalidate the trade; a move above the T1 target of 1461.31 confirms the setup.
-- **EMCURE** [high] Emcure Pharmaceuticals shows a strong bullish technical setup with a high ADX (50.4) indicating a robust uptrend, RSI above 70 suggesting momentum, and a delivery percentage over 50% confirming buyer interest. The stock trades near its 52‑week high with a target of 2643.18 reachable in about 16 days, offering a 2:1 reward‑to‑risk within a one‑month horizon.
-  - catalysts: Upcoming drug launch, Positive earnings guidance, Favorable regulatory approvals, Sector tailwinds in health tech
-  - risks: Regulatory setbacks, Earnings miss, Competitive pressure, Broader market bearishness
-  - watch: A break below the stop level (2206.86) or a sharp drop in ADX below 30 would invalidate the trade; also watch for a significant decline in RSI or a negative earnings surprise.
+- **ICICIBANK** [high] ICICI Bank shows a strong bullish technical setup with ADX above 50 and RSI in the 60s, indicating robust momentum. The stock is trading near its 52‑week high with a target of 1805.7 reachable in roughly 16 trading days, aligning with a ≤1‑month swing horizon. Recent 1‑month return of 18% and outperformance versus Nifty and the banking sector further support a short‑term upside.
+  - catalysts: Positive earnings surprise, RBI policy easing, Improved credit growth, Banking sector tailwinds
+  - risks: Bearish macro backdrop, Regulatory tightening, Earnings miss, Higher credit cost
+  - watch: A break below the stop level of 1566.15 or failure to sustain momentum above the entry of 1646 would invalidate the trade; a sharp move below the 52‑week high could also signal weakness.
+- **MAHABANK** [high] Bank of Maharashtra is exhibiting strong bullish momentum despite a bearish market backdrop, with ADX above 30 and RSI near 70 indicating robust short‑term strength. The technical setup targets the 112.1 level within roughly 17 days, aligning with a ≤1‑month swing timeframe.
+  - catalysts: Potential RBI policy easing, Improving credit growth in the banking sector, Positive domestic consumption trends
+  - risks: Broad market sell‑off in a bearish regime, Deterioration in asset quality or loan defaults, Regulatory tightening on banks
+  - watch: A break below the stop level of 93.53 or a sharp drop in ADX below 25 would invalidate the trade, while a sustained move above 112.1 confirms the target.
+- **NDGL** [high] The stock shows a strong bullish technical profile with ADX above 30 and RSI near 70, indicating momentum, while delivery is high at 82% suggesting strong buying interest. In a bearish broader market, its relative strength versus Nifty (+6.48% 1‑month) and sector (+2.7%) supports a short‑term upside swing within a month.
+  - catalysts: Potential earnings beat, Sector credit recovery, Positive regulatory news for NBFCs, Improved loan book metrics
+  - risks: Continued macro‑risk pressure in a bearish regime, NBFC asset quality deterioration, Higher interest rates affecting funding costs, Unexpected earnings miss
+  - watch: Break below the stop at 2637.76 would invalidate the trade; a move past the T1 target of 3309.9 within 21 days confirms the thesis.
+- **LODHA** [high] Lodha Developers shows a strong bullish technical setup with ADX above 25, RSI in the upper‑mid range and a delivery ratio above 50%, indicating buying interest. The stock is trading near its recent low of 5.5% below its 52‑week high, offering upside to the 1461 target within 16 trading days, matching a ≤1‑month swing horizon.
+  - catalysts: Upcoming earnings release in ~2 months, Potential RBI policy easing on credit for housing, Government push for affordable housing projects, Recent uptick in Q4 sales and bookings
+  - risks: Bearish overall market regime could suppress gains, Possible tightening of real‑estate regulations, Execution delays on project deliveries, Valuation concerns if momentum stalls
+  - watch: A break below the 1175.7 stop or a fall in ADX below 20 would invalidate the trade; also watch for a sharp RSI drop below 50 or an earnings miss as negative triggers.
+- **EMCURE** [high] Emcure Pharmaceuticals shows a strong bullish momentum with an ADX above 50 and RSI above 70, indicating a robust uptrend that aligns with a short‑term swing horizon of under a month. The stock trades just 3% below its 52‑week high and outperforms both the Nifty and its health‑technology sector, supporting a quick capture of the projected target.
+  - catalysts: Upcoming earnings release in ~72 days, Potential drug approval announcements, Positive sector momentum in health‑technology
+  - risks: Earnings miss or guidance downgrade, Regulatory setbacks on product pipeline, Broader market bearishness could pressure the stock
+  - watch: A break below the stop level of 2206.86 or a sharp decline in ADX below 30 would invalidate the swing case; sustained price above entry with volume support reinforces the thesis.
 
 ### Claude feed
 
-Regime: Bearish market, Nifty -0.98%, VIX 15.8 (Medium). Stance: Defensive. Top ideas: NDGL (high conviction), MAHABANK, LODHA, EMCURE (medium). Open positions needing action: KOTAKBANK, GLENMARK, ICICIBANK (trail stops), TFCILTD, ALIVUS, ACUTAAS (tighten/review). Caveats: Scores provisional (35% missing), governance data absent, R:R based on constant 0.67, hold periods are estimates, no win‑rate history.
+Regime: Bearish (Nifty -0.98%, VIX 15.77, Medium risk). Stance: selective_aggressive. Top ideas: ICICIBANK, MAHABANK, NDGL – all high scores (>85) with 2R‑4R targets. Caveats: Score coverage only 65%, several KB‑14 points missing, risk‑reward ratios are model‑derived, no historic win‑rate data.
 
+
+## Market news (AI top impact)
+
+1. **[high]** Krishna Institute of Medical Sciences Limited Amalgamation/Merger (KIMS) — A merger of a large healthcare player will likely boost the healthcare index, improve liquidity, and signal consolidation in the sector, potentially lifting related stocks.
+2. **[high]** SecurKLOUD Defaults on Payment of Interest/Principal (SECURKLOUD) — Default signals financial distress, raising risk sentiment in the banking and financial services sector and could drag the Nifty Bank index down.
+3. **[high]** Physicswallah Limited Acquisition of Blackboard E-Learning & TeamLease Edtech (PWL) — The acquisition positions PWL in the high-growth edtech space, likely boosting the NIFTY IT and education subsectors and attracting investor interest.
+4. **[high]** SPR Auto Technologies Limited Acquisition of Solar Power Project (SHRIPISTON) — Entry into renewable energy expands the company’s footprint, supporting the green energy index and potentially lifting renewable energy stocks.
+5. **[high]** Max Estates Limited Preferential Issue of Equity Shares (MAXESTATES) — The preferential issue will increase capital base, affect the real estate index, and may alter the company’s debt‑equity mix, influencing risk sentiment.
+6. **[medium]** Dollex Agrotech Limited Outcome of Board Meeting (DOLLEX) — Board decisions can influence future strategy and investor perception, modestly affecting the agri‑sector index.
+7. **[medium]** Krishna Institute of Medical Sciences Limited Outcome of Board Meeting (KIMS) — Board outcomes may signal strategic shifts, impacting investor sentiment in the healthcare sector.
+8. **[low]** Sambhv Steel Tubes Limited Analyst/Institutional Investor Meet Updates (SAMBHV) — Meeting schedules provide limited market impact, mainly informing investors about upcoming discussions.
+9. **[low]** Indo Borax & Chemicals Limited Investor Presentation (INDOBORAX) — Investor presentations typically have minimal immediate market impact unless new material is disclosed.
+10. **[low]** Smartworks Coworking Spaces Limited Litigation Outcome (SMARTWORKS) — Litigation outcomes can affect company valuation but usually have limited effect on broader market indices.
 
 ## Deep-dive URLs (after push)
 

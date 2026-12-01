@@ -5,8 +5,8 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-01",
-  "generated_at_ist": "2026-12-01T18:09:41.704717+05:30",
-  "duration_seconds": 324.7,
+  "generated_at_ist": "2026-12-01T22:08:52.223078+05:30",
+  "duration_seconds": 339.2,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
@@ -14,59 +14,59 @@
       "agent": "tradingview",
       "status": "ok",
       "rows": 3236,
-      "seconds": 3.5
+      "seconds": 3.8
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14608,
-      "cache_rows": 8026162,
-      "symbols": 2928,
+      "rows": 14618,
+      "cache_rows": 8032648,
+      "symbols": 2930,
       "failed": 38,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2532,
-      "cold": 433,
+      "warm": 2535,
+      "cold": 431,
       "new_symbols": 38,
       "retries": 2,
-      "seconds": 250.0
+      "seconds": 250.7
     },
     {
       "agent": "earnings",
       "status": "ok",
       "rows": 3236,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "agent": "indices",
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.9
+      "seconds": 0.7
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.8
+      "seconds": 1.4
     },
     {
       "agent": "smartmoney",
       "status": "ok",
       "rows": 4,
-      "seconds": 3.9
+      "seconds": 4.7
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 4.5
+      "seconds": 4.8
     },
     {
       "agent": "derivatives",
       "status": "ok",
       "rows": 468,
-      "seconds": 5.5
+      "seconds": 5.6
     },
     {
       "agent": "stock_options",
@@ -78,44 +78,44 @@
     {
       "agent": "delivery",
       "status": "ok",
-      "rows": 2417,
-      "seconds": 6.0
+      "rows": 2415,
+      "seconds": 5.3
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 3.8
+      "seconds": 4.0
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 3.6
+      "seconds": 2.9
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 5.3
+      "seconds": 4.1
     },
     {
       "agent": "relative_strength",
       "status": "ok",
       "rows": 3236,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "agent": "event_risk",
       "status": "ok",
       "rows": 3236,
-      "seconds": 0.4
+      "seconds": 1.0
     },
     {
       "agent": "fno_momentum",
       "status": "ok",
       "rows": 216,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "agent": "swing_candidates",
@@ -138,17 +138,17 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2923,
-      "with_structure": 2919,
+      "rows": 2925,
+      "with_structure": 2921,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 9.2
+      "seconds": 17.4
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3252,
-      "seconds": 4.2
+      "rows": 3248,
+      "seconds": 8.5
     },
     {
       "agent": "swing_brief",
@@ -156,13 +156,13 @@
       "rows": 5,
       "ideas": [
         "ICICIBANK",
-        "NDGL",
         "MAHABANK",
+        "NDGL",
         "LODHA",
         "EMCURE"
       ],
-      "watchlist": 10,
-      "open_positions": 41,
+      "watchlist": 11,
+      "open_positions": 42,
       "needing_action": [
         "ACUTAAS",
         "ALIVUS",
@@ -173,7 +173,7 @@
         "TFCILTD"
       ],
       "closed_today": [],
-      "seconds": 0.3
+      "seconds": 0.5
     }
   ],
   "ok": 20,
