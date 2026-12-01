@@ -1,88 +1,64 @@
 # Parkhu research pack — 2026-12-01
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-01T06:09:10.531967+05:30
+- **generated_at_ist:** 2026-12-01T08:34:20.337112+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Bearish**
-- nifty: Bearish (-1.07%)
-- india_vix: 16.55 (Medium)
+- market_regime: **Bullish**
+- nifty: Bullish (2.12%)
+- india_vix: 16.16 (Medium)
 - fii_net: 6305.37 | dii_net: -2305.55
 - overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
-- universe: 3248
+- universe: 3246
 - trend = Bullish: 1044
-- price > SMA200: 798
-- price > EMA50: 780
-- ADX14 > 25: 380
-- RSI14 in 40-80: 361
-- RS > 0 vs NIFTY and sector: 137
-- delivery% >= 40: 95
-- relative_volume >= 1: 45
-- no earnings within 21d: 45
-- event_risk_score <= 1: 45
-- TV rating not Sell: 45
+- price > SMA200: 795
+- price > EMA50: 777
+- ADX14 > 25: 377
+- RSI14 in 40-80: 358
+- RS > 0 vs NIFTY and sector: 107
+- delivery% >= 40: 70
+- relative_volume >= 1: 26
+- no earnings within 21d: 26
+- event_risk_score <= 1: 26
+- TV rating not Sell: 26
 
-## Survivors (top 45 of 45)
+## Survivors (top 26 of 26)
 
-- **KOVAI** [idea] score 95.8 — selected as idea
-- **ICICIBANK** [idea] score 93.5 — selected as idea
+- **ICICIBANK** [idea] score 93.4 — selected as idea
 - **PNB** [idea] score 93.0 — selected as idea
-- **HINDUNILVR** [rejected] score 91.0 — T1 needs more than 22 trading days (~1 month)
-- **HDFCBANK** [rejected] score 90.3 — T1 needs more than 22 trading days (~1 month)
-- **J&KBANK** [rejected] score 90.1 — T1 needs more than 22 trading days (~1 month)
-- **SUNTECK** [rejected] score 88.9 — T1 needs more than 22 trading days (~1 month)
-- **NDGL** [rejected] score 87.7 — T1 needs more than 22 trading days (~1 month)
-- **OBEROIRLTY** [idea] score 87.4 — selected as idea
+- **HDFCBANK** [rejected] score 90.2 — T1 needs more than 22 trading days (~1 month)
+- **J&KBANK** [rejected] score 90.0 — T1 needs more than 22 trading days (~1 month)
 - **EMCURE** [idea] score 87.0 — selected as idea
-- **LODHA** [rejected] score 85.5 — not selected
-- **KFINTECH** [rejected] score 85.4 — not selected
-- **MCX** [rejected] score 85.1 — not selected
+- **LODHA** [idea] score 85.4 — selected as idea
+- **MCX** [idea] score 85.2 — selected as idea
 - **DIVISLAB** [rejected] score 83.2 — unaffordable at this capital
-- **BAJFINANCE** [rejected] score 82.9 — T1 needs more than 22 trading days (~1 month)
 - **LUMAXTECH** [rejected] score 82.4 — not selected
-- **RUSTOMJEE** [rejected] score 81.0 — T1 needs more than 22 trading days (~1 month)
-- **AFFLE** [rejected] score 80.4 — T1 needs more than 22 trading days (~1 month)
-- **BANKBARODA** [rejected] score 80.1 — T1 needs more than 22 trading days (~1 month)
-- **EIHOTEL** [watchlist] score 79.7 — score in Watch band (70–80)
-- **PETRONET** [watchlist] score 79.6 — score in Watch band (70–80)
-- **GAIL** [watchlist] score 78.3 — score in Watch band (70–80)
-- **ABCAPITAL** [watchlist] score 77.3 — score in Watch band (70–80)
-- **GLAND** [watchlist] score 76.4 — score in Watch band (70–80)
-- **HONASA** [watchlist] score 76.4 — score in Watch band (70–80)
+- **EIHOTEL** [rejected] score 81.2 — not selected
+- **PETRONET** [rejected] score 81.0 — not selected
+- **AFFLE** [rejected] score 80.3 — T1 needs more than 22 trading days (~1 month)
+- **HONASA** [watchlist] score 77.9 — score in Watch band (70–80)
+- **ABCAPITAL** [watchlist] score 77.4 — score in Watch band (70–80)
 - **M&M** [watchlist] score 75.8 — score in Watch band (70–80)
 - **NRL** [watchlist] score 75.5 — score in Watch band (70–80)
 - **ANTHEM** [watchlist] score 74.7 — score in Watch band (70–80)
-- **BALKRISIND** [rejected] score 74.1 — T1 needs more than 22 trading days (~1 month)
+- **BALKRISIND** [rejected] score 74.2 — T1 needs more than 22 trading days (~1 month)
+- **SCPL** [watchlist] score 73.5 — score in Watch band (70–80)
 - **IDFCFIRSTB** [watchlist] score 73.3 — score in Watch band (70–80)
-- **ISGEC** [watchlist] score 72.4 — score in Watch band (70–80)
-- **SCPL** [watchlist] score 72.0 — score in Watch band (70–80)
-- **MRF** [rejected] score 71.5 — T1 needs more than 22 trading days (~1 month)
-- **REPCOHOME** [rejected] score 68.1 — score below Watch band
-- **TORNTPHARM** [rejected] score 66.7 — score below Watch band
-- **360ONE** [rejected] score 65.3 — score below Watch band
+- **REPCOHOME** [rejected] score 68.2 — score below Watch band
+- **360ONE** [rejected] score 65.4 — score below Watch band
 - **GLENMARK** [rejected] score 64.8 — score below Watch band
 - **ORTINGLOBE** [rejected] score 62.5 — score below Watch band
-- **UNIENTER** [rejected] score 62.5 — T1 needs more than 22 trading days (~1 month)
-- **ULTRACEMCO** [rejected] score 59.8 — score below Watch band
-- **GFLLIMITED** [rejected] score 59.5 — score below Watch band
-- **GODREJPROP** [rejected] score 56.9 — score below Watch band
-- **MEESHO** [rejected] score 51.6 — score below Watch band
-- **SHREECEM** [rejected] score 47.0 — T1 needs more than 22 trading days (~1 month)
-- **HINDPETRO** [rejected] score 42.7 — T1 needs more than 22 trading days (~1 month)
+- **UNIENTER** [rejected] score 62.4 — T1 needs more than 22 trading days (~1 month)
+- **MEESHO** [rejected] score 53.1 — score below Watch band
 
 ## Ideas
 
-### KOVAI — Buy (score 95.8)
-- Kovai Medical Center & Hospital Ltd. | risk_sector: Health Services
-- entry 6725.5 | stop 6328.25 | t1 7519.99 | t2 7917.24 | t3 8314.49 | R:R 2.0
-- qty 1 | deployed 6726.0 (6.73%) | risk ₹397.0
-
-### ICICIBANK — Buy (score 93.5)
+### ICICIBANK — Buy (score 93.4)
 - ICICI Bank Limited | risk_sector: Banks
 - entry 1685.1 | stop 1606.08 | t1 1843.15 | t2 1922.17 | t3 2001.19 | R:R 2.0
 - qty 5 | deployed 8426.0 (8.43%) | risk ₹395.0
@@ -92,15 +68,20 @@
 - entry 149.5 | stop 140.7 | t1 167.1 | t2 175.91 | t3 184.71 | R:R 2.0
 - qty 66 | deployed 9867.0 (9.87%) | risk ₹581.0
 
-### OBEROIRLTY — Buy (score 87.4)
-- Oberoi Realty Limited | risk_sector: Real Estate
-- entry 1985.9 | stop 1878.11 | t1 2201.49 | t2 2309.28 | t3 2417.07 | R:R 2.0
-- qty 5 | deployed 9930.0 (9.93%) | risk ₹539.0
-
 ### EMCURE — Buy (score 87.0)
 - Emcure Pharmaceuticals Limited | risk_sector: Health Technology
 - entry 2323.1 | stop 2179.36 | t1 2610.57 | t2 2754.31 | t3 2898.04 | R:R 2.0
 - qty 4 | deployed 9292.0 (9.29%) | risk ₹575.0
+
+### LODHA — Buy (score 85.4)
+- Lodha Developers Ltd. | risk_sector: Real Estate
+- entry 1291.8 | stop 1198.13 | t1 1479.13 | t2 1572.8 | t3 1666.46 | R:R 2.0
+- qty 7 | deployed 9043.0 (9.04%) | risk ₹656.0
+
+### MCX — Buy (score 85.2)
+- Multi Commodity Exchange of India Limited | risk_sector: NBFC & Capital Markets
+- entry 4100.7 | stop 3815.49 | t1 4671.13 | t2 4956.34 | t3 5241.55 | R:R 2.0
+- qty 2 | deployed 8201.0 (8.2%) | risk ₹570.0
 
 ## Open ledger
 
@@ -157,36 +138,36 @@
 
 ## Swing candidates (top)
 
-- BAJFINANCE: score=14 rs_nifty=4.94 deliv=68.41
-- LODHA: score=14 rs_nifty=11.8 deliv=50.73
-- GAIL: score=14 rs_nifty=2.28 deliv=79.98
-- NRL: score=14 rs_nifty=2.68 deliv=76.02
-- AFFLE: score=14 rs_nifty=7.16 deliv=47.42
-- HEROMOTOCO: score=14 rs_nifty=0.05 deliv=61.15
-- MEESHO: score=14 rs_nifty=4.01 deliv=54.5
-- ABCAPITAL: score=14 rs_nifty=6.41 deliv=71.61
-- HONASA: score=14 rs_nifty=6.81 deliv=62.35
-- MAHABANK: score=13 rs_nifty=10.24 deliv=42.93
-- RUBICON: score=13 rs_nifty=8.22 deliv=52.55
-- NITINSPIN: score=13 rs_nifty=0.83 deliv=42.95
-- MMFL: score=13 rs_nifty=12.87 deliv=49.16
-- ALEMBICLTD: score=13 rs_nifty=6.7 deliv=43.21
-- DHUNINV: score=13 rs_nifty=2.85 deliv=70.15
+- HONASA: score=14 rs_nifty=4.16 deliv=62.35
+- MEESHO: score=14 rs_nifty=1.36 deliv=54.5
+- AFFLE: score=14 rs_nifty=4.51 deliv=47.42
+- LODHA: score=14 rs_nifty=9.15 deliv=50.73
+- ABCAPITAL: score=14 rs_nifty=3.76 deliv=71.61
+- NRL: score=14 rs_nifty=0.03 deliv=76.02
+- ROLEXRINGS: score=13 rs_nifty=1.56 deliv=44.38
+- GROWW: score=13 rs_nifty=2.36 deliv=68.55
+- APLLTD: score=13 rs_nifty=12.27 deliv=65.05
+- GLENMARK: score=13 rs_nifty=3.75 deliv=63.43
+- BECTORFOOD: score=13 rs_nifty=8.46 deliv=63.38
+- PARAGMILK: score=13 rs_nifty=14.68 deliv=43.3
+- MMFL: score=13 rs_nifty=10.22 deliv=49.16
+- HMVL: score=13 rs_nifty=14.1 deliv=63.57
+- DHUNINV: score=13 rs_nifty=0.2 deliv=70.15
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.95% (bull)
-- Hang Seng: +2.11% (bull)
-- Shanghai: +3.73% (bull)
-- Kospi: +7.12% (bull)
-- Taiwan: +0.40% (bull)
-- ASX 200: +1.50% (bull)
+- Nikkei: +0.64% (bull)
+- Hang Seng: -0.79% (bear)
+- Shanghai: -0.30% (bear)
+- Kospi: +2.60% (bull)
+- Taiwan: +2.45% (bull)
+- ASX 200: +0.71% (bull)
 
 ### Europe
-- FTSE 100: +0.84% (bull)
-- DAX: +0.90% (bull)
-- Euro Stoxx 50: +1.24% (bull)
+- FTSE 100: -0.03% (neutral)
+- DAX: -0.27% (bear)
+- Euro Stoxx 50: +0.05% (neutral)
 
 ### US
 - S&P 500: +0.65% (bull)
@@ -195,10 +176,10 @@
 - US VIX: -7.77% (bull)
 
 ### Macro
-- USDINR: +0.58% (bear)
-- Crude WTI: -0.76% (bear)
-- Brent: -7.80% (bear)
-- DXY: +0.40% (bear)
+- USDINR: -0.75% (bull)
+- Crude WTI: -0.04% (neutral)
+- Brent: -7.16% (bear)
+- DXY: +0.34% (neutral)
 - US 10Y: -0.26% (neutral)
 - India ETF: +1.25% (bull)
 - EM ETF: +2.86% (bull)
@@ -207,61 +188,48 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** selective_aggressive
 
-The Indian market remains bearish with Nifty down 1.07% and VIX at a medium 16.55. FII inflows are strong while DII are net sellers, adding to downside pressure. However, Asian and European cues are bullish, keeping overall risk at medium. Select sectors like health services and banks show resilience in the Parkhu scores.
+The Indian market remains in a bullish regime with Nifty up 2.12% and medium VIX at 16.16, supported by strong FII inflows and positive Asian cues. Banking stocks dominate the top ideas while health tech and real estate show upside. However, several open positions face thinning ADX trends, prompting tighter risk management.
 
-- **KOVAI** [consider_entry/high] entry=6725.5 stop=6328.25 t1=7519.99 hold=16d — Parkhu score 95.8, 2R target, health services sector resilient despite market weakness
-- **ICICIBANK** [consider_entry/high] entry=1685.1 stop=1606.08 t1=1843.15 hold=16d — Score 93.5, strong bank fundamentals, 2R upside in a bearish backdrop
-- **PNB** [consider_entry/high] entry=149.5 stop=140.7 t1=167.1 hold=17d — Score 93.0, bank exposure with clear 2R risk‑reward
-- **OBEROIRLTY** [consider_entry/medium] entry=1985.9 stop=1878.11 t1=2201.49 hold=16d — Score 87.4, real‑estate undervalued, 2R target aligns with sector rebound potential
-- **EMCURE** [consider_entry/medium] entry=2323.1 stop=2179.36 t1=2610.57 hold=17d — Score 87.0, health‑tech growth driver, 2R upside
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial bank, trail stop to breakeven
-- **ICICIBANK** [manage_open/high] entry=1685.1 stop=1606.08 t1=1843.15 hold=16d — T2 reached, trail remainder toward T3 1,704.41
+- **ICICIBANK** [consider_entry/high] entry=1685.1 stop=1606.08 t1=1843.15 hold=16d — Parkhu score 93.4, entry 1685.1, 2R target, bullish bank sector
+- **PNB** [consider_entry/high] entry=149.5 stop=140.7 t1=167.1 hold=17d — Score 93.0, entry 149.5, strong bank upside
+- **EMCURE** [consider_entry/high] entry=2323.1 stop=2179.36 t1=2610.57 hold=17d — Score 87.0, health tech play, entry 2323.1
+- **LODHA** [consider_entry/high] entry=1291.8 stop=1198.13 t1=1479.13 hold=17d — Score 85.4, real estate rebound, entry 1291.8
+- **MCX** [consider_entry/high] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Score 85.2, NBFC/cap markets exposure, entry 4100.7
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 hit, price 511.55, partial profit, trail stop to breakeven
+- **ICICIBANK** [manage_open/high] entry=1685.1 stop=1606.08 t1=1843.15 hold=16d — T2 hit, price 1685.1, trail remainder toward T3
 - **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX weakening, tighten stop
 - **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX weakening, tighten stop
-- **ACUTAAS** [manage_open/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Trend no longer tradeable, review or exit
-- **GLENMARK** [watch/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — Strong MFE but no explicit action trigger
-- **LUMAXTECH** [watch/medium] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — Good upside, monitor for trend confirmation
-- **SOUTHBANK** [watch/medium] entry=58.68 stop=54.9 t1=66.23 hold=16d — Modest gain, hold pending further move
-- **PETRONET** [watch/medium] entry=329.8 stop=314.34 t1=360.71 hold=16d — Small MFE, stay alert
-- **BAJFINANCE** [watch/medium] entry=1115.0 stop=1053.76 t1=1237.49 hold=17d — Near stop, watch for reversal
+- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX weakening, review position
 
 ### AI stock reviews
 
-- **KOVAI** [high] Kovai Medical Center shows a strong bullish technical setup with a 32.8 ADX indicating a robust trend and RSI at 67 suggesting upward momentum. The stock trades near its 52‑week high with high delivery (71.27%) and outperforms both the Nifty and its health services sector, making it suitable for a short‑term swing of up to a month.
-  - catalysts: Quarterly earnings beat expectations, Positive regulatory approvals for new services, Sector tailwinds from increased healthcare spending
-  - risks: Broader market weakness in a bearish regime, Potential slowdown in patient volumes, Regulatory scrutiny or policy changes
-  - watch: A break below the stop level of 6328.25 would invalidate the trade, while a move toward the t1 target of 7519.99 with sustained volume confirms the upside bias.
-- **ICICIBANK** [high] ICICI Bank is in a strong bullish trend despite a broader bearish market, with ADX above 50 and RSI near 70 indicating robust momentum. The stock trades near its 52‑week high, outperforms Nifty and its banking peers, and aligns with the provided entry (1685.1) and T1 (1843.15) targets, making it suitable for a ≤1‑month swing.
-  - catalysts: Upcoming earnings release with potential beat, Improving credit growth and loan book expansion, Expectations of policy rate cuts boosting banking margins
-  - risks: Rising non‑performing assets could pressure sentiment, Broader macro bearish pressure may outweigh sector strength, Higher interest rates could compress net interest margins
-  - watch: A break below the stop level of 1606.08 would invalidate the trade, while failure to breach the entry price with weakening momentum could also signal caution.
-- **PNB** [high] Punjab National Bank shows a strong short‑term bullish setup with a bullish trend label, ADX above 45 and RSI near 70, indicating momentum that can sustain a 1‑month swing. The stock trades near its 52‑week high with a modest pull‑back, and the entry at 149.5 offers upside to the target of 167.1 within the projected 17‑day horizon.
-  - catalysts: Upcoming earnings release in ~2 weeks, Potential RBI policy easing favoring banks, Improving credit growth in the banking sector
-  - risks: Escalating credit defaults in the banking sector, Broader market bearishness affecting risk assets, Unexpected earnings miss or guidance downgrade
-  - watch: A break below the stop at 140.7 or a significant earnings miss would invalidate the trade; confirmation of price approaching the 167.1 target with sustained volume supports the thesis.
-- **OBEROIRLTY** [high] The stock is trading near its 52‑week high with a bullish trend, ADX above 30 and strong relative strength (+8.5% vs Nifty) indicating momentum that can be captured in a short‑term swing of under a month. The entry at the current price offers a 2:1 reward‑to‑risk to the T1 target of 2201.49 within the estimated 16‑day horizon.
-  - catalysts: Upcoming earnings in ~55 days, Potential RBI policy easing boosting real estate demand, Quarterly sales momentum in luxury segment, Positive sector tailwinds from housing demand
-  - risks: Bearish overall market regime could pressure the stock, RSI at 74 suggests overbought conditions, Earnings miss could trigger sharp pullback, Policy slowdown or higher interest rates
-  - watch: A break below the stop level of 1878.11 or failure to stay above the entry would invalidate the trade; a decisive move above 2201.49 would confirm the upside.
-- **EMCURE** [high] Emcure Pharmaceuticals displays a strong bullish setup with a high ADX (50), elevated RSI (68), and robust delivery (74.8%), outpacing both the Nifty and its health‑technology peers. The stock trades just 4.4% below its 52‑week high, offering upside to the target of 2,610.57 within an estimated 17‑day horizon, delivering a 2:1 risk‑reward profile. Its recent 25% one‑month return and buy‑rated technical rating further support a short‑term swing trade in a bearish market environment.
-  - catalysts: Potential drug approval announcements, Sector tailwinds from healthcare demand, Positive earnings momentum
-  - risks: Regulatory or approval setbacks, Earnings miss or guidance downgrade, Broader market pressure in a bearish regime
-  - watch: A break below the stop level of 2,179.36 would invalidate the trade, while failure to sustain momentum above the 2,500 resistance could cap upside.
+- **ICICIBANK** [high] ICICI Bank is in a strong bullish trend with ADX above 50 and RSI near 70, indicating robust momentum. The stock trades near its 52‑week high, shows high delivery and outperforms both Nifty and its banking peers, supporting a short‑term upside to the T1 target within a month.
+  - catalysts: Upcoming earnings beat, Positive banking sector sentiment, Rising interest rates, Policy support for credit growth
+  - risks: Earnings miss, Deteriorating asset quality, Regulatory crackdown, Broader market pullback
+  - watch: A miss on earnings or a drop in ADX below 30 would invalidate the setup; breaching the stop at 1606.08 also signals exit.
+- **PNB** [high] Punjab National Bank is in a strong bullish trend with a high ADX of 49 and a robust delivery percentage of 63%, indicating strong buying interest. The stock is trading near its 52‑week high and has outperformed both the Nifty and its banking peers, making a short‑term upside to the 167.1 target realistic within the next month.
+  - catalysts: Positive earnings momentum, RBI policy easing, Improving credit growth, Government disinvestment plans
+  - risks: Rising NPA levels, Policy tightening, Macro slowdown, Valuation compression
+  - watch: A break below the 140.7 stop or a sharp RSI move above 80 would invalidate the trade; a sustained ADX drop below 30 could also signal weakening momentum.
+- **EMCURE** [high] Emcure Pharmaceuticals exhibits strong bullish momentum with an ADX above 50, RSI near 68, and a delivery percentage of 74.8%, outpacing both Nifty and its health‑technology sector. The stock is trading just below its 52‑week high and offers a roughly 2:1 risk‑reward to the first target, making it apt for a ≤1‑month swing trade.
+  - catalysts: Earnings release in ~72 days, Potential positive clinical trial outcomes, Regulatory approvals in health sector, Favourable sector tailwinds
+  - risks: Earnings miss or guidance downgrade, Regulatory setbacks or trial failures, Broad market correction, Currency volatility affecting imports/exports
+  - watch: A break below the stop level of 2179.36 or inability to stay above the entry price would invalidate the trade; a decisive move above the T1 target of 2610.57 confirms the upside thesis.
+- **LODHA** [high] Lodha Developers is in a strong bullish trend with a Parkhu score of 85.4, a 24% 1‑month return and a clear technical setup that targets a 2:1 reward in under a month. The entry at the current price, tight stop and near‑term target align with the 17‑day hold estimate, making it a suitable short‑term swing in the current bullish regime.
+  - catalysts: Upcoming earnings in ~2 weeks, Favorable housing policy reforms, Strong demand for premium residential projects, Improving macro sentiment in Indian real estate
+  - risks: Unexpected earnings miss, Rising interest rates affecting financing, Regulatory or land‑use delays, Broader market pullback
+  - watch: A break below the stop at 1198.13 or failure to breach the 1479.13 target within 20 days would invalidate the thesis; a sharp earnings miss would also trigger a reassessment.
+- **MCX** [high] With the market in a bullish regime and MCX showing a strong uptrend (ADX 29.8, RSI 74), the stock is positioned near its 52‑week high and has delivered ~27% return in the past month. The entry at 4100.7 aligns with the current price, offering a risk‑reward of 2:1 to the first target of 4671.13 within a 16‑day horizon, making it suitable for a ≤1‑month swing.
+  - catalysts: Upcoming earnings release in ~58 days, Potential increase in commodity trading volumes, Regulatory support for exchange platforms
+  - risks: Higher than expected earnings miss, Adverse regulatory changes, Broad market pullback increasing VIX
+  - watch: A break below the stop at 3815.49 or a sharp decline in delivery percentage would invalidate the trade; conversely, sustained buying pressure pushing price toward the T1 target confirms the thesis.
 
 ### Claude feed
 
-Regime: Bearish Nifty, Medium VIX, FII net inflow, DII net outflow. Stance: defensive. Top ideas: KOVAI, ICICIBANK, PNB (high scores, 2R targets). Caveats: 35% score points missing, governance data absent, R:R floor not independently filtered, hold periods are estimates, no win‑rate history.
+Regime: Bullish; Stance: selective_aggressive; Top ideas: ICICIBANK, PNB, EMCURE, LODHA, MCX; Caveats: score coverage 65%, missing news/institutional data, ADX thinning on several opens, R:R based on static 2R.
 
-
-## Market news (AI top impact)
-
-1. **[high]** Press Release: QIP Allotment of 39,07,431 Equity Shares (QPOWER) — Large equity issuance via QIP can dilute existing shares, affect liquidity and may influence sector sentiment, especially in the electrical equipment space.
-2. **[low]** Monthly Business Updates (FORCEMOT) — Routine monthly update; unlikely to alter market perception or index movement.
-3. **[low]** Scheme of Arrangement Update (SAPPHIRE) — Standard corporate restructuring announcement; minimal immediate impact on market indices.
-4. **[low]** Bagging/Receiving of Orders/Contracts (AGASTYAEN) — Typical order receipt; does not signal significant change in company fundamentals or market sentiment.
-5. **[low]** Disclosure of Material Issue (PCJEWELLER) — Meeting outcome of QIP committee; unless it signals major changes, it is unlikely to sway market-wide sentiment.
 
 ## Deep-dive URLs (after push)
 
