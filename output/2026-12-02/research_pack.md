@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-02
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-02T16:43:52.547047+05:30
+- **generated_at_ist:** 2026-12-02T18:10:10.022156+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -9,80 +9,76 @@
 - market_regime: **Bearish**
 - nifty: Bearish (-0.86%)
 - india_vix: 16.09 (Medium)
-- fii_net: 604.06 | dii_net: -119.36
+- fii_net: 1288.4 | dii_net: 2268.03
 - overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
-- universe: 3253
-- trend = Bullish: 1051
-- price > SMA200: 807
-- price > EMA50: 789
-- ADX14 > 25: 382
-- RSI14 in 40-80: 355
+- universe: 3251
+- trend = Bullish: 1060
+- price > SMA200: 806
+- price > EMA50: 788
+- ADX14 > 25: 384
+- RSI14 in 40-80: 357
 - RS > 0 vs NIFTY and sector: 154
 - delivery% >= 40: 95
-- relative_volume >= 1: 27
-- no earnings within 21d: 27
-- event_risk_score <= 1: 27
-- TV rating not Sell: 27
+- relative_volume >= 1: 23
+- no earnings within 21d: 23
+- event_risk_score <= 1: 23
+- TV rating not Sell: 23
 
-## Survivors (top 27 of 27)
+## Survivors (top 23 of 23)
 
-- **RACLGEAR** [idea] score 91.9 — selected as idea
-- **OBEROIRLTY** [idea] score 89.4 — selected as idea
-- **SUNTECK** [rejected] score 88.2 — T1 needs more than 22 trading days (~1 month)
-- **EMCURE** [idea] score 87.0 — selected as idea
-- **NDGL** [idea] score 86.0 — selected as idea
-- **LODHA** [idea] score 85.6 — selected as idea
-- **KRISHNADEF** [rejected] score 84.6 — not selected
-- **DIVISLAB** [rejected] score 84.1 — unaffordable at this capital
-- **METROPOLIS** [rejected] score 82.1 — not selected
-- **SUKHJITS** [rejected] score 81.4 — T1 needs more than 22 trading days (~1 month)
-- **APLLTD** [rejected] score 80.4 — not selected
-- **STEL** [watchlist] score 79.8 — score in Watch band (70–80)
-- **MEDANTA** [watchlist] score 78.1 — score in Watch band (70–80)
-- **AARTIDRUGS** [watchlist] score 77.8 — score in Watch band (70–80)
-- **MINDACORP** [watchlist] score 74.2 — score in Watch band (70–80)
-- **TRENT** [rejected] score 66.0 — score below Watch band
-- **PARAGMILK** [rejected] score 63.7 — score below Watch band
-- **TREL** [rejected] score 60.6 — score below Watch band
-- **GFLLIMITED** [rejected] score 60.0 — score below Watch band
-- **THELEELA** [rejected] score 59.0 — score below Watch band
-- **UNIENTER** [rejected] score 57.3 — T1 needs more than 22 trading days (~1 month)
-- **TIL** [rejected] score 56.6 — T1 needs more than 22 trading days (~1 month)
-- **KALAMANDIR** [rejected] score 56.3 — T1 needs more than 22 trading days (~1 month)
-- **DBSTOCKBRO** [rejected] score 55.4 — score below Watch band
-- **RADIOCITY** [rejected] score 54.1 — score below Watch band
-- **ULTRACEMCO** [rejected] score 52.8 — T1 needs more than 22 trading days (~1 month)
-- **GODREJPROP** [rejected] score 52.7 — score below Watch band
+- **RACLGEAR** [idea] score 92.2 — selected as idea
+- **OBEROIRLTY** [idea] score 89.8 — selected as idea
+- **SUNTECK** [rejected] score 87.8 — T1 needs more than 22 trading days (~1 month)
+- **EMCURE** [idea] score 87.2 — selected as idea
+- **NDGL** [idea] score 84.8 — selected as idea
+- **DIVISLAB** [rejected] score 84.3 — unaffordable at this capital
+- **METROPOLIS** [idea] score 82.1 — selected as idea
+- **STEL** [rejected] score 80.1 — not selected
+- **APLLTD** [watchlist] score 79.8 — score in Watch band (70–80)
+- **SUKHJITS** [rejected] score 78.7 — T1 needs more than 22 trading days (~1 month)
+- **MEDANTA** [watchlist] score 77.6 — score in Watch band (70–80)
+- **MINDACORP** [watchlist] score 74.4 — score in Watch band (70–80)
+- **ORCHPHARMA** [rejected] score 65.2 — score below Watch band
+- **GLENMARK** [rejected] score 63.0 — score below Watch band
+- **TREL** [rejected] score 59.9 — score below Watch band
+- **GFLLIMITED** [rejected] score 58.8 — score below Watch band
+- **THELEELA** [rejected] score 58.6 — score below Watch band
+- **UNIENTER** [rejected] score 57.7 — T1 needs more than 22 trading days (~1 month)
+- **TIL** [rejected] score 56.2 — T1 needs more than 22 trading days (~1 month)
+- **DBSTOCKBRO** [rejected] score 55.6 — score below Watch band
+- **RADIOCITY** [rejected] score 53.7 — score below Watch band
+- **GODREJPROP** [rejected] score 53.4 — score below Watch band
+- **ULTRACEMCO** [rejected] score 53.2 — T1 needs more than 22 trading days (~1 month)
 
 ## Ideas
 
-### RACLGEAR — Buy (score 91.9)
+### RACLGEAR — Buy (score 92.2)
 - RACL Geartech Ltd | risk_sector: Producer Manufacturing
 - entry 1689.2 | stop 1554.06 | t1 1959.47 | t2 2094.61 | t3 2229.74 | R:R 2.0
 - qty 5 | deployed 8446.0 (8.45%) | risk ₹676.0
 
-### OBEROIRLTY — Buy (score 89.4)
+### OBEROIRLTY — Buy (score 89.8)
 - Oberoi Realty Limited | risk_sector: Real Estate
 - entry 1955.5 | stop 1848.56 | t1 2169.38 | t2 2276.31 | t3 2383.25 | R:R 2.0
 - qty 5 | deployed 9778.0 (9.78%) | risk ₹535.0
 
-### EMCURE — Buy (score 87.0)
+### EMCURE — Buy (score 87.2)
 - Emcure Pharmaceuticals Limited | risk_sector: Health Technology
 - entry 2227.4 | stop 2072.04 | t1 2538.11 | t2 2693.47 | t3 2848.82 | R:R 2.0
 - qty 4 | deployed 8910.0 (8.91%) | risk ₹621.0
 
-### NDGL — Buy (score 86.0)
+### NDGL — Buy (score 84.8)
 - Naga Dhunseri Group Ltd | risk_sector: NBFC & Capital Markets
 - entry 2774.2 | stop 2639.79 | t1 3200.0 | t2 3334.41 | t3 3468.81 | R:R 3.17
 - qty 3 | deployed 8323.0 (8.32%) | risk ₹403.0
 
-### LODHA — Buy (score 85.6)
-- Lodha Developers Ltd. | risk_sector: Real Estate
-- entry 1248.4 | stop 1150.02 | t1 1445.15 | t2 1543.53 | t3 1641.9 | R:R 2.0
-- qty 8 | deployed 9987.0 (9.99%) | risk ₹787.0
+### METROPOLIS — Buy (score 82.1)
+- Metropolis Healthcare Ltd. | risk_sector: Health Services
+- entry 614.95 | stop 575.22 | t1 694.41 | t2 734.14 | t3 773.87 | R:R 2.0
+- qty 16 | deployed 9839.0 (9.84%) | risk ₹636.0
 
 ## Open ledger
 
@@ -128,7 +124,8 @@
 - **PNB** status=open entry=149.5 last=149.83 mfe=2.08 mae=-1.84 opened=2026-11-30
 - **NDGL** status=open entry=2769.3 last=2774.2 mfe=1.83 mae=-1.24 opened=2026-12-01
 - **KRISHNADEF** status=open entry=1426.4 last=1427.9 mfe=2.04 mae=-1.39 opened=2026-12-02
-- **RACLGEAR** status=open entry=1689.2 last=1689.2 mfe=0.0 mae=0.0 opened=2026-12-02
+- **METROPOLIS** status=open entry=614.95 last=614.95 mfe=0.0 mae=0.0 opened=2026-12-02
+- **RACLGEAR** status=open entry=1689.2 last=1689.2 mfe=5.93 mae=-1.02 opened=2026-12-02
 
 ## Needs action
 
@@ -138,7 +135,6 @@
 - **ICICIBANK**: BANK MORE — T2 REACHED — ₹1,650.00 above T2 ₹1,647.63 — trail the remainder toward T3 ₹1,704.41
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹519.35 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: TIGHTEN / REVIEW — ADX 23 — trend no longer tradeable — one condition gone, thesis thinning
-- **MODIS**: EXIT — STOP HIT — session low at/below stop ₹422.97 (last ₹450.20)
 - **TFCILTD**: TIGHTEN / REVIEW — ADX 21 — trend no longer tradeable — one condition gone, thesis thinning
 
 ## Closed today
@@ -147,21 +143,21 @@
 
 ## Swing candidates (top)
 
-- OBEROIRLTY: score=15 rs_nifty=8.3 deliv=53.21
-- LODHA: score=15 rs_nifty=10.45 deliv=56.37
-- MINDACORP: score=14 rs_nifty=4.54 deliv=46.51
-- PARAGMILK: score=14 rs_nifty=31.73 deliv=41.02
-- TIL: score=14 rs_nifty=3.24 deliv=64.69
-- KRISHNADEF: score=14 rs_nifty=3.8 deliv=42.71
-- AARTIDRUGS: score=14 rs_nifty=0.84 deliv=45.69
-- TREL: score=14 rs_nifty=7.36 deliv=81.24
-- RACLGEAR: score=14 rs_nifty=12.22 deliv=51.27
-- MEDANTA: score=14 rs_nifty=2.44 deliv=59.22
-- DBSTOCKBRO: score=14 rs_nifty=5.62 deliv=77.46
-- SIEMENS: score=13 rs_nifty=2.17 deliv=40.95
-- SAKHTISUG: score=13 rs_nifty=15.89 deliv=64.99
-- JYOTICNC: score=13 rs_nifty=11.6 deliv=46.64
-- TEXRAIL: score=13 rs_nifty=13.02 deliv=43.89
+- OBEROIRLTY: score=15 rs_nifty=8.3 deliv=57.98
+- MEDANTA: score=14 rs_nifty=2.44 deliv=52.35
+- TIL: score=14 rs_nifty=3.24 deliv=63.34
+- MINDACORP: score=14 rs_nifty=4.54 deliv=48.3
+- LODHA: score=14 rs_nifty=10.45 deliv=38.82
+- DBSTOCKBRO: score=14 rs_nifty=5.62 deliv=95.63
+- RACLGEAR: score=14 rs_nifty=12.22 deliv=55.5
+- ORCHPHARMA: score=14 rs_nifty=15.35 deliv=40.5
+- TREL: score=14 rs_nifty=7.36 deliv=71.82
+- PARAGMILK: score=13 rs_nifty=31.73 deliv=37.45
+- ASAHIINDIA: score=13 rs_nifty=19.14 deliv=43.84
+- THELEELA: score=13 rs_nifty=1.27 deliv=48.4
+- YATHARTH: score=13 rs_nifty=5.95 deliv=48.13
+- METROPOLIS: score=13 rs_nifty=0.8 deliv=55.08
+- SKFINDUS: score=13 rs_nifty=0.07 deliv=51.64
 
 ## World markets (India cues)
 
@@ -174,21 +170,21 @@
 - ASX 200: +0.75% (bull)
 
 ### Europe
-- FTSE 100: +0.54% (bull)
-- DAX: +0.43% (bull)
-- Euro Stoxx 50: +0.67% (bull)
+- FTSE 100: +0.64% (bull)
+- DAX: +0.68% (bull)
+- Euro Stoxx 50: +0.82% (bull)
 
 ### US
 - S&P 500: +0.81% (bull)
 - Nasdaq: +1.31% (bull)
 - Dow: +0.22% (bull)
-- US VIX: +2.39% (bear)
+- US VIX: +0.21% (neutral)
 
 ### Macro
 - USDINR: +0.77% (bear)
-- Crude WTI: +1.49% (bull)
-- Brent: +1.55% (bull)
-- DXY: +0.07% (neutral)
+- Crude WTI: +1.57% (bull)
+- Brent: +1.53% (bull)
+- DXY: +0.02% (neutral)
 - US 10Y: +2.66% (bear)
 - India ETF: -0.86% (bear)
 - EM ETF: +1.10% (bull)
@@ -197,55 +193,54 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** selective_aggressive
+- **stance:** defensive
 
-The Indian market remains bearish with Nifty down 0.86% and VIX at a medium 16.09, indicating cautious sentiment. Foreign Institutional Investors are net buyers (+604 mn) while Domestic Institutional Investors are net sellers (-119 mn). Asian and European cues are bullish, offering potential tailwinds. Risk remains medium as trend weakness persists across many sectors.
+Nifty remains in a bearish trend with a -0.86% move and VIX at a medium 16.09, indicating moderate volatility. FII net inflows of 1.29bn and DII net inflows of 2.27bn suggest some liquidity support, while Asian and European cues are bullish. Overall risk is assessed as medium in a bear‑dominated domestic backdrop.
 
-- **RACLGEAR** [consider_entry/high] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Parkhu score 91.9, 2R target, manufacturing sector upside in a bearish backdrop
-- **OBEROIRLTY** [consider_entry/high] entry=1955.5 stop=1848.56 t1=2169.38 hold=17d — Parkhu score 89.4, solid 2R upside, real‑estate rebound potential
-- **EMCURE** [consider_entry/high] entry=2227.4 stop=2072.04 t1=2538.11 hold=17d — Parkhu score 87.0, health‑tech growth, 2R risk‑reward
-- **NDGL** [consider_entry/high] entry=2774.2 stop=2639.79 t1=3200.0 hold=13d — Parkhu score 86.0, NBFC sector undervalued, 3.2R upside
-- **LODHA** [consider_entry/high] entry=1248.4 stop=1150.02 t1=1445.15 hold=17d — Parkhu score 85.6, real‑estate exposure, 2R target
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 reached, bank partial and trail stop to breakeven
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, add to bank and trail remaining toward T3
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, bank partial and move stop to breakeven
-- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX trend lost, tighten stop and review thesis
-- **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX trend lost, tighten stop and review
-- **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX trend lost, tighten stop and review
+- **RACLGEAR** [consider_entry/high] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Parkhu score 92.2, 2R target at 1959.47, entry 1689.2 fits risk appetite despite bearish market.
+- **OBEROIRLTY** [consider_entry/medium] entry=1955.5 stop=1848.56 t1=2169.38 hold=17d — Score 89.8, real‑estate exposure but 2R target at 2169.38 offers upside.
+- **EMCURE** [consider_entry/medium] entry=2227.4 stop=2072.04 t1=2538.11 hold=17d — Score 87.2, health‑tech defensive tilt, 2R target at 2538.11.
+- **NDGL** [consider_entry/medium] entry=2774.2 stop=2639.79 t1=3200.0 hold=13d — Score 84.8, strong 3.17 R:R at 3200, but NBFC sector risk in bear market.
+- **METROPOLIS** [consider_entry/medium] entry=614.95 stop=575.22 t1=694.41 hold=17d — Score 82.1, health services, 2R target at 694.41.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial bank, trail stop to breakeven 459.0.
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 hit at 2912.4, bank part, move stop to breakeven 2481.8.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, add to position, trail stop toward T3 1704.41.
+- **ALIVUS** [manage_open/medium] entry=1447.6 stop=1332.73 t1=1677.35 hold=14d — ADX thinning, tighten stop and review.
+- **TFCILTD** [manage_open/medium] entry=157.96 stop=146.05 t1=181.78 hold=17d — ADX thinning, tighten stop and review.
+- **ACUTAAS** [manage_open/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Trend no longer tradeable, review thesis.
 
 ### AI stock reviews
 
-- **RACLGEAR** [high] RACL Geartech shows a strong bullish technical setup with a 2‑month return of 23.6% and a bullish trend label, ADX above 25 and RSI in the mid‑60s, indicating momentum that can be captured within a typical two‑week swing horizon. Its relative strength outperforms both Nifty (+12.2%) and its sector (+12.6%), and the delivery percentage above 50% suggests genuine buying interest, making a ≤1‑month trade plausible.
-  - catalysts: Quarterly earnings beat expectations, Announcement of new automotive component contracts, Favorable macro tailwinds for producer manufacturing, Improved export orders
-  - risks: Persisting bearish market regime, Rising raw material costs, Execution delays on new orders, Regulatory policy shifts affecting manufacturing
-  - watch: A break below the stop level of 1554.06 or a sharp fall in ADX below 20 would invalidate the trade, while a move toward the T1 target of 1959.47 with sustained volume confirms the thesis.
-- **OBEROIRLTY** [high] Oberoi Realty shows a strong bullish momentum with an ADX above 40 and RSI near 70, indicating a robust uptrend that aligns with the target’s 17‑day horizon. The stock is outperforming both the Nifty and its sector, trading close to its 52‑week high, making it a suitable ≤1‑month swing candidate.
-  - catalysts: Continued demand for premium residential projects, Potential policy support for real estate sector, Positive earnings momentum post‑earnings release
-  - risks: Bearish overall market regime could pressure the stock, Rising interest rates affecting financing costs, Execution risk in project deliveries
-  - watch: A break below the stop level of 1848.56 would invalidate the trade; failure to sustain above the entry or a sharp pullback in the broader market would also be warning signs.
-- **EMCURE** [high] Emcure Pharma shows a strong bullish trend with high ADX and solid outperformance versus Nifty and its health‑tech sector, while the price is still 8% below its 52‑week high, offering upside potential within a 17‑day target horizon. The entry at the current market price aligns with a risk‑reward of 2:1, making it suitable for a sub‑month swing.
-  - catalysts: Upcoming earnings in ~2 months may boost momentum, Potential regulatory approvals for new drug pipeline, Positive sector rotation into health‑technology
-  - risks: Earnings miss could trigger downside, Regulatory setbacks on product approvals, Broader market bearishness persists
-  - watch: A break below the stop at 2072.04 or a failure to hold above the entry would invalidate the trade; a move past the T1 target of 2538.11 would signal a possible extension.
-- **NDGL** [high] NDGL is in a strong bullish trend with an ADX of 38.7 and RSI above 70, outpacing both the Nifty and its sector over the past month, delivering a 20% gain. The entry at 2774.2 offers a clear upside to the 3200 target within the projected 13‑day horizon, delivering a risk‑reward of over 3:1, making it suitable for a sub‑month swing.
-  - catalysts: Q3 earnings release, Favorable NBFC regulatory reforms, Potential credit rating upgrade, Sector credit demand surge
-  - risks: Bearish overall market regime, Elevated valuation levels, Liquidity constraints in NBFC sector, Regulatory tightening risk
-  - watch: A break below the stop level of 2639.79 or a sharp drop in ADX below 25 would invalidate the setup; failure to sustain price above 2800 may also signal weakening momentum.
-- **LODHA** [high] Lodha Developers shows a bullish technical trend with ADX above 25 and RSI in the 60s, indicating strong momentum. The stock is trading near its 52‑week high, outperforming both Nifty and its sector, supporting a short‑term upside target within a month.
-  - catalysts: Upcoming earnings release, Potential easing of housing policy, Positive quarterly construction data
-  - risks: Broad market bearishness, Real estate regulatory changes, Missed earnings expectations
-  - watch: A break below the stop at 1150.02 or failure to hold above the entry would invalidate the trade; a move past the T1 target of 1445.15 would confirm the upside.
+- **RACLGEAR** [high] RACL Geartech shows a bullish trend with strong ADX and RSI, and a 23.6% 1‑month return while still 12% below its 52‑week high, offering upside to the target of 1959.47 within a 2‑month risk‑reward. The entry at 1689.2 aligns with a 14‑day hold horizon, fitting a ≤1‑month swing in a bearish market regime.
+  - catalysts: Quarterly earnings beat, New contract win in automotive sector, Improved delivery percentage indicating demand
+  - risks: Broader market weakness could pressure price, Potential slowdown in manufacturing demand, Higher input costs affecting margins
+  - watch: A break below the stop at 1554.06 or a failure to hold above 1700 would invalidate the swing; a move past 1959.47 confirms the target.
+- **OBEROIRLTY** [high] Oberoi Realty shows strong bullish momentum with a high ADX (42) and RSI near 69, supported by a robust delivery percentage of 58% and a 19.6% one‑month price gain. The target of 2169.38 offers a 2:1 reward‑to‑risk on a 17‑day horizon, fitting comfortably within a ≤1‑month swing timeframe.
+  - catalysts: Potential sector recovery in Indian real estate, Improving macro sentiment as VIX eases, Upcoming earnings release in ~2 months could reinforce trend
+  - risks: Bearish overall market regime may suppress upside, RSI near overbought levels could trigger a pullback, High valuation risk if broader sentiment turns negative
+  - watch: A break below the stop level of 1848.56 or a sharp fall in ADX below 30 would invalidate the trade; conversely, price approaching the T1 target with sustained ADX strength confirms the thesis.
+- **EMCURE** [medium] Emcure Pharmaceuticals shows a strong short‑term bullish bias with a 17.8% one‑month price gain, a robust ADX above 45 indicating a firm trend, and a neutral RSI suggesting room for upside. Relative strength outperforms both the Nifty (+6.4%) and its health‑tech sector (+8.6%) while still sitting 8.3% below its 52‑week high, offering clear upside potential within the 17‑day target horizon. The projected 2:1 reward‑to‑risk and a clear entry‑stop‑target framework make it a suitable ≤1‑month swing in a medium‑risk environment.
+  - catalysts: Potential drug approval announcements, Sector tailwinds from increased healthcare spending, Positive analyst coverage or upgrades
+  - risks: Bearish overall market regime could suppress gains, Regulatory setbacks or adverse trial results, Higher‑than‑expected competition in the pharma space
+  - watch: A break below the 2072 stop or a sharp drop in ADX below 30 would invalidate the trade, while a move toward the 2538 target on strong volume confirms the thesis.
+- **NDGL** [high] NDGL is in a strong bullish momentum phase, as indicated by an ADX of 38.7 and RSI above 70, and it is trading near a 13‑day hold target of 3200 with a risk‑reward of over 3:1. The stock’s relative strength versus the Nifty (+9.2%) and its sector (+4.7%) plus a 20% one‑month gain support a short‑term upside swing despite a broader bearish market.
+  - catalysts: Q3 earnings beat expectations, NBFC sector policy support, Improved loan book quality, Positive foreign fund inflows
+  - risks: Bearish market pressure, Overbought RSI may trigger pullback, Liquidity constraints in NBFC sector, Regulatory tightening
+  - watch: A break below the stop at 2639.79 or a fall of ADX below 25 would invalidate the trade; a sharp drop in RSI below 55 could also signal reversal.
+- **METROPOLIS** [high] Metropolis Healthcare displays strong bullish technicals with ADX above 30 and RSI in the upper zone, indicating robust momentum. The price is near its 52‑week high and the target of 694.41 is reachable within the 17‑day horizon, making it suitable for a ≤1‑month swing.
+  - catalysts: Quarterly earnings beat, Launch of new diagnostic services, Rising demand for health services
+  - risks: Broad market sell‑off, Regulatory scrutiny, Missed earnings expectations
+  - watch: A break below the stop level of 575.22 invalidates the setup; failure to reach the T1 target of 694.41 within about 20 days may signal weakening momentum.
 
 ### Claude feed
 
-Regime: Bearish Nifty, Medium VIX, FII net inflow, DII net outflow, Asian/European bullish cues. Stance: selective_aggressive. Top ideas: RACLGEAR, OBEROIRLTY, EMCURE (high Parkhu scores, 2R+ targets). Open positions need action on GLENMARK, ICICIBANK, KOTAKBANK (bank partial/ add) and tightening on ACUTAAS, ALIVUS, TFCILTD. Caveats: scores provisional (35% missing), governance data absent, R:R based on static assumptions, no win‑rate history.
+Regime: Bearish Nifty, Medium VIX, Asian/EU bullish cues. Stance: Defensive. Top ideas: RACLGEAR, OBEROIRLTY, EMCURE, NDGL, METROPOLIS. Caveats: Scores provisional (35% missing), governance data absent, risk‑reward constant may veto universe, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Analysts/Institutional Investor Meet/Con. Call Updates (WIPRO) — Analyst meeting can shift investor sentiment in the IT sector, potentially lifting the NIFTY IT index and influencing overall market risk perception.
-2. **[high]** Certificate under SEBI (Depositories and Participants) Regulations, 2018 (SHRIRAMFIN) — Regulatory compliance issue raises risk sentiment in the finance sector, affecting the NIFTY Finance index and broader market confidence.
-3. **[medium]** Press Release (JPL) — Accenture and Jio partnership could boost telecom and IT growth, impacting NIFTY IT and NIFTY Telecom indices and overall market optimism.
+1. **[high]** Heads UP Ventures Limited releases unaudited financial results for Q3 2026 (HEADSUP) — Quarterly earnings can influence investor sentiment and sector indices; potential upside/downside for the company and peers.
+2. **[high]** Goyal Aluminiums divests stake in Wroley E India Private Limited (GOYALALUM) — Divestment may signal strategic shift, affect aluminum sector valuations and investor confidence.
 
 ## Deep-dive URLs (after push)
 
