@@ -5,8 +5,8 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-03",
-  "generated_at_ist": "2026-12-03T03:34:03.837632+05:30",
-  "duration_seconds": 338.9,
+  "generated_at_ist": "2026-12-03T06:10:11.139059+05:30",
+  "duration_seconds": 348.9,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
@@ -14,22 +14,22 @@
       "agent": "tradingview",
       "status": "ok",
       "rows": 3235,
-      "seconds": 3.3
+      "seconds": 3.5
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14597,
-      "cache_rows": 8029244,
+      "rows": 14602,
+      "cache_rows": 8030640,
       "symbols": 2926,
-      "failed": 38,
+      "failed": 37,
       "lookback": 0,
       "pack_sessions": 5,
       "warm": 2532,
-      "cold": 430,
+      "cold": 428,
       "new_symbols": 38,
       "retries": 2,
-      "seconds": 245.1
+      "seconds": 260.0
     },
     {
       "agent": "earnings",
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.6
+      "seconds": 0.8
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.3
+      "seconds": 1.5
     },
     {
       "agent": "smartmoney",
       "status": "ok",
       "rows": 5,
-      "seconds": 4.2
+      "seconds": 4.9
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 5.2
+      "seconds": 5.3
     },
     {
       "agent": "derivatives",
       "status": "ok",
       "rows": 468,
-      "seconds": 5.7
+      "seconds": 5.6
     },
     {
       "agent": "stock_options",
@@ -78,26 +78,26 @@
     {
       "agent": "delivery",
       "status": "ok",
-      "rows": 2417,
-      "seconds": 19.4
+      "rows": 2414,
+      "seconds": 19.8
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 3.3
+      "seconds": 4.1
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 2.5
+      "seconds": 3.3
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 3.6
+      "seconds": 3.8
     },
     {
       "agent": "relative_strength",
@@ -109,7 +109,7 @@
       "agent": "event_risk",
       "status": "ok",
       "rows": 3235,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     {
       "agent": "fno_momentum",
@@ -138,17 +138,17 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2920,
-      "with_structure": 2917,
+      "rows": 2921,
+      "with_structure": 2918,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 14.7
+      "seconds": 9.3
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
       "rows": 3251,
-      "seconds": 5.4
+      "seconds": 4.3
     },
     {
       "agent": "swing_brief",
@@ -162,21 +162,16 @@
         "STEL"
       ],
       "watchlist": 3,
-      "open_positions": 44,
+      "open_positions": 42,
       "needing_action": [
         "ACUTAAS",
-        "ALIVUS",
         "GLENMARK",
         "ICICIBANK",
         "KOTAKBANK",
-        "LAURUSLABS",
-        "TFCILTD"
+        "LAURUSLABS"
       ],
-      "closed_today": [
-        "ALIVUS",
-        "TFCILTD"
-      ],
-      "seconds": 0.4
+      "closed_today": [],
+      "seconds": 0.3
     }
   ],
   "ok": 20,
@@ -299,6 +294,10 @@
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-03/relative_strength.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-03/relative_strength.csv"
     },
+    "report.json": {
+      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-03/report.json",
+      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-03/report.json"
+    },
     "research_pack.json": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-03/research_pack.json",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-03/research_pack.json"
@@ -338,10 +337,6 @@
     "watchlist.csv": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-03/watchlist.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-03/watchlist.csv"
-    },
-    "report.json": {
-      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-03/report.json",
-      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-03/report.json"
     }
   }
 }
