@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-03
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-03T18:10:10.189018+05:30
+- **generated_at_ist:** 2026-12-03T20:52:43.720562+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -10,16 +10,16 @@
 - nifty: Neutral (-0.08%)
 - india_vix: 15.31 (Medium)
 - fii_net: -1096.08 | dii_net: 18.03
-- overall_risk: Medium | global_risk: Neutral
+- overall_risk: Medium | global_risk: Risk-Off
 
 ## Funnel
 
-- universe: 3249
-- trend = Bullish: 1051
-- price > SMA200: 789
-- price > EMA50: 771
-- ADX14 > 25: 384
-- RSI14 in 40-80: 361
+- universe: 3253
+- trend = Bullish: 1055
+- price > SMA200: 787
+- price > EMA50: 769
+- ADX14 > 25: 383
+- RSI14 in 40-80: 360
 - RS > 0 vs NIFTY and sector: 155
 - delivery% >= 40: 88
 - relative_volume >= 1: 17
@@ -44,7 +44,7 @@
 - **GFLLIMITED** [rejected] score 62.0 — score below Watch band
 - **TREL** [rejected] score 61.0 — score below Watch band
 - **360ONE** [rejected] score 59.2 — T1 needs more than 22 trading days (~1 month)
-- **SAREGAMA** [rejected] score 58.7 — score below Watch band
+- **SAREGAMA** [rejected] score 58.6 — score below Watch band
 - **DBSTOCKBRO** [rejected] score 55.8 — T1 needs more than 22 trading days (~1 month)
 
 ## Ideas
@@ -112,7 +112,7 @@
 - **KRISHNADEF** status=open entry=1426.4 last=1432.2 mfe=2.5 mae=-1.39 opened=2026-12-02
 - **METROPOLIS** status=open entry=614.95 last=625.7 mfe=2.37 mae=-1.92 opened=2026-12-02
 - **RACLGEAR** status=open entry=1689.2 last=1754.5 mfe=5.93 mae=-1.02 opened=2026-12-02
-- **SUDEEPPHRM** status=open entry=1441.3 last=1441.3 mfe=0.0 mae=0.0 opened=2026-12-03
+- **SUDEEPPHRM** status=open entry=1441.3 last=1441.3 mfe=0.95 mae=-6.35 opened=2026-12-03
 
 ## Needs action
 
@@ -121,7 +121,6 @@
 - **ICICIBANK**: BANK PARTIAL — T1 REACHED — ₹1,643.00 above T1 ₹1,590.85 — bank part, trail the rest, move stop to breakeven ₹1,477.30
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹517.35 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: TIGHTEN / REVIEW — ADX 23 — trend no longer tradeable — one condition gone, thesis thinning
-- **SOUTHBANK**: EXIT — STOP HIT — session low at/below stop ₹54.90 (last ₹54.46)
 
 ## Closed today
 
@@ -131,107 +130,96 @@
 
 ## Swing candidates (top)
 
-- DBSTOCKBRO: score=14 rs_nifty=6.87 deliv=79.83
 - NEULANDLAB: score=14 rs_nifty=1.54 deliv=62.99
 - YATHARTH: score=14 rs_nifty=11.72 deliv=41.23
-- TREL: score=14 rs_nifty=13.3 deliv=77.86
-- 360ONE: score=14 rs_nifty=8.6 deliv=63.49
-- MMFL: score=14 rs_nifty=24.86 deliv=44.43
-- MAHABANK: score=14 rs_nifty=13.36 deliv=54.24
 - MEDANTA: score=14 rs_nifty=2.76 deliv=48.65
+- DBSTOCKBRO: score=14 rs_nifty=6.87 deliv=79.83
+- MMFL: score=14 rs_nifty=24.86 deliv=44.43
+- 360ONE: score=14 rs_nifty=8.6 deliv=63.49
 - SAREGAMA: score=14 rs_nifty=4.81 deliv=43.89
-- HONASA: score=13 rs_nifty=10.76 deliv=60.62
-- APLLTD: score=13 rs_nifty=19.56 deliv=61.76
+- TREL: score=14 rs_nifty=13.3 deliv=77.86
+- MAHABANK: score=14 rs_nifty=13.36 deliv=54.24
+- BAJAJHCARE: score=13 rs_nifty=4.72 deliv=51.24
+- TVSSRICHAK: score=13 rs_nifty=0.26 deliv=55.85
+- AHCL: score=13 rs_nifty=5.56 deliv=50.11
+- GFLLIMITED: score=13 rs_nifty=14.93 deliv=82.05
 - BELRISE: score=13 rs_nifty=4.55 deliv=44.49
-- STEELCITY: score=13 rs_nifty=2.21 deliv=59.91
-- LUMAXTECH: score=13 rs_nifty=6.07 deliv=47.26
-- METROPOLIS: score=13 rs_nifty=1.72 deliv=49.62
+- INDGN: score=13 rs_nifty=0.12 deliv=51.5
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.61% (bull)
+- Nikkei: +0.46% (bull)
 - Hang Seng: -0.56% (bear)
 - Shanghai: -0.10% (neutral)
-- Kospi: +3.17% (bull)
+- Kospi: +1.22% (bull)
 - Taiwan: +1.92% (bull)
 - ASX 200: +0.61% (bull)
 
 ### Europe
-- FTSE 100: +0.09% (neutral)
-- DAX: -0.25% (bear)
-- Euro Stoxx 50: -0.42% (bear)
+- FTSE 100: +0.10% (neutral)
+- DAX: -0.13% (neutral)
+- Euro Stoxx 50: -0.04% (neutral)
 
 ### US
-- S&P 500: -0.04% (neutral)
-- Nasdaq: -0.45% (bear)
-- Dow: +0.63% (bull)
-- US VIX: +17.52% (bear)
+- S&P 500: -0.40% (bear)
+- Nasdaq: -0.19% (bear)
+- Dow: -0.58% (bear)
+- US VIX: +5.71% (bear)
 
 ### Macro
-- USDINR: +0.47% (bear)
-- Crude WTI: -1.48% (bear)
-- Brent: -4.20% (bear)
-- DXY: +0.09% (neutral)
-- US 10Y: +0.44% (bear)
-- India ETF: -0.32% (bear)
-- EM ETF: -0.76% (bear)
+- USDINR: +0.38% (bear)
+- Crude WTI: -2.69% (bear)
+- Brent: -5.30% (bear)
+- DXY: +0.14% (neutral)
+- US 10Y: -0.35% (neutral)
+- India ETF: -0.62% (bear)
+- EM ETF: +0.63% (bull)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** selective_aggressive
+- **stance:** neutral
 
-The Indian market remains neutral with Nifty flat and VIX at a medium 15.3, indicating modest volatility. FII outflows persist while DII remains marginally supportive. Asian cues are bullish but Europe is mixed, keeping overall risk at medium. Several health‑tech and banking ideas show strong Parkhu scores and open positions are largely in profit.
+The market remains neutral with Nifty flat (-0.08%) and India VIX at a medium 15.31. FII outflows persist while DII shows a modest net buy, keeping overall risk at medium. Asian cues stay bullish but Europe is mixed, limiting directional bias.
 
-- **AUROPHARMA** [consider_entry/high] entry=1878.4 stop=1791.55 t1=2052.09 hold=17d — Parkhu score 89.1, buy band, entry 1878.4, stop 1791.55, T1 2052.09 offers 2R; health‑tech upside aligns with bullish Asian cue.
-- **MAHABANK** [consider_entry/high] entry=97.67 stop=91.35 t1=110.3 hold=16d — Score 86.8, entry 97.67, stop 91.35, T1 110.3 gives 2R; banking sector supported by partial exits in peers.
-- **SUDEEPPHRM** [consider_entry/high] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Score 81.8, entry 1441.3, stop 1326.0, T1 1671.91 (2R); health‑tech theme remains robust.
-- **METROPOLIS** [consider_entry/high] entry=625.7 stop=586.42 t1=704.26 hold=16d — Score 81.8, entry 625.7, stop 586.42, T1 704.26 (2R); health services exposure adds diversification.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached (₹499.77); partial bank, trail remainder, move stop to breakeven ₹459 as per needs_action.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached (₹1,590.85); execute partial bank, trail rest, set stop to breakeven ₹1,477.30.
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 reached (₹2,789.48); bank part, trail remainder, move stop to breakeven ₹2,481.80.
-- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX fell to 23, trend no longer tradeable; tighten stop/review thesis as flagged.
-- **GAIL** [watch/low] entry=186.22 stop=177.22 t1=204.23 hold=17d — Small MFE (3.26%) and MAE (-3.34%); no immediate action required.
-- **CHOLAFIN** [watch/low] entry=1766.2 stop=1659.89 t1=1978.82 hold=16d — Modest gains (7.72% MFE) but still below target; monitor.
-- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — MFE 10.45% with downside risk; keep under observation.
-- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Near breakeven, limited upside; watch for trend.
-- **BAJFINANCE** [watch/low] entry=1115.0 stop=1053.76 t1=1237.49 hold=17d — MFE 2.96% and slight MAE; no trigger for action.
-- **EMCURE** [watch/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — MFE 4.42% but still below T1; monitor.
-- **HDFCAMC** [watch/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — MFE 3.59%; maintain position.
-- **BANCOINDIA** [watch/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE 3.57% with modest pullback; no immediate move.
+- **AUROPHARMA** [consider_entry/high] entry=1878.4 stop=1791.55 t1=2052.09 hold=17d — Parkhu score 89.1, 2R target, health‑tech sector tailwinds and entry at 1878.4 with stop 1791.55.
+- **MAHABANK** [consider_entry/high] entry=97.67 stop=91.35 t1=110.3 hold=16d — Score 86.8, solid 2R upside to 110.3, banking sector resilience and entry 97.67, stop 91.35.
+- **SUDEEPPHRM** [consider_entry/high] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Score 81.8, 2R target, health‑tech demand, entry 1441.3, stop 1326.0.
+- **METROPOLIS** [consider_entry/high] entry=625.7 stop=586.42 t1=704.26 hold=16d — Score 81.8, 2R upside to 704.26, health services exposure, entry 625.7, stop 586.42.
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven 459.0 and bank partial as per needs_action.
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven 1477.3 and bank partial per guidance.
+- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 reached, trail stop to breakeven 2481.8 and bank partial as advised.
+- **ACUTAAS** [manage_open/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX weakening, trend no longer tradeable – tighten/ review stop.
 
 ### AI stock reviews
 
-- **AUROPHARMA** [high] Aurobindo Pharma exhibits a bullish trend with ADX above 30, RSI in the mid‑60s and strong delivery, indicating sustained buying pressure. The entry at the current price of 1878.4 with a stop at 1791.55 provides a 2:1 risk‑reward to the first target of 2052.09, expected to be reached within the 17‑day hold horizon, making it suitable for a sub‑month swing.
-  - catalysts: Upcoming earnings release in ~73 days, Health‑technology sector tailwinds, Potential regulatory approvals for new drug pipeline
-  - risks: Earnings miss could reverse momentum, Adverse regulatory news, Broader market volatility if VIX spikes
-  - watch: A break below the stop at 1791.55 or failure to stay above the entry would invalidate the trade; also watch for earnings surprises or negative sector news as early warning signs.
-- **MAHABANK** [high] Bank of Maharashtra is in a strong bullish momentum with ADX above 30 and RSI in the 60s, out‑performing both the Nifty and its banking peers over the past month. The stock is trading just 3.7% below its 52‑week high, offering limited upside to the next resistance around 110.3, which aligns with a typical 1‑month swing timeframe.
-  - catalysts: Continued credit growth in the banking sector, Positive macro data supporting loan demand, Potential policy support from RBI, Upcoming quarterly earnings beat expectations
-  - risks: Deterioration in asset quality, Rising interest rates compressing margins, Regulatory scrutiny on small banks, Broader market volatility
-  - watch: A break below the 91.35 stop or a failure to hold above the 97.67 entry would invalidate the trade; a decisive move past 110.3 with volume confirms the target.
-- **SUDEEPPHRM** [high] Sudeep Pharma shows a strong bullish momentum with a 30% one‑month price gain, out‑performing both the Nifty and its health‑technology peers. The ADX above 25 indicates a solid trend, while the price is near its 52‑week high, supporting a short‑term upside to the T1 target. With a risk‑reward of 2:1 and an expected holding period of about two weeks, the setup aligns with a ≤1‑month swing trade.
-  - catalysts: Positive earnings outlook in the next quarter, Launch of new pharma products, Favorable regulatory approvals
-  - risks: Potential pull‑back from overbought RSI, Adverse regulatory news, Broader market volatility
-  - watch: A break below the stop at 1326.0 or a sharp decline in ADX would invalidate the trade; sustained price above 1500 reinforces the target path.
-- **METROPOLIS** [high] Metropolis Healthcare shows a strong bullish momentum with a 37.8 ADX and a 74 RSI, and its current price is just 0.6% below its 52‑week high, making a short‑term upside to the 704.26 target realistic within the 16‑day horizon.
-  - catalysts: Continued demand for diagnostic services, Potential new lab contracts, Favourable sector tailwinds in health services
-  - risks: RSI approaching overbought levels, Possible macro‑risk from neutral market regime, Regulatory or pricing pressure on health services
-  - watch: A break below the stop at 586.42 or a sharp decline in ADX would invalidate the trade; a sustained move above 704.26 confirms the thesis.
+- **AUROPHARMA** [high] Aurobindo Pharma is in a strong bullish trend with ADX above 30 and RSI in the mid‑60s, trading just below its 52‑week high. The entry at 1878.4 offers a risk‑reward of 2:1 to the first target of 2052.09, which historically can be reached within 17 trading days, making it suitable for a ≤1‑month swing.
+  - catalysts: Favorable export demand, Potential new drug approvals, Cost‑advantage from generic portfolio, Positive sector tailwinds in health technology
+  - risks: Earnings miss or guidance downgrade, Regulatory scrutiny, Currency rupee depreciation, Sector rotation to value stocks
+  - watch: A break below the stop at 1791.55 or a sharp fall in ADX below 25 would invalidate the trade; a move above 2052.09 confirms the target.
+- **MAHABANK** [high] The stock is in a bullish trend with a strong ADX of 39.6 and RSI at 62, indicating momentum that can sustain a short‑term upside. Delivery at 54% and a 22.8% one‑month return suggest strong buying interest, while the target of 110.3 is reachable within the estimated 16‑day hold period, making it a tight ≤1‑month swing opportunity.
+  - catalysts: Positive loan growth reports, RBI policy easing, Sectoral tailwinds for banks
+  - risks: Broad market correction, Deteriorating asset quality, Regulatory tightening
+  - watch: A break below the stop level (91.35) or failure to stay above the entry (97.67) would invalidate the trade; a sharp drop in ADX or RSI below 50 also signals weakening momentum.
+- **SUDEEPPHRM** [high] Sudeep Pharma shows a strong bullish momentum with a 29.8% one‑month gain, ADX above 25 and RSI near 78, indicating a robust uptrend that is likely to continue over the next two weeks (hold_days_t1=13). The stock is trading just 0.94% below its 52‑week high with a high delivery percentage, suggesting strong buying interest. Relative strength outperforms both the Nifty and its health‑technology sector, supporting a short‑term upside target of 1671.9 within a month.
+  - catalysts: Positive clinical trial results, Regulatory approval for new drug, Sector tailwinds in health‑technology, Potential strategic partnership
+  - risks: Overbought RSI may trigger short‑term correction, Regulatory setbacks, Earnings miss when results arrive, Broader market volatility if VIX spikes
+  - watch: A break below the stop level of 1326.0 or a sharp drop in ADX below 20 would invalidate the trade; a sustained move above the T1 target of 1671.9 confirms the thesis.
+- **METROPOLIS** [high] Metropolis Healthcare Ltd. is in a bullish trend with a strong ADX (37.8) and high RSI (74), indicating momentum that can sustain a short‑term upside. The stock trades near its 52‑week high and offers a clear entry at the current market price with a 2:1 reward‑to‑risk to the first target within 16 days, fitting a sub‑month swing. The neutral market regime and moderate VIX support a focused equity play without excessive macro volatility.
+  - catalysts: Upcoming earnings release in ~2 months, Potential expansion of diagnostic services in tier‑2 cities, Favorable regulatory environment for health services
+  - risks: Earnings miss could trigger a sharp pullback, Sector rotation to defensive assets if market sentiment shifts, Higher than expected input cost inflation
+  - watch: A break below the stop level (586.42) or a sharp RSI drop below 60 would invalidate the setup, while a move past the first target (704.26) confirms the swing premise.
 
 ### Claude feed
 
-Regime: Neutral (Nifty flat, VIX 15.3, Medium risk). Stance: selective_aggressive. Top ideas: AUROPHARMA, MAHABANK, SUDEEPPHRM, METROPOLIS – all with 2R targets and high Parkhu scores. Open book actions: partial exits on KOTAKBANK, ICICIBANK, GLENMARK; tighten ACUTAAS. Caveats: score coverage only 65%, several KB modules missing, R:R targets are model‑derived, no historic win‑rate data.
+Regime: Neutral (Nifty flat, VIX medium, Asia bullish, Europe mixed). Stance: neutral. Top ideas: AUROPHARMA, MAHABANK, SUDEEPPHRM, METROPOLIS. Caveats: Scores provisional (35% missing), governance data absent, risk‑reward constant 0.67 not filtered, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Acquisition (CONTROLPR) — Acquisition of Control Print Limited signals consolidation in the printing services sector, potentially boosting related stocks and lifting the sector index.
-2. **[high]** Disclosure under SEBI Takeover Regulations (HEGRAPHITE) — Disclosure indicates a potential takeover in the graphite sector, likely to trigger price movements in mining stocks and affect the sector index.
-3. **[high]** Acquisition (ELEVATE) — Acquisition of a wholly owned subsidiary of Elevate Campuses expands the education sector footprint, potentially lifting education sector stocks and the broader index.
-4. **[medium]** Outcome of Board Meeting (JKSHAH) — Financial results for the period ended Sep 30 2026 could influence investor sentiment in the education sector, moderately impacting the sector index.
+1. **[high]** Dishman Carbogen Amcis Limited intimation under SEBI LODR for NCDs issuance (ISIN INE385W07083) (DCAL) — The issuance of new non‑convertible debentures adds supply to the corporate bond market, can shift yields and affect investor appetite for fixed‑income assets, thereby influencing overall market liquidity and risk sentiment in a neutral equity regime with a moderate VIX level.
 
 ## Deep-dive URLs (after push)
 
