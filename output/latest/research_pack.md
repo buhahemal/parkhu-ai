@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-03
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-03T03:34:03.837632+05:30
+- **generated_at_ist:** 2026-12-03T06:10:11.139059+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -16,10 +16,10 @@
 
 - universe: 3251
 - trend = Bullish: 1060
-- price > SMA200: 810
-- price > EMA50: 792
-- ADX14 > 25: 385
-- RSI14 in 40-80: 358
+- price > SMA200: 807
+- price > EMA50: 789
+- ADX14 > 25: 382
+- RSI14 in 40-80: 355
 - RS > 0 vs NIFTY and sector: 142
 - delivery% >= 40: 85
 - relative_volume >= 1: 20
@@ -34,11 +34,11 @@
 - **SUNTECK** [rejected] score 87.8 — T1 needs more than 22 trading days (~1 month)
 - **EMCURE** [idea] score 87.2 — selected as idea
 - **NDGL** [idea] score 84.8 — selected as idea
-- **DIVISLAB** [rejected] score 84.2 — unaffordable at this capital
+- **DIVISLAB** [rejected] score 84.3 — unaffordable at this capital
 - **STEL** [idea] score 80.1 — selected as idea
 - **APLLTD** [watchlist] score 79.8 — score in Watch band (70–80)
 - **SUKHJITS** [rejected] score 78.7 — T1 needs more than 22 trading days (~1 month)
-- **MEDANTA** [watchlist] score 77.5 — score in Watch band (70–80)
+- **MEDANTA** [watchlist] score 77.6 — score in Watch band (70–80)
 - **MINDACORP** [watchlist] score 74.5 — score in Watch band (70–80)
 - **ORCHPHARMA** [rejected] score 65.2 — score below Watch band
 - **GLENMARK** [rejected] score 63.0 — score below Watch band
@@ -125,12 +125,10 @@
 ## Needs action
 
 - **ACUTAAS**: TIGHTEN / REVIEW — ADX 23 — trend no longer tradeable — one condition gone, thesis thinning
-- **ALIVUS**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at -2.98% — capital has an opportunity cost
 - **GLENMARK**: BANK PARTIAL — T1 REACHED — ₹2,912.40 above T1 ₹2,789.48 — bank part, trail the rest, move stop to breakeven ₹2,481.80
 - **ICICIBANK**: BANK MORE — T2 REACHED — ₹1,650.00 above T2 ₹1,647.63 — trail the remainder toward T3 ₹1,704.41
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹519.35 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: TIGHTEN / REVIEW — ADX 23 — trend no longer tradeable — one condition gone, thesis thinning
-- **TFCILTD**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +10.17% — capital has an opportunity cost
 
 ## Closed today
 
@@ -158,17 +156,17 @@
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +0.47% (bull)
+- Nikkei: +1.02% (bull)
 - Hang Seng: -0.44% (bear)
 - Shanghai: -0.58% (bear)
-- Kospi: +1.21% (bull)
+- Kospi: +1.85% (bull)
 - Taiwan: +1.02% (bull)
-- ASX 200: +0.75% (bull)
+- ASX 200: +1.40% (bull)
 
 ### Europe
-- FTSE 100: +1.29% (bull)
-- DAX: +0.95% (bull)
-- Euro Stoxx 50: +1.19% (bull)
+- FTSE 100: +0.84% (bull)
+- DAX: +0.73% (bull)
+- Euro Stoxx 50: +0.74% (bull)
 
 ### US
 - S&P 500: -0.04% (neutral)
@@ -177,9 +175,9 @@
 - US VIX: -4.57% (bull)
 
 ### Macro
-- USDINR: +0.76% (bear)
-- Crude WTI: +1.24% (bull)
-- Brent: -1.88% (bear)
+- USDINR: +0.28% (neutral)
+- Crude WTI: +0.87% (bull)
+- Brent: -2.12% (bear)
 - DXY: +0.12% (neutral)
 - US 10Y: +0.44% (bear)
 - India ETF: -0.32% (bear)
@@ -191,40 +189,51 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** defensive
 
-The Indian market remains in a bearish regime with Nifty down nearly 1% and VIX at a medium 15.8. FII inflows are modest while DII buying stays strong, keeping overall risk at medium. Sector bottlenecks are tightening, especially on trend and ADX filters. New buy ideas show strong Parkhu scores despite the headwinds.
+The Nifty index remains in a bearish trend with a -0.98% move, while the India VIX sits at a medium 15.77 indicating moderate volatility. Foreign Institutional Investors are net buyers (₹1.29bn) and Domestic Institutional Investors are also net buyers (₹2.27bn), providing some support. Asian and European cues are bullish, but overall market risk is assessed as medium. The regime suggests a defensive posture with selective opportunities.
 
-- **RACLGEAR** [consider_entry/high] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Parkhu score 92.3, 2R target in producer manufacturing, strong risk‑reward
-- **OBEROIRLTY** [consider_entry/medium] entry=1955.5 stop=1848.56 t1=2169.38 hold=17d — Score 89.8, real‑estate sector rebound potential, 2R target
-- **EMCURE** [manage_open/medium] entry=2227.4 stop=2072.04 t1=2538.11 hold=17d — Existing position, MFE 4.4%, stop intact, aligns with fresh buy signal
-- **NDGL** [consider_entry/medium] entry=2774.2 stop=2639.79 t1=3200.0 hold=13d — Score 84.8, NBFC exposure, 3.2R upside
-- **STEL** [consider_entry/medium] entry=679.25 stop=624.91 t1=787.93 hold=9d — Score 80.1, NBFC sector, 2R target
+- **RACLGEAR** [consider_entry/high] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Parkhu score 92.3, RR2, entry 1689.2 aligns with risk parameters
+- **OBEROIRLTY** [consider_entry/medium] entry=1955.5 stop=1848.56 t1=2169.38 hold=17d — Score 89.8, RR2, entry 1955.5 offers attractive upside
+- **EMCURE** [consider_entry/medium] entry=2227.4 stop=2072.04 t1=2538.11 hold=17d — Score 87.2, RR2, health‑tech sector upside in a bearish market
+- **NDGL** [consider_entry/medium] entry=2774.2 stop=2639.79 t1=3200.0 hold=13d — Score 84.8, RR3.17, strong risk‑reward on NBFC exposure
+- **STEL** [consider_entry/medium] entry=679.25 stop=624.91 t1=787.93 hold=9d — Score 80.1, RR2, entry 679.25 fits defensive bias
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial profit bank, move stop to breakeven 459
+- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T1 reached, partial profit bank, trail remainder and tighten stop
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, add to profit, trail toward T3 1704.41
+- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX weakening, trend no longer tradeable, tighten stop/review
+- **GAIL** [watch/low] entry=186.22 stop=177.22 t1=204.23 hold=17d — Small MFE, price near entry, monitor for breakout
+- **CHOLAFIN** [watch/low] entry=1766.2 stop=1659.89 t1=1978.82 hold=16d — Modest upside, stay alert to sector news
+- **SOUTHBANK** [watch/low] entry=58.68 stop=54.9 t1=66.23 hold=16d — Near entry level, limited upside
+- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Marginal MFE, price flat
+- **BAJFINANCE** [watch/low] entry=1115.0 stop=1053.76 t1=1237.49 hold=17d — Close to entry, watch for trend confirmation
+- **HDFCAMC** [watch/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — Small MFE, hold for further move
+- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — Recent rally, monitor for pullback
 
 ### AI stock reviews
 
-- **RACLGEAR** [high] RACL Geartech shows strong relative strength (+10% vs Nifty) and bullish technicals (ADX 25, RSI 64) in a bearish market, offering a clear 2:1 risk‑reward to the 1959 target within 14 days. The stock trades 12% below its 52‑week high with solid delivery, supporting a short‑term upside swing.
-  - catalysts: Q3 earnings release, New order wins in automotive sector, Favorable government manufacturing incentives, Positive sector momentum
-  - risks: Overall market bearishness, Potential earnings miss, Supply‑chain disruptions, Higher valuation relative to peers
-  - watch: A break below the 1554 stop or a sharp drop in ADX below 20 would invalidate the setup; a sustained RSI above 70 could signal overbought conditions.
-- **OBEROIRLTY** [high] Oberoi Realty shows a strong short‑term bullish bias with a clear up‑trend (ADX ≈ 42) and momentum (RSI ≈ 69) while trading just 2% below its 1‑month target, which historically aligns with a ~17‑day hold period. The stock’s delivery percentage is robust (≈58%) and it outperforms both Nifty and its sector over the past month, supporting a quick swing in a bearish broader market where selective quality plays can still thrive.
-  - catalysts: Upcoming earnings release in ~53 days, Potential policy support for real‑estate sector, Positive cash‑flow news or project launches, Improving sentiment in premium residential segment
-  - risks: Overall market remains bearish, could suppress upside, Real‑estate sector slowdown or regulatory headwinds, Higher‑than‑expected earnings miss, Liquidity constraints in a high‑valuation environment
-  - watch: A break below the stop level (₹1848.56) or a sharp drop in ADX below 30 would invalidate the trade, while a strong earnings beat could accelerate the move toward the T1 target.
-- **EMCURE** [high] Emcure Pharmaceuticals displays strong bullish momentum with an ADX of 48.4, RSI near 52 and delivery over 50%, while out‑performing both the Nifty and its health‑tech sector, offering a clear 2:1 risk‑reward to the 17‑day target, making it a tight ≤1‑month swing opportunity.
-  - catalysts: new drug launch, positive earnings surprise, regulatory approval, sector tailwinds
-  - risks: earnings miss, regulatory setback, broader market sell‑off, intensifying competition
-  - watch: A break below the stop at 2072.04 or failure to sustain above the entry level would invalidate the setup; reaching the T1 target of 2538.11 confirms the thesis.
-- **NDGL** [high] Naga Dhunseri Group Ltd shows a strong bullish technical setup with a high ADX (38.7) indicating a robust uptrend, RSI near 70 and delivery at 65% suggesting strong buying interest. The stock is trading 13% below its 52‑week high and outperformed both the Nifty and its sector over the past month, offering upside to the target of 3200 within the estimated 13‑day horizon.
-  - catalysts: Quarterly earnings beat, Positive NBFC sector news, Improved credit growth, Regulatory easing for capital markets
-  - risks: Continued bearish market regime, Potential pullback from overbought RSI, Macro‑economic slowdown, Credit quality concerns in NBFC sector
-  - watch: A break below the stop at 2639.79 or a sharp decline in ADX below 25 would invalidate the swing; a sustained move above 3200 confirms the target.
-- **STEL** [high] STEL Holdings shows a strong bullish technical setup with ADX above 30, RSI in the upper‑mid range and a 28% one‑month price gain, placing the current price near a 2%‑away target of 787.93 that historically can be reached within 9‑10 trading days. The stock’s delivery percentage of 78% and relative strength of +15.9% versus Nifty suggest robust buying interest, making it suitable for a ≤1‑month swing in a bearish broader market where selective strength can outperform.
-  - catalysts: Quarterly earnings beat, Favourable NBFC regulatory reforms, Improving credit quality metrics, Positive macro data on interest rates
-  - risks: Persistently bearish market sentiment, Credit stress in NBFC sector, Rising interest rates, Potential profit‑taking at short‑term target
-  - watch: A break below the stop level of 624.91 or failure to sustain above the entry of 679.25 would invalidate the trade; conversely, a move past 750 could accelerate the run to the 787.93 target.
+- **RACLGEAR** [high] RACL Geartech exhibits a strong bullish technical setup with ADX above 25, RSI in the mid‑60s, and delivery over 55%, outpacing both Nifty and its sector while delivering a 23% return in the past month, making the 2‑week, 2:1 risk‑reward target realistic for a ≤1‑month swing.
+  - catalysts: Q3 earnings release, Launch of new gear product line, Favorable manufacturing policy reforms, Sector demand recovery
+  - risks: Broad market bearish pressure, Potential slowdown in producer manufacturing demand, Execution risk on new product rollout, Valuation compression if momentum wanes
+  - watch: A miss on earnings or a downgrade would invalidate the thesis, as would a break below the stop level of 1554.06, signaling a shift in momentum.
+- **OBEROIRLTY** [high] Oberoi Realty shows strong short‑term momentum with a bullish trend, ADX above 40 and RSI near 70, indicating sustained upward pressure. The stock is trading just 2.3% below its 52‑week high and outperforms both the Nifty and its sector, offering a clear upside path to the T1 target within the next 2‑3 weeks. Upcoming earnings in ~53 days could provide a catalyst to accelerate the move, while the defined stop limits downside risk.
+  - catalysts: Upcoming earnings release, Potential real‑estate policy easing, Positive sector news, Foreign institutional buying
+  - risks: Broad market weakness in a bearish regime, Rising interest rates affecting real‑estate financing, Execution or project delays, Slower demand in luxury housing
+  - watch: A break below the stop at 1848.56 or a significant earnings miss would invalidate the trade; declining ADX or a sharp RSI drop would also signal weakening momentum.
+- **EMCURE** [high] Emcure Pharmaceuticals is in a strong bullish trend with an ADX of 48.4 indicating robust momentum, while its RSI sits near the midpoint, suggesting room for upside. Relative strength outperforms both the Nifty (4.9%) and its health‑technology sector (6.9%) and the stock has already delivered a 17.8% gain in the past month, making a short‑term move to the 2,538‑2,693 target realistic within the next 2‑3 weeks. The entry at the current 2,227 price, combined with a tight stop at 2,072, offers a clear risk‑reward profile for a ≤1‑month swing.
+  - catalysts: Potential new drug launch, Regulatory approval for pipeline product, Positive earnings surprise, Favourable sector tailwinds
+  - risks: Regulatory rejection, Intensifying competition, Broader market bearishness, Missed earnings expectations
+  - watch: A break below the 2,072 stop would invalidate the trade, while a clear move toward the 2,538 target within 20 trading days would confirm the thesis.
+- **NDGL** [high] The stock shows a strong bullish technical setup with an ADX of 38.7 indicating a robust uptrend, while RSI is near 70 suggesting momentum. Delivery at 65% reflects solid buying interest, and the target of 3200 can be reached within the estimated 13‑day hold period, making it suitable for a sub‑month swing. The NBFC sector’s recent credit‑demand tailwinds further support upside potential despite a broader bearish market regime.
+  - catalysts: Quarterly earnings beat, Sector credit‑demand growth, Regulatory easing for NBFCs, Positive foreign fund inflows
+  - risks: Overall market bearishness, Rising interest rates affecting NBFC funding, Deterioration in credit quality, Unexpected volatility spikes
+  - watch: A break below the stop level of 2639.79 or a sharp drop in ADX below 25 would invalidate the trade, while failure to breach the 3200 target within two weeks may signal weakening momentum.
+- **STEL** [high] STEL Holdings is in a strong bullish trend with an ADX of 38 and RSI above 65, indicating momentum and limited downside. The stock is trading near its 52‑week high with a tight ATR‑based stop, making a 2:1 reward‑to‑risk target reachable within nine trading days. High delivery and outperformance versus Nifty and its sector suggest strong buying interest that can sustain a short‑term rally.
+  - catalysts: Q3 earnings release, Favorable NBFC regulatory reforms, Improved loan book quality, Rising demand for capital market services
+  - risks: Credit deterioration in NBFC segment, Escalating interest rates, Regulatory crackdown on lending, Broader market sell‑off in bearish regime
+  - watch: A break below the stop at 624.91 or a sharp fall in ADX below 25 would invalidate the trade; a sustained move above the T1 target of 787.93 would confirm the upside bias.
 
 ### Claude feed
 
-Regime: Bearish market, Nifty -0.98%, VIX 15.77 (Medium). Stance: Defensive. Top ideas: RACLGEAR, OBEROIRLTY, EMCURE. Caveats: Scores provisional (65% coverage), missing promoter data, R:R based on static 2R floor, no win‑rate history.
+Regime: Bearish Nifty, Medium VIX, FII net +1.3bn, DII net +2.3bn, Asia/EU bullish cues. Stance: defensive. Top ideas: RACLGEAR, OBEROIRLTY, EMCURE, NDGL, STEL. Caveats: score coverage 65%, missing news/institutional data, risk‑reward assumptions static, no win‑rate history.
 
 
 ## Deep-dive URLs (after push)
