@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-05
 
 - **session_date:** 2026-07-24 (trading day: False)
-- **generated_at_ist:** 2026-12-05T02:44:24.062379+05:30
+- **generated_at_ist:** 2026-12-05T06:10:27.277737+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -15,9 +15,9 @@
 ## Funnel
 
 - universe: 3249
-- trend = Bullish: 1050
-- price > SMA200: 800
-- price > EMA50: 784
+- trend = Bullish: 1047
+- price > SMA200: 795
+- price > EMA50: 779
 - ADX14 > 25: 394
 - RSI14 in 40-80: 369
 - RS > 0 vs NIFTY and sector: 153
@@ -32,9 +32,9 @@
 - **HINDUNILVR** [rejected] score 91.2 — T1 needs more than 22 trading days (~1 month)
 - **MAHABANK** [idea] score 89.2 — selected as idea
 - **THOMASCOTT** [idea] score 88.6 — selected as idea
-- **PETRONET** [rejected] score 82.1 — T1 needs more than 22 trading days (~1 month)
 - **APLLTD** [idea] score 81.8 — selected as idea
 - **AXISBANK** [idea] score 81.8 — selected as idea
+- **PETRONET** [rejected] score 81.8 — T1 needs more than 22 trading days (~1 month)
 - **HONASA** [idea] score 81.6 — selected as idea
 - **NEULANDLAB** [rejected] score 81.3 — unaffordable at this capital
 - **STEL** [watchlist] score 79.7 — score in Watch band (70–80)
@@ -138,20 +138,20 @@
 ## Swing candidates (top)
 
 - LUMAXTECH: score=14 rs_nifty=4.64 deliv=45.09
-- HONASA: score=14 rs_nifty=12.49 deliv=57.21
 - TREL: score=14 rs_nifty=12.53 deliv=63.95
+- THOMASCOTT: score=14 rs_nifty=20.89 deliv=41.35
+- HONASA: score=14 rs_nifty=12.49 deliv=57.21
 - APLLTD: score=14 rs_nifty=18.45 deliv=62.86
 - NEULANDLAB: score=14 rs_nifty=8.68 deliv=45.36
 - AXISBANK: score=14 rs_nifty=7.74 deliv=49.24
-- THOMASCOTT: score=14 rs_nifty=20.89 deliv=41.35
-- MMFL: score=13 rs_nifty=25.92 deliv=53.9
-- VSSL: score=13 rs_nifty=1.25 deliv=46.07
-- SASKEN: score=13 rs_nifty=5.73 deliv=32.15
-- STEELCITY: score=13 rs_nifty=0.11 deliv=61.11
-- ICICIBANK: score=13 rs_nifty=7.36 deliv=52.67
-- ZENTEC: score=13 rs_nifty=2.65 deliv=36.37
-- RAMCOIND: score=13 rs_nifty=0.56 deliv=62.38
-- MAXESTATES: score=13 rs_nifty=12.86 deliv=58.91
+- BALAJITELE: score=13 rs_nifty=2.53 deliv=56.55
+- YATHARTH: score=13 rs_nifty=5.12 deliv=32.54
+- GFLLIMITED: score=13 rs_nifty=14.53 deliv=54.76
+- SWARAJ: score=13 rs_nifty=9.06 deliv=55.98
+- STEL: score=13 rs_nifty=19.28 deliv=62.56
+- MANKIND: score=13 rs_nifty=1.24 deliv=50.54
+- ROTO: score=13 rs_nifty=6.03 deliv=49.96
+- DHUNINV: score=13 rs_nifty=14.23 deliv=76.78
 
 ## World markets (India cues)
 
@@ -164,83 +164,91 @@
 - ASX 200: +0.44% (bull)
 
 ### Europe
-- FTSE 100: +0.46% (bull)
-- DAX: +0.40% (bull)
-- Euro Stoxx 50: -0.31% (bear)
+- FTSE 100: +0.02% (neutral)
+- DAX: +0.04% (neutral)
+- Euro Stoxx 50: +0.17% (bull)
 
 ### US
 - S&P 500: -1.47% (bear)
 - Nasdaq: -2.37% (bear)
 - Dow: -0.77% (bear)
-- US VIX: +16.63% (bear)
+- US VIX: +17.39% (bear)
 
 ### Macro
-- USDINR: -0.03% (neutral)
-- Crude WTI: -1.39% (bear)
-- Brent: -1.41% (bear)
-- DXY: -0.11% (neutral)
+- USDINR: -0.79% (bull)
+- Crude WTI: -1.53% (bear)
+- Brent: -1.61% (bear)
+- DXY: -0.09% (neutral)
 - US 10Y: -1.06% (bull)
-- India ETF: +0.17% (bull)
+- India ETF: +0.13% (neutral)
 - EM ETF: -2.35% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** selective_aggressive
+- **stance:** neutral
 
-The Indian equity market remains in a neutral regime with a modest VIX at 15.3 and mixed cues from Asia and Europe. Banking and consumer sectors show relative strength, while overall risk is medium. Parkhu’s latest gate‑filtered list highlights several high‑conviction long ideas, and existing open trades are largely in profit with a few requiring stop adjustments.
+The Indian equity market remains in a neutral regime with Nifty flat and VIX at a medium 15.3, indicating modest volatility. FII outflows contrast with DII buying, keeping overall risk at medium. Asian cues stay bullish while Europe is mixed, supporting selective upside in banks and consumer sectors.
 
-- **MAHABANK** [consider_entry/high] entry=99.99 stop=93.7 t1=112.57 hold=17d — Parkhu score 89.2, 2R target at 112.57, entry 99.99, stop 93.7; banks are in relative strength.
-- **THOMASCOTT** [consider_entry/high] entry=367.8 stop=338.38 t1=426.65 hold=5d — Score 88.6, consumer non‑durables, entry 367.8, stop 338.38, 2R target 426.65.
-- **AXISBANK** [consider_entry/high] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Score 81.8, banking sector, entry 1443, stop 1372.89, 2R target 1583.23.
-- **APLLTD** [consider_entry/high] entry=1033.2 stop=969.33 t1=1160.95 hold=17d — Score 81.8, health‑tech exposure, entry 1033.2, stop 969.33, 2R target 1160.95.
-- **HONASA** [consider_entry/high] entry=554.7 stop=518.03 t1=628.04 hold=16d — Score 81.6, retail trade, entry 554.7, stop 518.03, 2R target 628.04.
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — Last price 529.95 > T2 (520.15); trail remainder toward T3 540.53 and tighten stop.
-- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — Price 3015.6 > T2 (2943.32); trail toward T3 3097.16.
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price 1663 > T2 (1647.63); trail toward T3 1704.41.
-- **GAIL** [manage_open/low] entry=186.22 stop=177.22 t1=204.23 hold=17d — Modest MFE 3.26%; monitor for further upside.
-- **LUMAXTECH** [manage_open/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — MFE 10.45% but price near entry; watch for breakout.
-- **PETRONET** [manage_open/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — MFE 4.61%; hold with stop near 314.34.
-- **ACUTAAS** [manage_open/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — ADX trend weakening; tighten stop and review thesis.
-- **EMCURE** [manage_open/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — MFE 4.42%; monitor for reversal.
-- **HDFCAMC** [manage_open/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — MFE 3.59%; keep existing stop.
-- **BANCOINDIA** [manage_open/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE 3.57%; price near stop, watch.
-- **INDIANB** [manage_open/low] entry=936.0 stop=890.05 t1=1027.91 hold=16d — MFE 3.04%; maintain stop.
-- **KPRMILL** [manage_open/low] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — MFE 2.48%; price flat, hold.
+- **MAHABANK** [consider_entry/high] entry=99.99 stop=93.7 t1=112.57 hold=17d — Parkhu score 89.2, buy band, 2R target, aligns with bullish banking cues.
+- **THOMASCOTT** [consider_entry/high] entry=367.8 stop=338.38 t1=426.65 hold=5d — Parkhu score 88.6, strong consumer non‑durable exposure, 2R upside.
+- **AXISBANK** [consider_entry/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Score 81.8, bank sector exposure, decent risk‑reward.
+- **APLLTD** [consider_entry/medium] entry=1033.2 stop=969.33 t1=1160.95 hold=17d — Score 81.8, health‑tech theme, 2R target.
+- **HONASA** [consider_entry/medium] entry=554.7 stop=518.03 t1=628.04 hold=16d — Score 81.6, retail trade exposure, 2R upside.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached (₹529.95 > ₹520.15); trail remainder toward T3 ₹540.53.
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached (₹3,015.60 > ₹2,943.32); trail toward T3 ₹3,097.16.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached (₹1,663.00 > ₹1,647.63); trail toward T3 ₹1,704.41.
+- **ACUTAAS** [manage_open/high] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Trend condition lost (ADX 24); tighten stop/review thesis.
+- **GAIL** [watch/low] entry=186.22 stop=177.22 t1=204.23 hold=17d — Modest MFE 3.26% and no trigger levels reached.
+- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — MFE 10.45% but still below T2; monitor.
+- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Small upside; no immediate action.
+- **EMCURE** [watch/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — MFE 4.42%; hold position.
+- **HDFCAMC** [watch/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — MFE 3.59%; no target breach.
+- **BANCOINDIA** [watch/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE 3.57%; stay put.
+- **INDIANB** [watch/low] entry=936.0 stop=890.05 t1=1027.91 hold=16d — MFE 3.04%; monitor.
+- **KPRMILL** [watch/low] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — MFE 2.48%; no action needed.
 
 ### AI stock reviews
 
-- **MAHABANK** [high] Bank of Maharashtra is in a strong bullish trend with an ADX of ~40 and RSI around 66, indicating robust momentum. It outperforms both the Nifty and its banking peers with 15‑26% returns over the past 1‑3 months and sits just 1.4% below its 52‑week high, making a short‑term upside to the T1 target plausible. The high delivery percentage and a Parkhu score of 89.2 further support a near‑term swing play within the next month.
-  - catalysts: Continued credit growth in the banking sector, Favorable RBI policy stance on interest rates, Positive macro data supporting loan demand
-  - risks: Sector‑wide credit quality concerns, Unexpected tightening of monetary policy, Earnings miss or guidance downgrade
-  - watch: A break below the stop level of 93.7 or a sharp drop in ADX below 25 would invalidate the setup; likewise, failure to stay above the entry of 99.99 with RSI falling under 50 could signal a reversal.
-- **THOMASCOTT** [high] The stock is in a bullish trend with a strong ADX above 30 and RSI around 67, indicating momentum without being overbought. The entry at 367.8 offers a clear risk‑reward of 2:1 to the 5‑day target of 426.65, fitting a sub‑month swing. Consumer non‑durables demand and a neutral market regime further support a short‑term upside.
-  - catalysts: Quarterly earnings beat, New product rollout in FMCG, Improved consumer sentiment, Favorable input cost trends
-  - risks: Earnings miss, Rising input costs, Sector rotation to durables, Broader market volatility
-  - watch: A break below the stop at 338.38 or a sharp RSI rise above 80 would invalidate the trade; failure to sustain ADX above 30 may also signal weakening momentum.
-- **AXISBANK** [high] Axis Bank is in a strong bullish trend with ADX above 40 and RSI near 70, indicating momentum. The stock is only 1.35% below its 52‑week high and the target of 1583.23 is reachable within the projected 16‑day hold, fitting a sub‑month swing. Delivery at 49% suggests strong buying interest, supporting a quick upside.
-  - catalysts: RBI policy easing or rate cuts, Improving credit growth in the banking sector, Positive earnings surprise when results are announced, Macro tailwinds from stable Indian growth
-  - risks: Regulatory scrutiny or tighter banking norms, Deterioration in asset quality or NPA rise, Broader market pullback if VIX spikes, Overbought conditions leading to short‑term correction
-  - watch: A move above the entry of 1443 confirms the swing; a break below the stop at 1372.89 or a sharp RSI drop would invalidate the setup.
-- **APLLTD** [high] Alembic Pharmaceuticals displays strong bullish momentum with ADX above 45, RSI in a healthy range, and delivery exceeding 60%, making it well‑suited for a ≤1‑month swing trade.
-  - catalysts: Positive drug pipeline developments, Regulatory approval news, Health‑tech sector tailwinds
-  - risks: Earnings miss or guidance downgrade, Regulatory setbacks, Broad market pullback
-  - watch: A break below the stop level of 969.33 or a rapid decline in ADX would invalidate the setup; failure to stay above the entry price also signals risk.
-- **HONASA** [high] Honasa Consumer is in a strong bullish trend with ADX above 35 and RSI near 69, indicating momentum. The stock is trading near its 52‑week high and outperformed both the Nifty and its retail peer group over the past month, offering a clear upside to the T1 target of 628.04 within the projected 16‑day hold. With a risk‑reward of 2:1 and a stop at 518.03, the setup aligns with a ≤1‑month swing trade.
-  - catalysts: New product launches, Expansion of offline retail footprint, Positive consumer sentiment data, Favorable pricing strategy
-  - risks: Valuation pressure if momentum stalls, Intensifying competition in FMCG, Potential slowdown in consumer spending, Adverse regulatory changes
-  - watch: A break below the stop at 518.03 or a sharp RSI drop below 60 would invalidate the trade; conversely, sustained buying above the entry and a move toward the T1 target confirms the thesis.
+- **MAHABANK** [high] Bank of Maharashtra is in a strong bullish momentum with an ADX of ~40 and RSI around 66, indicating a robust uptrend. It is outperforming both the Nifty and its banking peers by double‑digit percentages over the past month, and trades just 1.4% below its 52‑week high, offering a clear upside path. The entry at the current price of 99.99 with a stop at 93.7 provides a ~2:1 reward‑to‑risk to the first target of 112.57, fitting comfortably within a ≤1‑month swing horizon.
+  - catalysts: Upcoming earnings release in ~71 days, Potential RBI policy easing, Improving loan growth and asset quality, Sector tailwinds from credit demand
+  - risks: Banking sector stress or rising NPAs, Unexpected interest‑rate hikes, Broader market volatility reflected in VIX, Earnings miss or guidance downgrade
+  - watch: A break below the stop level of 93.7 would invalidate the trade, while failure to sustain above the 105‑110 range could delay the target. Conversely, a strong earnings beat could accelerate the move toward the 112.57 target.
+- **THOMASCOTT** [high] The stock is in a bullish trend with ADX above 30 and RSI near 67, indicating strong momentum. Relative strength outperforms Nifty and its sector by ~20% over the past month, and the delivery percentage suggests solid buying interest. With a target of 426.65 reachable within ~5 trading days and a 2:1 reward‑to‑risk, the setup aligns with a short‑term swing horizon.
+  - catalysts: Upcoming quarterly earnings release, Seasonal demand surge in consumer non‑durables, Potential new product rollout, Favorable macro data supporting consumer spending
+  - risks: Broader market pullback if VIX spikes, Weakening consumer sentiment, Supply chain disruptions, Higher than expected earnings miss
+  - watch: A break below the stop level of 338.38 or failure to stay above the entry price would invalidate the trade; conversely, a decisive move past the 426.65 target confirms the upside.
+- **AXISBANK** [high] Axis Bank shows a strong bullish momentum with ADX above 40 and RSI near 70, indicating a robust uptrend that could sustain a short‑term rally. The stock is trading just 1.35% below its 52‑week high and has outperformed both the Nifty and its banking peers over the past month, supporting a ≤1‑month swing target around the identified T1 level of 1583.23.
+  - catalysts: Upcoming earnings release in ~51 days, Potential RBI policy easing, Continued loan growth and higher net interest margins, Positive macro data supporting credit demand
+  - risks: Deterioration in asset quality or higher NPA provisions, Unexpected tightening of monetary policy, Broader market sell‑off reflected in rising VIX, Sectoral stress in Indian banks
+  - watch: A break below the stop level of 1372.89 or a sharp reversal in ADX below 30 would invalidate the trade; confirmation of earnings beat or improved loan book would reinforce the upside.
+- **APLLTD** [high] Alembic Pharmaceuticals shows a strong bullish trend with an ADX above 45 and RSI in the upper‑mid range, indicating momentum without being overbought. The stock is trading near its 52‑week high and outperforms both the Nifty and its health‑technology sector, offering a clear upside to the 1‑month target of 1160.95. With a risk‑reward of 2.0 and an estimated 17‑day hold, the setup aligns well with a short‑term swing play.
+  - catalysts: Upcoming earnings in ~2 months may boost momentum, Potential FDA approvals or new product launches in the health‑tech space, Positive sector rotation into health‑technology amid neutral market regime
+  - risks: Earnings miss could trigger a sharp pullback, Regulatory setbacks or adverse clinical trial results, Broader market volatility if VIX spikes above current 15.3
+  - watch: A break below the stop level of 969.33 or a failure to hold above the entry price would invalidate the trade; conversely, a move past the 1160.95 target with strong volume confirms the upside.
+- **HONASA** [high] The stock is in a bullish trend with ADX above 30 and RSI near 70, indicating strong momentum. With an entry at 554.7 and a target of 628.04, the projected 2:1 reward can be realized within the estimated 16‑day holding period, fitting a sub‑month swing. The sector outperformance and low VIX environment further support a short‑term upside.
+  - catalysts: Launch of new product lines, Expansion of offline retail footprint, Improving consumer sentiment in India, Potential discounting promotions
+  - risks: Weakening consumer demand, Escalating input costs, Regulatory changes in retail sector, Intensifying competition from larger players
+  - watch: A break below the stop level of 518.03 or a sharp decline in ADX below 25 would invalidate the trade; sustained RSI drop below 55 could also signal weakening momentum.
 
 ### Claude feed
 
-Regime: Neutral | Stance: selective_aggressive | Top Ideas: MAHABANK, THOMASCOTT, AXISBANK, APLLTD, HONASA | Caveats: 35% of score points missing, governance data absent, R:R floor applied without historic resistance, hold periods are ATR‑based estimates, no win‑rate history.
+Regime: Neutral (Nifty flat, VIX medium). Stance: neutral. Top ideas: MAHABANK (high conviction), THOMASCOTT (high conviction). Caveats: Scores provisional (65% coverage), missing promoter data, risk‑reward floor assumptions, no historic win‑rate, hold periods are estimates.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Analysts/Institutional Investor Meet/Con. Call Updates (BRITANNIA) — Large consumer‑staples company; analyst meeting can shift sector sentiment and index exposure.
-2. **[high]** Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company (HCL-INSYS) — Major IT firm; litigation outcome may affect earnings and investor confidence, influencing IT sector and overall risk sentiment.
+1. **[high]** Analysts/Institutional Investor Meet/Con. Call Updates (BRITANNIA) — Analyst calls can trigger significant price swings and influence sector sentiment; a positive outlook may lift FMCG stocks and boost market breadth.
+2. **[high]** Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company (HCL-INSYS) — Litigation outcomes can materially affect valuation and risk perception in the IT sector, potentially widening market volatility and impacting FII flows.
+3. **[medium]** Credit Rating- New (UNIONBANK) — A credit rating change can alter the bank’s risk profile, influencing investor confidence and the broader banking sector’s valuation.
+4. **[medium]** Qualified Institutional Placement (POONAWALLA) — Capital raising via QIP can improve liquidity and financial strength of the fintech firm, affecting sector sentiment and potentially the broader financial markets.
+5. **[low]** Shareholders meeting (ADANIPOWER) — The meeting may discuss dividends or strategic plans, but is unlikely to move the market significantly.
+6. **[low]** ESOP/ESOS/ESPS (CIPLA) — ESOP allotments may dilute shares but typically have limited immediate market impact.
+7. **[low]** Rumour Verification - Regulation 30(11) (JKCEMENT) — Rumour verification reassures investors but usually has minimal effect on market indices.
+8. **[low]** General Updates (INTERARCH) — Routine updates without material changes are unlikely to influence market sentiment.
+9. **[low]** General Updates (ADANIPORTS) — Standard corporate updates generally do not affect market-wide dynamics.
+10. **[low]** General Updates (UNIONBANK) — Routine corporate disclosures are typically market neutral.
 
 ## Deep-dive URLs (after push)
 
