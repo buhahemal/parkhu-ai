@@ -5,8 +5,8 @@
   "is_trading_day": false,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-05",
-  "generated_at_ist": "2026-12-05T06:10:27.277737+05:30",
-  "duration_seconds": 369.6,
+  "generated_at_ist": "2026-12-05T18:09:45.041102+05:30",
+  "duration_seconds": 335.7,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
@@ -14,22 +14,22 @@
       "agent": "tradingview",
       "status": "ok",
       "rows": 3233,
-      "seconds": 4.0
+      "seconds": 3.5
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14592,
-      "cache_rows": 8031360,
-      "symbols": 2925,
-      "failed": 40,
+      "rows": 14587,
+      "cache_rows": 8031959,
+      "symbols": 2924,
+      "failed": 41,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2530,
-      "cold": 430,
-      "new_symbols": 40,
+      "warm": 2533,
+      "cold": 429,
+      "new_symbols": 42,
       "retries": 2,
-      "seconds": 278.8
+      "seconds": 257.5
     },
     {
       "agent": "earnings",
@@ -54,7 +54,7 @@
       "agent": "smartmoney",
       "status": "ok",
       "rows": 3,
-      "seconds": 4.9
+      "seconds": 4.8
     },
     {
       "agent": "options",
@@ -66,7 +66,7 @@
       "agent": "derivatives",
       "status": "ok",
       "rows": 467,
-      "seconds": 6.5
+      "seconds": 6.2
     },
     {
       "agent": "stock_options",
@@ -85,37 +85,37 @@
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 3.7
+      "seconds": 3.4
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 3.0
+      "seconds": 3.1
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 4.7
+      "seconds": 4.6
     },
     {
       "agent": "relative_strength",
       "status": "ok",
       "rows": 3233,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "agent": "event_risk",
       "status": "ok",
       "rows": 3233,
-      "seconds": 1.0
+      "seconds": 0.6
     },
     {
       "agent": "fno_momentum",
       "status": "ok",
       "rows": 216,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "agent": "swing_candidates",
@@ -138,17 +138,17 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2919,
-      "with_structure": 2918,
+      "rows": 2918,
+      "with_structure": 2917,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 17.1
+      "seconds": 12.8
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3249,
-      "seconds": 8.2
+      "rows": 3247,
+      "seconds": 5.0
     },
     {
       "agent": "swing_brief",
@@ -157,8 +157,8 @@
       "ideas": [
         "MAHABANK",
         "THOMASCOTT",
-        "AXISBANK",
-        "APLLTD",
+        "OBEROIRLTY",
+        "AVTNPL",
         "HONASA"
       ],
       "watchlist": 5,
@@ -172,7 +172,7 @@
         "NINSYS"
       ],
       "closed_today": [],
-      "seconds": 0.5
+      "seconds": 0.4
     }
   ],
   "ok": 20,
