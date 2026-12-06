@@ -1,7 +1,7 @@
-# Parkhu research pack — 2026-12-05
+# Parkhu research pack — 2026-12-06
 
 - **session_date:** 2026-07-24 (trading day: False)
-- **generated_at_ist:** 2026-12-05T18:09:45.041102+05:30
+- **generated_at_ist:** 2026-12-06T06:09:33.832271+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -15,7 +15,7 @@
 ## Funnel
 
 - universe: 3247
-- trend = Bullish: 1047
+- trend = Bullish: 1045
 - price > SMA200: 796
 - price > EMA50: 780
 - ADX14 > 25: 394
@@ -29,16 +29,16 @@
 
 ## Survivors (top 26 of 26)
 
-- **HINDUNILVR** [rejected] score 91.6 — T1 needs more than 22 trading days (~1 month)
+- **HINDUNILVR** [rejected] score 91.4 — T1 needs more than 22 trading days (~1 month)
 - **MAHABANK** [idea] score 89.2 — selected as idea
-- **THOMASCOTT** [idea] score 88.9 — selected as idea
+- **THOMASCOTT** [idea] score 88.6 — selected as idea
 - **OBEROIRLTY** [idea] score 87.3 — selected as idea
-- **AVTNPL** [idea] score 83.5 — selected as idea
-- **HONASA** [idea] score 81.9 — selected as idea
+- **AVTNPL** [idea] score 83.3 — selected as idea
 - **APLLTD** [rejected] score 81.8 — not selected
-- **AXISBANK** [rejected] score 81.8 — not selected
+- **AXISBANK** [idea] score 81.8 — selected as idea
+- **HONASA** [rejected] score 81.7 — not selected
 - **PETRONET** [rejected] score 81.7 — T1 needs more than 22 trading days (~1 month)
-- **NEULANDLAB** [rejected] score 81.2 — unaffordable at this capital
+- **NEULANDLAB** [rejected] score 81.3 — unaffordable at this capital
 - **STEL** [watchlist] score 79.7 — score in Watch band (70–80)
 - **BANKBARODA** [rejected] score 76.2 — T1 needs more than 22 trading days (~1 month)
 - **LUMAXTECH** [watchlist] score 75.6 — score in Watch band (70–80)
@@ -47,14 +47,14 @@
 - **ANURAS** [watchlist] score 75.3 — score in Watch band (70–80)
 - **CONTROLPR** [rejected] score 68.8 — T1 needs more than 22 trading days (~1 month)
 - **IDFCFIRSTB** [rejected] score 68.1 — T1 needs more than 22 trading days (~1 month)
-- **PVRINOX** [rejected] score 68.0 — score below Watch band
+- **PVRINOX** [rejected] score 67.8 — score below Watch band
 - **LICHSGFIN** [rejected] score 67.0 — score below Watch band
 - **SIMPLEXINF** [rejected] score 65.3 — score below Watch band
 - **ORTINGLOBE** [rejected] score 62.9 — score below Watch band
-- **GFLLIMITED** [rejected] score 62.7 — score below Watch band
+- **GFLLIMITED** [rejected] score 62.5 — score below Watch band
 - **TREL** [rejected] score 60.6 — score below Watch band
-- **ABDL** [rejected] score 56.0 — score below Watch band
-- **STYLEBAAZA** [rejected] score 51.3 — score below Watch band
+- **ABDL** [rejected] score 55.8 — score below Watch band
+- **STYLEBAAZA** [rejected] score 51.0 — score below Watch band
 
 ## Ideas
 
@@ -63,7 +63,7 @@
 - entry 99.99 | stop 93.7 | t1 112.57 | t2 118.85 | t3 125.14 | R:R 2.0
 - qty 100 | deployed 9999.0 (10.0%) | risk ₹629.0
 
-### THOMASCOTT — Buy (score 88.9)
+### THOMASCOTT — Buy (score 88.6)
 - Thomas Scott (India) Limited | risk_sector: Consumer Non-Durables
 - entry 367.8 | stop 338.38 | t1 426.65 | t2 456.07 | t3 485.5 | R:R 2.0
 - qty 27 | deployed 9931.0 (9.93%) | risk ₹794.0
@@ -73,15 +73,15 @@
 - entry 1934.0 | stop 1821.18 | t1 2159.63 | t2 2272.45 | t3 2385.26 | R:R 2.0
 - qty 5 | deployed 9670.0 (9.67%) | risk ₹564.0
 
-### AVTNPL — Buy (score 83.5)
+### AVTNPL — Buy (score 83.3)
 - AVT Natural Products Limited | risk_sector: Consumer Non-Durables
 - entry 106.6 | stop 98.07 | t1 123.66 | t2 132.18 | t3 140.71 | R:R 2.0
 - qty 93 | deployed 9914.0 (9.91%) | risk ₹793.0
 
-### HONASA — Buy (score 81.9)
-- Honasa Consumer Limited | risk_sector: Retail Trade
-- entry 554.7 | stop 518.03 | t1 628.04 | t2 664.71 | t3 701.39 | R:R 2.0
-- qty 18 | deployed 9985.0 (9.98%) | risk ₹660.0
+### AXISBANK — Buy (score 81.8)
+- Axis Bank Limited | risk_sector: Banks
+- entry 1443.0 | stop 1372.89 | t1 1583.23 | t2 1653.34 | t3 1723.45 | R:R 2.0
+- qty 6 | deployed 8658.0 (8.66%) | risk ₹421.0
 
 ## Open ledger
 
@@ -141,21 +141,21 @@
 
 ## Swing candidates (top)
 
-- HONASA: score=14 rs_nifty=13.98 deliv=57.21
-- OBEROIRLTY: score=14 rs_nifty=7.33 deliv=46.39
-- THOMASCOTT: score=14 rs_nifty=22.38 deliv=41.35
-- NEULANDLAB: score=14 rs_nifty=10.17 deliv=45.36
 - AXISBANK: score=14 rs_nifty=9.23 deliv=49.24
-- TREL: score=14 rs_nifty=14.02 deliv=63.95
+- NEULANDLAB: score=14 rs_nifty=10.17 deliv=45.36
 - APLLTD: score=14 rs_nifty=19.94 deliv=62.86
+- HONASA: score=14 rs_nifty=13.98 deliv=57.21
+- TREL: score=14 rs_nifty=14.02 deliv=63.95
+- THOMASCOTT: score=14 rs_nifty=22.38 deliv=41.35
+- OBEROIRLTY: score=14 rs_nifty=7.33 deliv=46.39
 - LUMAXTECH: score=14 rs_nifty=6.13 deliv=45.09
+- SHADOWFAX: score=13 rs_nifty=3.52 deliv=44.03
+- APOLLOHOSP: score=13 rs_nifty=2.16 deliv=51.54
+- INDGN: score=13 rs_nifty=2.57 deliv=48.83
+- PVRINOX: score=13 rs_nifty=1.94 deliv=63.67
 - ZENTEC: score=13 rs_nifty=4.14 deliv=36.37
-- KDDL: score=13 rs_nifty=13.4 deliv=35.34
-- VSSL: score=13 rs_nifty=2.74 deliv=46.07
-- TVSSRICHAK: score=13 rs_nifty=1.59 deliv=47.64
-- PRESTIGE: score=13 rs_nifty=11.15 deliv=43.06
-- VRLLOG: score=13 rs_nifty=5.54 deliv=46.63
 - UNIONBANK: score=13 rs_nifty=6.26 deliv=56.08
+- GFLLIMITED: score=13 rs_nifty=16.02 deliv=54.76
 
 ## World markets (India cues)
 
@@ -193,54 +193,52 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** neutral
 
-The Indian market remains in a neutral regime with a modest 0.2% Nifty move and medium VIX at 15.06. FII outflows contrast with DII buying, keeping overall risk at medium. Asian cues are bearish while Europe is mixed, limiting directional bias.
+The Indian market remains neutral with Nifty flat and VIX at a medium level. FII outflows contrast with DII buying, while Asian cues are bearish. Overall risk is medium, suggesting cautious positioning. Sectoral strength is seen in banks and consumer non‑durables.
 
-- **MAHABANK** [consider_entry/high] entry=99.99 stop=93.7 t1=112.57 hold=17d — Parkhu score 89.2, 2R target, strong upside in banking sector
-- **THOMASCOTT** [consider_entry/high] entry=367.8 stop=338.38 t1=426.65 hold=5d — Parkhu score 88.9, 2R target, robust consumer non‑durables demand
-- **OBEROIRLTY** [consider_entry/high] entry=1934.0 stop=1821.18 t1=2159.63 hold=17d — Parkhu score 87.3, 2R target, real‑estate rebound potential
-- **AVTNPL** [consider_entry/medium] entry=106.6 stop=98.07 t1=123.66 hold=11d — Parkhu score 83.5, decent R:R in consumer non‑durables
-- **HONASA** [consider_entry/medium] entry=554.7 stop=518.03 t1=628.04 hold=16d — Parkhu score 81.9, retail trade upside with 2R target
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached, trail remainder toward T3 ₹540.53
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached, trail remainder toward T3 ₹3,097.16
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, trail remainder toward T3 ₹1,704.41
-- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Trend thinning, tighten stop/review
+- **MAHABANK** [consider_entry/high] entry=99.99 stop=93.7 t1=112.57 hold=17d — Parkhu score 89.2, entry 99.99, 2R target 112.57; bank sector upside
+- **THOMASCOTT** [consider_entry/high] entry=367.8 stop=338.38 t1=426.65 hold=5d — Score 88.6, entry 367.8, target 426.65; strong consumer non‑durables momentum
+- **OBEROIRLTY** [consider_entry/high] entry=1934.0 stop=1821.18 t1=2159.63 hold=17d — Score 87.3, entry 1934, target 2159.63; real‑estate recovery potential
+- **AVTNPL** [consider_entry/high] entry=106.6 stop=98.07 t1=123.66 hold=11d — Score 83.3, entry 106.6, target 123.66; consumer demand support
+- **AXISBANK** [consider_entry/high] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Score 81.8, entry 1443, target 1583.23; banking sector strength
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — Above T2, trail stop toward T3 540.53
+- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — Above T2, trail stop toward T3 3097.16
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Above T2, trail stop toward T3 1704.41
+- **ACUTAAS** [manage_open/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Trend weakening per ADX, tighten stop
 
 ### AI stock reviews
 
-- **MAHABANK** [high] The stock is in a strong bullish trend with ADX above 30 and RSI around 66, indicating robust momentum. It is trading just 1.4% below its 52‑week high and outperforms both the Nifty and its banking peers, offering a clear upside to the T1 target of 112.57 within the typical 17‑day hold period. The risk‑reward ratio of 2:1 and a tight stop at 93.7 make it suitable for a ≤1‑month swing.
-  - catalysts: Quarterly earnings release in ~2 months, RBI policy easing, Improved loan growth, Sector tailwinds from credit demand
-  - risks: Broad market pullback, Deteriorating asset quality, Regulatory tightening, Earnings miss
-  - watch: A break below the 93.7 stop or a sharp fall in ADX below 25 would invalidate the setup; a sudden drop of RSI below 50 could also signal weakening momentum.
-- **THOMASCOTT** [high] Thomas Scott (India) Limited exhibits a bullish trend with ADX above 30 and RSI near 67, indicating strong momentum. Combined with a 30% 1‑month return and a clear target at 426.65, the setup aligns with a ≤1‑month swing trade.
-  - catalysts: Quarterly earnings beat, Positive consumer sentiment, Seasonal demand surge
-  - risks: Erosion of consumer demand, Adverse regulatory changes, Higher input costs
-  - watch: A break below the stop at 338.38 or a drop in ADX below 25 would invalidate the trade.
-- **OBEROIRLTY** [high] Oberoi Realty is in a strong bullish trend with a high ADX (40.6) and solid relative strength (+7.33% vs Nifty) while trading just 3.4% below its 52‑week high. The stock’s delivery percentage (46.4%) and technical rating of “Buy” indicate strong buying interest, supporting a short‑term upside to the T1 target of 2159.63 within the next 2‑3 weeks. With a risk‑reward of 2.0 and an estimated hold period of 17 days, the setup aligns well with a ≤1‑month swing trade.
-  - catalysts: Continued demand in premium residential segment, Favorable RBI policy outlook for real estate, Positive earnings momentum as earnings release approaches
-  - risks: Broad market pullback reflected in VIX rise, Regulatory or policy headwinds affecting real estate financing, Unexpected earnings miss or guidance downgrade
-  - watch: A break below the stop level of 1821.18 would invalidate the trade, while failure to sustain above the entry at 1934 could signal weakening momentum.
-- **AVTNPL** [high] AVT Natural Products shows a strong bullish trend with a Parkhu score of 83.5 and relative strength outpacing both the Nifty and its sector, making it well‑positioned for a short‑term upside. Technical indicators such as ADX above 25 and RSI in the mid‑60s suggest momentum is intact, while the stock is trading just below its 52‑week high, offering a tight risk‑reward profile for a ≤1‑month swing.
-  - catalysts: Q3 earnings release, Launch of new consumer product line, Favorable FMCG demand trends, Positive sector sentiment in Consumer Non‑Durables
-  - risks: Broad market pullback, Rising input costs or inflation, Regulatory changes affecting FMCG, Execution shortfall on product launches
-  - watch: A break below the stop level of 98.07 or a failure to sustain momentum above 110 would invalidate the trade; weakening ADX or a sharp RSI drop below 50 would also be warning signs.
-- **HONASA** [high] Honasa Consumer is in a strong bullish trend with a high ADX (37.6) and robust relative strength (+14% vs Nifty and sector). The stock trades near its 52‑week high and offers a clear risk‑reward profile (entry 554.7, target 628.04, stop 518.03) that can be realized within the 16‑day expected hold period, making it a suitable ≤1‑month swing trade.
-  - catalysts: New product launches in personal care, Expansion of offline retail footprint, Favorable consumer sentiment in retail trade, Improving margins from cost efficiencies
-  - risks: Unexpected earnings miss or guidance downgrade, Regulatory changes affecting FMCG pricing, Intensifying competition from larger players, Macro slowdown reducing consumer spend
-  - watch: A break below the stop level (518.03) or a sustained drop in ADX below 25 would invalidate the setup; conversely, a clean move above the entry with RSI staying above 60 supports the upside target.
+- **MAHABANK** [high] Bank of Maharashtra exhibits strong bullish momentum with an ADX around 40, RSI near 66, high delivery percentage, and outperformance versus both the Nifty and its banking peers, positioning it well for a short‑term swing of up to one month targeting the 112.57 level.
+  - catalysts: Improving loan growth, Favorable RBI policy stance, Sector tailwinds from credit demand
+  - risks: Banking sector stress, Rising funding costs, Regulatory tightening
+  - watch: A break below the stop level of 93.7 or a sharp decline in ADX below 25 would invalidate the trade, as would failure to stay above the entry price of 99.99.
+- **THOMASCOTT** [high] Thomas Scott (India) Ltd shows a strong bullish trend with an ADX of 34.6 and RSI of 66, indicating momentum and room for upside. The stock is trading 12% below its 52‑week high and has already delivered a 30% return in the past month, making the 5‑day target of 426.65 realistic for a short‑term swing. High delivery (41%) and relative strength versus Nifty and its sector further support a quick rally within a month.
+  - catalysts: Quarterly earnings release, Seasonal demand surge in consumer non‑durables, Potential new product launch, Favorable macro data reducing consumer price pressures
+  - risks: Broad market pullback if VIX spikes, Sector slowdown or input cost inflation, Execution risk on new product rollout, Overextension if price approaches target too quickly
+  - watch: A break below the stop at 338.38 or a sharp drop in ADX below 25 would invalidate the trade, while sustained volume on upward moves toward the 426.65 target confirms the thesis.
+- **OBEROIRLTY** [high] Oberoi Realty shows a strong bullish trend with an ADX of 40.6 and RSI at 63, indicating momentum and room for upside. The stock is trading just 3.4% below its 52‑week high, and the target of 2159.63 offers a 2:1 reward‑to‑risk within the projected 17‑day hold period, making it suitable for a sub‑month swing.
+  - catalysts: Positive macro data supporting real‑estate demand, Potential policy easing on housing loans, Sector rotation into real‑estate from defensive assets
+  - risks: Slower credit growth hurting buyer financing, Regulatory changes increasing compliance costs, Unexpected earnings miss or guidance downgrade
+  - watch: A break below the stop level of 1821.18 or a sharp decline in ADX below 30 would invalidate the setup; reaching the target of 2159.63 with sustained volume confirms the thesis.
+- **AVTNPL** [high] AVT Natural Products is trading in a bullish technical environment with ADX above 25 and RSI around 63, indicating strong momentum. The stock is delivering 42% of its volume, outperforming both the Nifty and its consumer non‑durables peers by over 1% in the past month, and sits just 2.4% below its 52‑week high, making the target of 123.66 achievable within a typical 1‑month swing.
+  - catalysts: Q3 earnings beat expectations, Launch of new natural product line, Favorable raw‑material price trends, Seasonal demand uptick in consumer non‑durables
+  - risks: Rising input‑cost inflation, Regulatory changes affecting product approvals, Broad market sell‑off risk, Execution risk on new product rollout
+  - watch: A miss on earnings or a downgrade could trigger a sell‑off, and a break below the stop level of 98.07 would invalidate the upside case.
+- **AXISBANK** [high] Axis Bank is in a strong bullish trend with an ADX of 42.6 indicating robust momentum and an RSI of 67 suggesting continued upside. The stock is trading near its 52‑week high and outperforms both the Nifty and its banking peers, making the 16‑day target of 1583.23 realistic for a ≤1‑month swing.
+  - catalysts: RBI policy easing, Improving credit growth, Positive earnings momentum
+  - risks: Banking sector stress, Rising NPA levels, Higher interest rate environment
+  - watch: A break below the stop level of 1372.89 would invalidate the trade, while failure to approach the 1583.23 target as earnings approach could signal weakening momentum.
 
 ### Claude feed
 
-Regime: Neutral (Nifty neutral, VIX medium). Stance: neutral. Top ideas: MAHABANK, THOMASCOTT, OBEROIRLTY (high conviction), AVTNPL, HONASA (medium). Open positions needing action: KOTAKBANK, GLENMARK, ICICIBANK (trail to T3), ACUTAAS (tighten/ review). Caveats: Scores provisional, governance data missing, R:R floor only, no win‑rate history.
+Regime: Neutral (Nifty flat, VIX 15.06 medium). Stance: neutral. Top ideas: MAHABANK, THOMASCOTT, OBEROIRLTY – high Parkhu scores, 2R targets. Caveats: 65% score coverage, missing news/institutional data, R:R floor only, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Acutaas Chemicals Limited acquisition announcement (ACUTAAS) — Acutaas' acquisition could reshape the chemicals sector, influencing supply chains and valuations across related stocks, potentially boosting index performance.
-2. **[high]** Paras Healthcare Limited substantial acquisition disclosure (PARASHLTH) — Regulation 29(1) disclosure signals a major shareholding change, affecting investor sentiment and possibly triggering sector-wide revaluation.
-3. **[high]** Kapston Services Limited substantial acquisition disclosure (KAPSTON) — Large share disposal under SEBI regulations can alter market dynamics for services sector, influencing index composition and risk appetite.
-4. **[high]** Compuage Infocom Limited corporate insolvency resolution process (COMPINFO) — NCLT order on liquidator replacement signals insolvency proceedings, affecting credit markets and investor confidence across the index.
-5. **[medium]** Indian Oil Corporation Limited green ammonia and petrochemical projects approval (IOC) — Approval of green ammonia projects signals a shift toward sustainable energy, potentially boosting energy sector stocks and influencing index trend.
-6. **[medium]** Amj Land Holdings Limited board meeting outcome on company secretary appointment (AMJLAND) — Board decisions on compliance roles can affect corporate governance perception, impacting investor confidence in the real estate sector.
+1. **[high]** Aurobindo Pharma announces incorporation of AUROGEN PHARMA ZAMBIA LIMITED (AUROPHARMA) — Expansion into Zambia enhances Aurobindo’s global footprint, boosting confidence in the pharma sector and potentially lifting the NIFTY Pharma index; signals growth prospects for Indian pharma exports.
+2. **[high]** Jagran Prakashan Limited announces change in management (JAGRAN) — Leadership overhaul can alter company strategy and investor sentiment; may affect media and publishing sector indices and increase market volatility.
+3. **[high]** ELEVATE Limited reports material litigation involving subsidiaries (ELEVATE) — Litigation can impact earnings and risk perception; may weigh on the NIFTY IT index and increase risk sentiment across tech stocks.
+4. **[medium]** HeromotoCo issues newspaper advertisement regarding equity transfer and unpaid dividends (HEROMOTOCO) — Equity transfer and dividend issues may affect shareholder value and could influence the NIFTY Auto index; signals potential governance concerns.
 
 ## Deep-dive URLs (after push)
 
@@ -253,6 +251,6 @@ Regime: Neutral (Nifty neutral, VIX medium). Stance: neutral. Top ideas: MAHABAN
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-05/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-06/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
