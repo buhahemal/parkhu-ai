@@ -210,7 +210,7 @@ Banks (Major Banks) · CMP ₹1,443 · score **81.8** (Buy)
 
 **Position:** 6 shares · deploy ₹8,658 (8.66% of capital) · risk ₹421 (0.42%) if stopped · profit ₹841 at T1, ₹1,262 at T2 · size set by exposure cap (10%/name)
 
-**Evidence:** ADX 42.6 · RSI 67.3 · delivery 49.2% · RS vs Nifty 9.2%, vs sector 1.7% · 1m 17.2%, 3m 13.6% · -1.4% from 52w high · ATR 2.4% of price · factor rank 60 · TV Strong buy · next earnings in 50d
+**Evidence:** ADX 42.6 · RSI 67.3 · delivery 49.2% · RS vs Nifty 9.2%, vs sector 1.7% · 1m 17.2%, 3m 13.6% · -1.4% from 52w high · ATR 2.4% of price · factor rank 59 · TV Strong buy · next earnings in 50d
 
 **Invalidation:** a close below ₹1,373; the real structural invalidation is lower, at ₹1,320 — the stop can trigger while the thesis is still intact; T1 needs a break to new highs; the 52-week high is 1.37% above entry.
 
