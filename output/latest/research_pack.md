@@ -1,52 +1,51 @@
-# Parkhu research pack — 2026-12-08
+# Parkhu research pack — 2026-12-09
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-08T18:10:09.400567+05:30
+- **generated_at_ist:** 2026-12-09T05:21:34.613155+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Neutral**
-- nifty: Neutral (0.05%)
-- india_vix: 14.43 (Medium)
+- market_regime: **Bullish**
+- nifty: Bullish (0.87%)
+- india_vix: 14.96 (Medium)
 - fii_net: -10230.39 | dii_net: 14879.4
-- overall_risk: Medium | global_risk: Risk-Off
+- overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
-- universe: 3250
-- trend = Bullish: 1051
-- price > SMA200: 796
-- price > EMA50: 786
+- universe: 3254
+- trend = Bullish: 1046
+- price > SMA200: 790
+- price > EMA50: 780
 - ADX14 > 25: 424
 - RSI14 in 40-80: 397
-- RS > 0 vs NIFTY and sector: 174
-- delivery% >= 40: 89
-- relative_volume >= 1: 18
-- no earnings within 21d: 18
-- event_risk_score <= 1: 18
-- TV rating not Sell: 18
+- RS > 0 vs NIFTY and sector: 142
+- delivery% >= 40: 70
+- relative_volume >= 1: 17
+- no earnings within 21d: 17
+- event_risk_score <= 1: 17
+- TV rating not Sell: 17
 
-## Survivors (top 18 of 18)
+## Survivors (top 17 of 17)
 
 - **KOVAI** [idea] score 94.1 — selected as idea
 - **HINDUNILVR** [idea] score 91.6 — selected as idea
 - **RACLGEAR** [idea] score 83.8 — selected as idea
-- **NEULANDLAB** [rejected] score 81.9 — unaffordable at this capital
 - **AKUMS** [watchlist] score 77.8 — score in Watch band (70–80)
 - **EMAMILTD** [rejected] score 71.8 — T1 needs more than 22 trading days (~1 month)
-- **ASAHIINDIA** [watchlist] score 70.8 — score in Watch band (70–80)
+- **ASAHIINDIA** [watchlist] score 70.7 — score in Watch band (70–80)
 - **GOPAL** [rejected] score 70.2 — T1 needs more than 22 trading days (~1 month)
-- **JMA** [watchlist] score 70.2 — score in Watch band (70–80)
+- **JMA** [watchlist] score 70.1 — score in Watch band (70–80)
 - **TIRUPATIFL** [rejected] score 66.3 — score below Watch band
-- **KDDL** [rejected] score 63.1 — score below Watch band
+- **KDDL** [rejected] score 62.9 — score below Watch band
 - **GLENMARK** [rejected] score 62.7 — score below Watch band
-- **GFLLIMITED** [rejected] score 60.5 — score below Watch band
-- **JYOTISTRUC** [rejected] score 58.9 — score below Watch band
+- **GFLLIMITED** [rejected] score 60.4 — score below Watch band
+- **JYOTISTRUC** [rejected] score 59.0 — score below Watch band
 - **SAATVIKGL** [rejected] score 50.9 — score below Watch band
 - **MAXESTATES** [rejected] score 50.8 — score below Watch band
-- **SAFARI** [rejected] score 50.5 — T1 needs more than 22 trading days (~1 month)
 - **AHLADA** [rejected] score 50.4 — T1 needs more than 22 trading days (~1 month)
+- **SAFARI** [rejected] score 50.4 — T1 needs more than 22 trading days (~1 month)
 
 ## Ideas
 
@@ -124,106 +123,110 @@
 - **SHARDAMOTR**: BANK PARTIAL — T1 REACHED — ₹1,166.40 above T1 ₹1,144.92 — bank part, trail the rest, move stop to breakeven ₹987.00
 - **STEL**: BANK PARTIAL — T1 REACHED — ₹722.50 above T1 ₹714.79 — bank part, trail the rest, move stop to breakeven ₹616.20
 
-## Closed today
-
-- NDGL: {'trade_id': '2026-12-01-NDGL', 'symbol': 'NDGL', 'company': 'Naga Dhunseri Group Ltd', 'risk_sector': 'NBFC & Capital Markets', 'date_opened': '2026-12-01', 'taken': None, 'entry': 2769.3, 'stop': 2637.76, 't1': 3309.9, 't2': 3441.44, 't3': 3572.98, 'structure_invalidation': 2698.16, 'horizon_days_t1': 21, 'horizon_days_t2': 22, 'score_at_open': 90.4, 'qty': 3, 'risk_rupees': 395.0, 'status': 'closed', 'last_price': 2624.9, 'last_checked': '2026-12-08', 'mfe_pct': 1.83, 'mae_pct': -5.75, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 6, 'notes': None, 'date_closed': '2026-12-08', 'exit_price': 2624.9, 'exit_reason': 'stop', 'pct_return': -5.21, 'r_multiple': -1.1, 'days_held': 5}
-
 ## Swing candidates (top)
 
-- TIRUPATIFL: score=14 rs_nifty=3.6 deliv=45.49
-- NEULANDLAB: score=14 rs_nifty=4.76 deliv=59.31
-- HCLTECH: score=14 rs_nifty=2.29 deliv=48.11
-- MAXESTATES: score=14 rs_nifty=14.0 deliv=69.21
-- GULFPETRO: score=13 rs_nifty=1.84 deliv=48.64
-- KDDL: score=13 rs_nifty=5.43 deliv=57.31
-- ABDL: score=13 rs_nifty=15.01 deliv=40.94
-- CYIENTDLM: score=13 rs_nifty=7.46 deliv=41.58
-- GESHIP: score=13 rs_nifty=8.51 deliv=56.89
-- AJAXENGG: score=13 rs_nifty=0.9 deliv=52.49
-- HATSUN: score=13 rs_nifty=3.48 deliv=50.21
-- GMMPFAUDLR: score=13 rs_nifty=25.97 deliv=53.7
-- AKUMS: score=13 rs_nifty=15.0 deliv=43.86
-- TCS: score=13 rs_nifty=0.82 deliv=40.58
-- SPAL: score=13 rs_nifty=10.36 deliv=49.54
+- TIRUPATIFL: score=14 rs_nifty=1.12 deliv=45.49
+- MAXESTATES: score=14 rs_nifty=11.52 deliv=69.21
+- PENIND: score=13 rs_nifty=2.9 deliv=49.37
+- TIL: score=13 rs_nifty=2.62 deliv=81.47
+- SAKAR: score=13 rs_nifty=2.87 deliv=63.49
+- RAMCOSYS: score=13 rs_nifty=0.94 deliv=59.04
+- INDGN: score=13 rs_nifty=5.69 deliv=53.17
+- AKUMS: score=13 rs_nifty=12.52 deliv=43.86
+- SANGAMIND: score=13 rs_nifty=15.9 deliv=44.35
+- HONASA: score=13 rs_nifty=6.46 deliv=50.66
+- OBEROIRLTY: score=13 rs_nifty=2.75 deliv=65.51
+- ANTHEM: score=13 rs_nifty=3.09 deliv=28.51
+- GESHIP: score=13 rs_nifty=6.03 deliv=56.89
+- IGIL: score=13 rs_nifty=3.88 deliv=67.38
+- OMAXAUTO: score=13 rs_nifty=2.68 deliv=50.56
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +0.65% (bull)
-- Hang Seng: +0.90% (bull)
-- Shanghai: +1.08% (bull)
-- Kospi: +2.00% (bull)
-- Taiwan: +0.23% (bull)
-- ASX 200: -0.07% (neutral)
+- Nikkei: -0.54% (bear)
+- Hang Seng: +0.36% (bull)
+- Shanghai: -0.50% (bear)
+- Kospi: -0.34% (bear)
+- Taiwan: -5.07% (bear)
+- ASX 200: -0.33% (bear)
 
 ### Europe
-- FTSE 100: -0.08% (neutral)
-- DAX: +0.12% (neutral)
-- Euro Stoxx 50: +0.48% (bull)
+- FTSE 100: -0.23% (bear)
+- DAX: -0.45% (bear)
+- Euro Stoxx 50: -0.21% (bear)
 
 ### US
-- S&P 500: -1.02% (bear)
-- Nasdaq: -1.49% (bear)
-- Dow: -0.67% (bear)
-- US VIX: -4.77% (bull)
+- S&P 500: +0.48% (bull)
+- Nasdaq: +0.84% (bull)
+- Dow: +0.63% (bull)
+- US VIX: -6.15% (bull)
 
 ### Macro
 - USDINR: -0.48% (bull)
-- Crude WTI: +0.70% (bull)
-- Brent: +0.58% (bull)
-- DXY: +0.28% (neutral)
-- US 10Y: -0.36% (bull)
-- India ETF: +0.74% (bull)
-- EM ETF: -1.86% (bear)
+- Crude WTI: +0.69% (bull)
+- Brent: +0.87% (bull)
+- DXY: +0.11% (neutral)
+- US 10Y: +0.00% (neutral)
+- India ETF: +0.47% (bull)
+- EM ETF: +0.67% (bull)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** neutral
+- **stance:** selective_aggressive
 
-The Indian market remains neutral with Nifty flat and VIX at a medium 14.4, indicating modest volatility. FII outflows persist while DII buying provides some support. Sectoral bottlenecks show only 20% of names meeting volume and trend filters, underscoring selectivity. The regime leans toward cautious opportunism on high‑conviction ideas.
+The market remains bullish with Nifty up 0.9% and VIX at a medium 14.96, indicating moderate volatility. Institutional flows show DII buying offsetting FII outflows, supporting equity upside. Sector filters favor health services, consumer non‑durables and manufacturing. Recent bottlenecks have trimmed the universe but the remaining names exhibit strong relative strength.
 
-- **KOVAI** [consider_entry/high] entry=7046.5 stop=6668.88 t1=7801.74 hold=17d — Parkhu score 94.1, Buy band, 2R target (entry 7046.5, stop 6668.9, T1 7801.7) aligns with neutral regime.
-- **HINDUNILVR** [consider_entry/high] entry=2253.3 stop=2154.69 t1=2479.6 hold=22d — Score 91.6, Buy band, 2.3R target (entry 2253.3, stop 2154.7, T1 2479.6) in resilient consumer non‑durables.
-- **RACLGEAR** [consider_entry/high] entry=1972.9 stop=1815.07 t1=2288.56 hold=14d — Score 83.8, Buy band, 2R target (entry 1972.9, stop 1815.1, T1 2288.6) offers manufacturing upside.
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached; partial bank, trail remainder, move stop to breakeven 459.
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached; bank more, trail remainder toward T3 1704.41.
-- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached; bank more, trail remainder toward T3 3097.16.
-- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached; partial bank, trail remainder, move stop to breakeven 2332.
-- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — Modest 10% MFE, stop still intact; monitor.
-- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Small 4.6% MFE, stop safe; hold.
-- **ACUTAAS** [watch/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — 9.5% MFE but stop distance wide; watch for pull‑back.
-- **EMCURE** [watch/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — 4.4% MFE, stop close; monitor.
-- **HDFCAMC** [watch/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — 3.6% MFE, stop near; hold.
-- **BANCOINDIA** [watch/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — 3.6% MFE, slight upside; watch.
-- **INDIANB** [watch/low] entry=936.0 stop=890.05 t1=1027.91 hold=16d — 3% MFE, stop safe; monitor.
-- **KPRMILL** [watch/low] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — 2.9% MFE, stop safe; hold.
+- **KOVAI** [consider_entry/high] entry=7046.5 stop=6668.88 t1=7801.74 hold=17d — Parkhu score 94.1, bullish regime, entry 7046.5 aligns with trend and risk‑reward 2.0
+- **HINDUNILVR** [consider_entry/high] entry=2253.3 stop=2154.69 t1=2479.6 hold=22d — Parkhu score 91.6, strong consumer non‑durables exposure, entry 2253.3 with 2.29R target
+- **RACLGEAR** [consider_entry/high] entry=1972.9 stop=1815.07 t1=2288.56 hold=14d — Parkhu score 83.8, manufacturing theme, entry 1972.9 and 2R target fits bullish market
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — MFE 17% and T1 hit, partial profit taken, stop moved to breakeven
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — MFE 14% and T1 hit, trail remainder toward T3, strong upside
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — MFE 22.5% and T2 hit, trail remainder toward T3, high momentum
+- **LUMAXTECH** [manage_open/medium] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — MFE 10.5% positive but modest, hold with trailing stop
+- **PETRONET** [manage_open/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — MFE 4.6% limited upside, monitor for pullback
+- **ACUTAAS** [manage_open/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — MFE 9.5% with 6.9% drawdown, keep trailing stop
+- **EMCURE** [manage_open/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — MFE 4.4% modest, watch for reversal
+- **HDFCAMC** [manage_open/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — MFE 3.6% low, maintain protective stop
+- **BANCOINDIA** [manage_open/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE 3.6% low, close monitoring
+- **INDIANB** [manage_open/low] entry=936.0 stop=890.05 t1=1027.91 hold=16d — MFE 3.0% low, limited upside
+- **KPRMILL** [manage_open/low] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — MFE 2.9% low, watch for trend weakness
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — MFE 19% and T1 hit, partial profit taken, stop moved to breakeven
 
 ### AI stock reviews
 
-- **KOVAI** [high] Kovai Medical Center is in a strong bullish trend with a high ADX and RSI, delivering outperformance versus the Nifty and its health services peers, and offers a risk‑reward of 2:1 for a ~17‑day horizon, making it suitable for a sub‑month swing.
-  - catalysts: Q3 earnings release, Announcement of new specialty center, Favourable health policy reforms, Increase in private healthcare demand
-  - risks: Regulatory scrutiny on pricing, Execution delays in new facilities, Sector competition, Broader market volatility
-  - watch: A break below the stop level (₹6,668.88) or a sharp drop in ADX below 25 would invalidate the setup; a move toward the target (₹7,801.74) confirms the thesis.
-- **HINDUNILVR** [high] Hindustan Unilever is in a strong bullish trend with an ADX of 34 indicating a robust up‑move, and it is trading well above its 52‑week high by only 9.13%, leaving room for upside. The stock’s relative strength outperforms both the Nifty (+6.97%) and its consumer non‑durables peers (+5.78%) and has delivered a 12.7% gain in the past month, aligning with the projected 22‑day hold to the T1 target. High delivery (63.95%) and a Parkhu score of 91.6 further support a short‑term swing play within a neutral market regime.
-  - catalysts: Seasonal demand lift in FMCG during upcoming festivals, Potential price‑rise on key product lines, Positive consumer sentiment in the non‑durables sector
-  - risks: RSI near 74 suggests overbought conditions, Profit‑taking after recent rally could trigger a pullback, Macro headwinds such as inflation or currency weakness
-  - watch: A break below the stop level of 2154.69 or a sharp drop in ADX below 20 would invalidate the setup; a sustained move above the T1 target of 2479.6 would confirm the thesis.
-- **RACLGEAR** [high] RACL Geartech is in a strong bullish trend with ADX above 30 and a 37% one‑month price gain, offering a clear upside to the 2,288.56 target within the typical 14‑day hold period. The stock’s relative strength outperforms both Nifty and its sector, and delivery participation at 41% signals solid buying interest, making it a suitable ≤1‑month swing candidate.
-  - catalysts: Quarterly earnings beat, New large order win, Favorable govt manufacturing policy, Sector demand recovery
-  - risks: RSI near overbought levels, Potential macro slowdown, Sector slowdown risk, Stop‑loss breach at 1,815.07
-  - watch: A break below the 1,815.07 stop or a sharp drop in ADX below 25 would invalidate the setup; conversely, a move above 2,200 with sustained volume confirms the upside.
+- **KOVAI** [high] Kovai Medical Center is in a strong bullish trend with an ADX of 34.7 and RSI above 70, indicating momentum while still having room to run. The stock outperforms both the Nifty and its health services sector by over 6% on a 1‑month basis and sits just 0.4% below its 52‑week high, making the current price a logical entry for a short‑term upside. With a target of 7,801.74 offering a 2:1 reward‑to‑risk and an expected hold of about 17 days, the setup aligns well with a ≤1‑month swing trade.
+  - catalysts: Q3 earnings release, Announcement of new hospital capacity or services, Favorable government health policy or spending, Positive sector momentum in health services
+  - risks: Regulatory or policy changes affecting healthcare, Earnings miss or guidance downgrade, Broader market pullback despite bullish regime, Increased competition from larger hospital chains
+  - watch: A break below the stop level of 6,668.88 or a sharp decline in ADX below 20 would invalidate the trade; similarly, a drop of RSI below 60 combined with weakening relative strength versus the Nifty could signal an early exit.
+- **HINDUNILVR** [high] Hindustan Unilever Limited is in a strong bullish trend with a high ADX (34) confirming momentum, and its price is near a 22‑day target of 2479.6, making it suitable for a sub‑month swing. The stock outperforms both the Nifty and its consumer non‑durables sector, and the Parkhu score of 91.6 signals robust fundamentals.
+  - catalysts: Upcoming earnings in ~2 months may boost sentiment, Seasonal demand surge in FMCG during festive period, Potential positive consumer sentiment from low VIX environment
+  - risks: RSI above 70 suggests overbought conditions, Earnings miss could trigger a pullback, Macro slowdown affecting consumer spending
+  - watch: A break below the stop level of 2154.69 or a sharp RSI decline would invalidate the trade; confirmation of earnings beat or positive guidance would reinforce the upside.
+- **RACLGEAR** [high] RACL Geartech is in a strong uptrend with ADX above 30 and RSI near 80, indicating robust momentum. The stock is trading near its 52‑week high and the target of 2,288.56 is reachable within the 14‑day hold horizon, making it a suitable ≤1‑month swing trade.
+  - catalysts: Quarterly earnings beat expectations, Positive order inflow from automotive OEMs, Sector tailwinds in producer manufacturing, Improved export demand
+  - risks: Broad market correction if VIX spikes, Overbought condition reflected by high RSI, Supply‑chain disruptions affecting component availability, Regulatory changes impacting manufacturing sector
+  - watch: A break below the stop level of 1,815.07 or a sharp drop in RSI below 60 would invalidate the setup. Conversely, a sustained move above 2,100 could accelerate the rally toward the T1 target.
 
 ### Claude feed
 
-Regime: Neutral (Nifty flat, VIX medium). Stance: neutral. Top ideas: KOVAI, HINDUNILVR, RACLGEAR (high scores, 2R+ targets). Open positions: manage KOTAKBANK, ICICIBANK, GLENMARK, LAURUSLABS per needs_action; watch remaining banks and tech stocks. Caveats: score coverage only 65%, many score components missing, R:R not independently filtered, hold periods are estimates, no win‑rate history.
+Regime: Bullish; Stance: selective_aggressive; Top ideas: KOVAI, HINDUNILVR, RACLGEAR (high scores, buy bands); Caveats: score coverage 65%, missing news/institutional data, provisional risk‑reward assumptions.
 
 
 ## Market news (AI top impact)
 
-1. **[medium]** Analysts/Institutional Investor Meet/Con. Call Updates (NHPC) — The scheduled investor conference may disclose guidance or strategic updates for NHPC, a major player in the power sector, influencing sector sentiment and risk appetite among investors.
-2. **[medium]** Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company (ELEVATE) — Material litigation involving Elevate's subsidiaries could affect its financial position and may signal broader regulatory or legal risks for the sector, impacting investor risk perception.
+1. **[high]** Power Grid Corporation of India Limited announces investment approval by Committee of Directors on projects (POWERGRID) — Approval of new infrastructure projects can boost the power sector, lift related stocks and positively influence the NIFTY 50 index.
+2. **[medium]** Gangotri Textiles Limited seeks clarification on financial results for quarter ended 30-Sep-2026 (GANGOTRI) — Clarification may reveal material discrepancies or adjustments that could alter investor perception and affect the textile sector's valuation.
+3. **[low]** Agastya Energy and Infrastructure Limited announces change in website and investor relations email ID (AGASTYAEN) — Minor corporate update with negligible effect on market sentiment or sector performance.
+4. **[low]** TTK Prestige Limited launches new customer‑centric product line (TTKPRESTIG) — Product launch may modestly influence consumer goods sector but unlikely to move major indices.
+5. **[low]** DCM Shriram Limited commences commercial production/operations (DCMSHRIRAM) — Start of production signals operational progress but has limited market‑wide impact.
+6. **[low]** SML Mahindra Limited closes rights issue period (SMLMAH) — Rights issue completion may affect share price but is a routine corporate event.
+7. **[low]** Max Healthcare Institute Limited shifts registered office (MAXHEALTH) — Corporate relocation is a minor update with minimal market influence.
+8. **[low]** Himadri Speciality Chemical Limited receives strong S&P Global sustainability rating (HSCL) — ESG rating may attract niche investors but unlikely to sway overall market sentiment.
+9. **[low]** Indigo Paints Limited announces notice of postal ballot for shareholders meeting (INDIGOPNTS) — Shareholder meeting notice is routine and has negligible effect on indices.
+10. **[low]** AVRO India Limited reports resignation of director/KMP/SMP (AVROIND) — Director resignation is a standard governance update with limited market impact.
 
 ## Deep-dive URLs (after push)
 
@@ -236,6 +239,6 @@ Regime: Neutral (Nifty flat, VIX medium). Stance: neutral. Top ideas: KOVAI, HIN
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-08/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-09/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
