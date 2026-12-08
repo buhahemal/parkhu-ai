@@ -1,7 +1,7 @@
 {
   "dataset": "Parkhu Data Collector \u2014 daily output",
   "date": "2026-12-08",
-  "generated_at_ist": "2026-12-08T16:49:03.494303+05:30",
+  "generated_at_ist": "2026-12-08T18:10:09.397335+05:30",
   "description": "Data dictionary for this day's collection. Read this first: each entry says what a file is, what it's for, its source and key columns. Check report.json for per-feed status before trusting a file.",
   "files": {
     "tradingview.csv": {
@@ -36,7 +36,7 @@
         "volume"
       ],
       "present": true,
-      "rows": 14574
+      "rows": 14589
     },
     "ohlc_features.csv": {
       "agent": "ohlc_features (derived)",
@@ -51,7 +51,7 @@
         "volume_ratio_vs_20d"
       ],
       "present": true,
-      "rows": 2915
+      "rows": 2918
     },
     "stock_options.csv": {
       "agent": "stock_options",
@@ -277,7 +277,7 @@
         "close"
       ],
       "present": true,
-      "rows": 2430
+      "rows": 2426
     },
     "relative_strength.csv": {
       "agent": "relative_strength (derived)",
@@ -359,7 +359,7 @@
         "risk_score"
       ],
       "present": true,
-      "rows": 3578
+      "rows": 3502
     },
     "market_summary.csv": {
       "agent": "market_summary (derived)",

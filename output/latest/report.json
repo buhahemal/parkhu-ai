@@ -5,36 +5,36 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-08",
-  "generated_at_ist": "2026-12-08T08:07:28.542523+05:30",
-  "duration_seconds": 422.2,
+  "generated_at_ist": "2026-12-08T16:49:03.497155+05:30",
+  "duration_seconds": 373.2,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
     {
       "agent": "tradingview",
       "status": "ok",
-      "rows": 3234,
-      "seconds": 3.3
+      "rows": 3236,
+      "seconds": 3.7
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14588,
-      "cache_rows": 8029028,
-      "symbols": 2923,
-      "failed": 40,
+      "rows": 14574,
+      "cache_rows": 8025785,
+      "symbols": 2922,
+      "failed": 44,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2530,
-      "cold": 430,
-      "new_symbols": 42,
+      "warm": 2529,
+      "cold": 432,
+      "new_symbols": 47,
       "retries": 2,
-      "seconds": 321.9
+      "seconds": 276.0
     },
     {
       "agent": "earnings",
       "status": "ok",
-      "rows": 3234,
+      "rows": 3236,
       "seconds": 0.1
     },
     {
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 1.1
+      "seconds": 0.7
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 2.2
+      "seconds": 1.4
     },
     {
       "agent": "smartmoney",
-      "status": "partial",
-      "rows": 2,
-      "seconds": 4.6
+      "status": "ok",
+      "rows": 3,
+      "seconds": 5.2
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 4.5
+      "seconds": 5.9
     },
     {
       "agent": "derivatives",
       "status": "ok",
-      "rows": 467,
-      "seconds": 5.4
+      "rows": 468,
+      "seconds": 7.7
     },
     {
       "agent": "stock_options",
@@ -79,36 +79,36 @@
       "agent": "delivery",
       "status": "ok",
       "rows": 2430,
-      "seconds": 20.5
+      "seconds": 21.4
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 4.6
+      "seconds": 3.5
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 2.9
+      "seconds": 2.8
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 6.4
+      "seconds": 4.1
     },
     {
       "agent": "relative_strength",
       "status": "ok",
-      "rows": 3234,
-      "seconds": 0.3
+      "rows": 3236,
+      "seconds": 0.2
     },
     {
       "agent": "event_risk",
       "status": "ok",
-      "rows": 3234,
+      "rows": 3236,
       "seconds": 0.6
     },
     {
@@ -138,17 +138,17 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2918,
-      "with_structure": 2917,
+      "rows": 2915,
+      "with_structure": 2914,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 15.5
+      "seconds": 13.4
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3248,
-      "seconds": 6.7
+      "rows": 3254,
+      "seconds": 5.8
     },
     {
       "agent": "swing_brief",
@@ -156,12 +156,12 @@
       "rows": 5,
       "ideas": [
         "KOVAI",
-        "APLLTD",
-        "SUDEEPPHRM",
+        "HINDUNILVR",
+        "MAHABANK",
         "BANKINDIA",
-        "PETRONET"
+        "AARTIDRUGS"
       ],
-      "watchlist": 4,
+      "watchlist": 7,
       "open_positions": 43,
       "needing_action": [
         "GLENMARK",
@@ -169,21 +169,26 @@
         "KOTAKBANK",
         "LAURUSLABS",
         "LODHA",
+        "NDGL",
         "NINSYS",
-        "RACLGEAR"
+        "RACLGEAR",
+        "SHARDAMOTR",
+        "STEL"
       ],
-      "closed_today": [],
-      "seconds": 0.5
+      "closed_today": [
+        "NDGL"
+      ],
+      "seconds": 0.4
     }
   ],
-  "ok": 19,
-  "partial": 2,
+  "ok": 20,
+  "partial": 1,
   "errors": 0,
   "data_quality": {
     "critical_ok": true,
     "reasons": [],
-    "agents_ok": 19,
-    "agents_partial": 2,
+    "agents_ok": 20,
+    "agents_partial": 1,
     "agents_error": 0
   },
   "latest_promoted": true,
