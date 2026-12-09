@@ -1,172 +1,193 @@
 # Parkhu research pack — 2026-12-09
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-09T06:09:51.639798+05:30
+- **generated_at_ist:** 2026-12-09T17:30:53.790069+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Bullish**
-- nifty: Bullish (0.87%)
-- india_vix: 14.96 (Medium)
+- market_regime: **Neutral**
+- nifty: Neutral (0.11%)
+- india_vix: 14.43 (Medium)
 - fii_net: -10230.39 | dii_net: 14879.4
-- overall_risk: Medium | global_risk: Neutral
+- overall_risk: Medium | global_risk: Risk-Off
 
 ## Funnel
 
-- universe: 3252
-- trend = Bullish: 1055
-- price > SMA200: 795
-- price > EMA50: 785
-- ADX14 > 25: 424
-- RSI14 in 40-80: 397
-- RS > 0 vs NIFTY and sector: 142
-- delivery% >= 40: 70
-- relative_volume >= 1: 17
-- no earnings within 21d: 17
-- event_risk_score <= 1: 17
-- TV rating not Sell: 17
+- universe: 3255
+- trend = Bullish: 1051
+- price > SMA200: 804
+- price > EMA50: 790
+- ADX14 > 25: 432
+- RSI14 in 40-80: 407
+- RS > 0 vs NIFTY and sector: 193
+- delivery% >= 40: 108
+- relative_volume >= 1: 27
+- no earnings within 21d: 27
+- event_risk_score <= 1: 27
+- TV rating not Sell: 27
 
-## Survivors (top 17 of 17)
+## Survivors (top 27 of 27)
 
-- **KOVAI** [idea] score 94.1 — selected as idea
-- **HINDUNILVR** [idea] score 91.6 — selected as idea
-- **RACLGEAR** [idea] score 83.8 — selected as idea
-- **AKUMS** [watchlist] score 77.8 — score in Watch band (70–80)
-- **EMAMILTD** [rejected] score 71.8 — T1 needs more than 22 trading days (~1 month)
-- **ASAHIINDIA** [watchlist] score 70.7 — score in Watch band (70–80)
-- **GOPAL** [rejected] score 70.2 — T1 needs more than 22 trading days (~1 month)
-- **JMA** [watchlist] score 70.1 — score in Watch band (70–80)
-- **TIRUPATIFL** [rejected] score 66.3 — score below Watch band
-- **KDDL** [rejected] score 62.9 — score below Watch band
-- **GLENMARK** [rejected] score 62.7 — score below Watch band
-- **GFLLIMITED** [rejected] score 60.4 — score below Watch band
-- **JYOTISTRUC** [rejected] score 58.9 — score below Watch band
-- **SAATVIKGL** [rejected] score 50.9 — score below Watch band
-- **MAXESTATES** [rejected] score 50.8 — score below Watch band
-- **AHLADA** [rejected] score 50.4 — T1 needs more than 22 trading days (~1 month)
-- **SAFARI** [rejected] score 50.4 — T1 needs more than 22 trading days (~1 month)
+- **KOVAI** [idea] score 93.0 — selected as idea
+- **PNB** [idea] score 92.1 — selected as idea
+- **UNIONBANK** [idea] score 91.5 — selected as idea
+- **LAURUSLABS** [idea] score 89.9 — selected as idea
+- **AARTIDRUGS** [idea] score 87.9 — selected as idea
+- **ROTO** [rejected] score 87.8 — not selected
+- **TCS** [rejected] score 87.6 — T1 needs more than 22 trading days (~1 month)
+- **CENTRALBK** [rejected] score 85.8 — T1 needs more than 22 trading days (~1 month)
+- **TSFINV** [rejected] score 85.2 — not selected
+- **NYKAA** [rejected] score 81.7 — not selected
+- **HMVL** [rejected] score 80.9 — not selected
+- **EIHOTEL** [rejected] score 80.1 — not selected
+- **AKUMS** [watchlist] score 78.5 — score in Watch band (70–80)
+- **CANBK** [rejected] score 77.5 — T1 needs more than 22 trading days (~1 month)
+- **SUNTECK** [watchlist] score 77.5 — score in Watch band (70–80)
+- **DIFFNKG** [watchlist] score 75.0 — score in Watch band (70–80)
+- **SANSERA** [watchlist] score 73.0 — score in Watch band (70–80)
+- **JMA** [watchlist] score 71.5 — score in Watch band (70–80)
+- **POONAWALLA** [watchlist] score 70.6 — score in Watch band (70–80)
+- **DLF** [rejected] score 62.8 — score below Watch band
+- **GLENMARK** [rejected] score 62.5 — score below Watch band
+- **LICHSGFIN** [rejected] score 62.1 — score below Watch band
+- **ABINFRA** [rejected] score 61.8 — T1 needs more than 22 trading days (~1 month)
+- **360ONE** [rejected] score 60.5 — score below Watch band
+- **GFLLIMITED** [rejected] score 59.2 — score below Watch band
+- **STYLEBAAZA** [rejected] score 49.0 — score below Watch band
+- **TRU** [rejected] score 44.9 — score below Watch band
 
 ## Ideas
 
-### KOVAI — Buy (score 94.1)
+### KOVAI — Buy (score 93.0)
 - Kovai Medical Center & Hospital Ltd. | risk_sector: Health Services
-- entry 7046.5 | stop 6668.88 | t1 7801.74 | t2 8179.36 | t3 8556.98 | R:R 2.0
-- qty 1 | deployed 7046.0 (7.05%) | risk ₹378.0
+- entry 7188.5 | stop 6778.92 | t1 8007.65 | t2 8417.23 | t3 8826.8 | R:R 2.0
+- qty 1 | deployed 7188.0 (7.19%) | risk ₹410.0
 
-### HINDUNILVR — Buy (score 91.6)
-- Hindustan Unilever Limited | risk_sector: Consumer Non-Durables
-- entry 2253.3 | stop 2154.69 | t1 2479.6 | t2 2578.21 | t3 2676.82 | R:R 2.29
-- qty 4 | deployed 9013.0 (9.01%) | risk ₹394.0
+### PNB — Buy (score 92.1)
+- Punjab National Bank | risk_sector: Banks
+- entry 153.52 | stop 144.79 | t1 170.99 | t2 179.72 | t3 188.45 | R:R 2.0
+- qty 65 | deployed 9979.0 (9.98%) | risk ₹567.0
 
-### RACLGEAR — Buy (score 83.8)
-- RACL Geartech Ltd | risk_sector: Producer Manufacturing
-- entry 1972.9 | stop 1815.07 | t1 2288.56 | t2 2446.4 | t3 2604.23 | R:R 2.0
-- qty 5 | deployed 9864.0 (9.86%) | risk ₹789.0
+### UNIONBANK — Buy (score 91.5)
+- Union Bank of India Limited | risk_sector: Banks
+- entry 211.0 | stop 199.02 | t1 234.96 | t2 246.93 | t3 258.91 | R:R 2.0
+- qty 47 | deployed 9917.0 (9.92%) | risk ₹563.0
+
+### LAURUSLABS — Buy (score 89.9)
+- Laurus Labs Ltd. | risk_sector: Health Technology
+- entry 2715.5 | stop 2548.09 | t1 3050.32 | t2 3217.73 | t3 3385.14 | R:R 2.0
+- qty 3 | deployed 8146.0 (8.15%) | risk ₹502.0
+
+### AARTIDRUGS — Buy (score 87.9)
+- Aarti Drugs Limited | risk_sector: Health Technology
+- entry 533.8 | stop 493.43 | t1 614.55 | t2 654.92 | t3 695.3 | R:R 2.0
+- qty 18 | deployed 9608.0 (9.61%) | risk ₹727.0
 
 ## Open ledger
 
-- **KOTAKBANK** status=partial entry=459.0 last=518.8 mfe=17.0 mae=-4.3 opened=2026-10-29
-- **ICICIBANK** status=partial entry=1477.3 last=1666.5 mfe=14.07 mae=-2.13 opened=2026-11-05
-- **GLENMARK** status=partial entry=2481.8 last=2984.9 mfe=22.55 mae=-4.69 opened=2026-11-06
-- **LUMAXTECH** status=open entry=2297.6 last=2339.2 mfe=10.45 mae=-5.34 opened=2026-11-09
-- **PETRONET** status=open entry=329.8 last=339.6 mfe=4.61 mae=-2.58 opened=2026-11-11
-- **ACUTAAS** status=open entry=3996.1 last=4295.2 mfe=9.53 mae=-6.9 opened=2026-11-12
-- **EMCURE** status=open entry=2302.0 last=2216.5 mfe=4.42 mae=-4.39 opened=2026-11-12
-- **HDFCAMC** status=open entry=2663.0 last=2611.4 mfe=3.59 mae=-3.27 opened=2026-11-14
-- **BANCOINDIA** status=open entry=706.35 last=699.85 mfe=3.57 mae=-5.17 opened=2026-11-17
-- **INDIANB** status=open entry=936.0 last=924.0 mfe=3.04 mae=-3.95 opened=2026-11-17
-- **KPRMILL** status=open entry=1217.1 last=1235.0 mfe=2.89 mae=-4.35 opened=2026-11-17
-- **LAURUSLABS** status=partial entry=2332.0 last=2750.0 mfe=19.07 mae=-5.03 opened=2026-11-17
-- **MAHABANK** status=open entry=95.27 last=100.12 mfe=7.75 mae=-3.43 opened=2026-11-17
-- **PHOENIXLTD** status=open entry=2229.0 last=2273.0 mfe=15.06 mae=-2.36 opened=2026-11-17
-- **SHARDAMOTR** status=partial entry=987.0 last=1166.4 mfe=19.14 mae=-5.76 opened=2026-11-17
-- **SBIN** status=open entry=1135.0 last=1123.0 mfe=4.11 mae=-2.58 opened=2026-11-18
-- **BANKINDIA** status=open entry=161.9 last=176.07 mfe=13.32 mae=-2.59 opened=2026-11-19
-- **MEDANTA** status=open entry=1475.5 last=1500.6 mfe=4.6 mae=-4.57 opened=2026-11-19
-- **APOLLOHOSP** status=open entry=9226.0 last=9350.0 mfe=2.05 mae=-4.62 opened=2026-11-20
-- **EICHERMOT** status=open entry=8058.5 last=8246.0 mfe=3.74 mae=-2.08 opened=2026-11-20
-- **POONAWALLA** status=open entry=504.75 last=504.95 mfe=5.46 mae=-3.12 opened=2026-11-20
-- **STEL** status=partial entry=616.2 last=722.5 mfe=20.64 mae=-1.17 opened=2026-11-21
-- **HMVL** status=open entry=92.66 last=95.92 mfe=13.06 mae=-4.17 opened=2026-11-23
-- **AUROPHARMA** status=open entry=1843.0 last=1890.7 mfe=6.15 mae=-2.99 opened=2026-11-25
-- **KOVAI** status=open entry=6691.0 last=7046.5 mfe=5.74 mae=-2.79 opened=2026-11-25
-- **APLLTD** status=open entry=1018.8 last=1038.6 mfe=4.9 mae=-1.15 opened=2026-11-26
-- **LODHA** status=open entry=1261.2 last=1198.0 mfe=5.34 mae=-6.04 opened=2026-11-26
-- **AFIL** status=open entry=8.72 last=8.43 mfe=6.54 mae=-4.7 opened=2026-11-27
-- **NINSYS** status=partial entry=1005.15 last=1264.9 mfe=30.23 mae=-1.54 opened=2026-11-27
-- **OBEROIRLTY** status=open entry=1905.2 last=1924.7 mfe=5.1 mae=-2.56 opened=2026-11-27
-- **AFFLE** status=open entry=1679.7 last=1603.0 mfe=2.2 mae=-5.75 opened=2026-11-30
-- **ITCHOTELS** status=open entry=197.8 last=198.58 mfe=4.1 mae=-3.44 opened=2026-11-30
-- **MCX** status=open entry=4100.7 last=4116.0 mfe=0.9 mae=-4.72 opened=2026-11-30
-- **PNB** status=open entry=149.5 last=150.1 mfe=3.51 mae=-3.19 opened=2026-11-30
-- **KRISHNADEF** status=open entry=1426.4 last=1533.8 mfe=14.2 mae=-1.39 opened=2026-12-02
-- **METROPOLIS** status=open entry=614.95 last=625.45 mfe=3.75 mae=-1.92 opened=2026-12-02
-- **RACLGEAR** status=partial entry=1689.2 last=1972.9 mfe=19.91 mae=-1.02 opened=2026-12-02
-- **SUDEEPPHRM** status=open entry=1441.3 last=1513.4 mfe=6.85 mae=-6.35 opened=2026-12-03
-- **AVTNPL** status=open entry=106.6 last=105.38 mfe=4.13 mae=-1.49 opened=2026-12-04
-- **AXISBANK** status=open entry=1443.0 last=1427.0 mfe=1.37 mae=-2.98 opened=2026-12-04
-- **THOMASCOTT** status=open entry=367.8 last=364.05 mfe=4.99 mae=-6.2 opened=2026-12-04
-- **HONASA** status=open entry=554.7 last=539.95 mfe=0.59 mae=-4.01 opened=2026-12-05
-- **AARTIDRUGS** status=open entry=541.8 last=541.8 mfe=1.65 mae=-5.26 opened=2026-12-08
-- **HINDUNILVR** status=open entry=2253.3 last=2253.3 mfe=0.83 mae=-1.26 opened=2026-12-08
+- **KOTAKBANK** status=partial entry=459.0 last=518.7 mfe=17.0 mae=-4.3 opened=2026-10-29
+- **ICICIBANK** status=partial entry=1477.3 last=1665.3 mfe=14.07 mae=-2.13 opened=2026-11-05
+- **GLENMARK** status=partial entry=2481.8 last=3058.0 mfe=23.41 mae=-4.69 opened=2026-11-06
+- **LUMAXTECH** status=open entry=2297.6 last=2315.7 mfe=10.45 mae=-5.34 opened=2026-11-09
+- **PETRONET** status=open entry=329.8 last=346.65 mfe=5.41 mae=-2.58 opened=2026-11-11
+- **ACUTAAS** status=open entry=3996.1 last=4350.0 mfe=9.66 mae=-6.9 opened=2026-11-12
+- **EMCURE** status=open entry=2302.0 last=2199.0 mfe=4.42 mae=-5.63 opened=2026-11-12
+- **HDFCAMC** status=open entry=2663.0 last=2664.2 mfe=3.59 mae=-3.27 opened=2026-11-14
+- **BANCOINDIA** status=open entry=706.35 last=700.7 mfe=3.57 mae=-5.17 opened=2026-11-17
+- **INDIANB** status=open entry=936.0 last=928.85 mfe=3.04 mae=-3.95 opened=2026-11-17
+- **KPRMILL** status=open entry=1217.1 last=1233.6 mfe=4.92 mae=-4.35 opened=2026-11-17
+- **LAURUSLABS** status=partial entry=2332.0 last=2715.5 mfe=19.07 mae=-5.03 opened=2026-11-17
+- **MAHABANK** status=open entry=95.27 last=105.7 mfe=11.86 mae=-3.43 opened=2026-11-17
+- **PHOENIXLTD** status=open entry=2229.0 last=2257.7 mfe=15.06 mae=-2.36 opened=2026-11-17
+- **SHARDAMOTR** status=partial entry=987.0 last=1150.1 mfe=19.14 mae=-5.76 opened=2026-11-17
+- **SBIN** status=open entry=1135.0 last=1132.5 mfe=4.11 mae=-2.58 opened=2026-11-18
+- **BANKINDIA** status=partial entry=161.9 last=181.57 mfe=13.65 mae=-2.59 opened=2026-11-19
+- **MEDANTA** status=open entry=1475.5 last=1509.9 mfe=4.6 mae=-4.57 opened=2026-11-19
+- **APOLLOHOSP** status=open entry=9226.0 last=9360.0 mfe=2.05 mae=-4.62 opened=2026-11-20
+- **EICHERMOT** status=open entry=8058.5 last=8229.0 mfe=3.74 mae=-2.08 opened=2026-11-20
+- **POONAWALLA** status=open entry=504.75 last=497.45 mfe=5.46 mae=-3.12 opened=2026-11-20
+- **STEL** status=partial entry=616.2 last=683.7 mfe=20.64 mae=-1.17 opened=2026-11-21
+- **HMVL** status=open entry=92.66 last=97.95 mfe=13.06 mae=-4.17 opened=2026-11-23
+- **AUROPHARMA** status=open entry=1843.0 last=1900.0 mfe=6.15 mae=-2.99 opened=2026-11-25
+- **KOVAI** status=open entry=6691.0 last=7188.5 mfe=11.48 mae=-2.79 opened=2026-11-25
+- **APLLTD** status=open entry=1018.8 last=1019.5 mfe=4.9 mae=-1.15 opened=2026-11-26
+- **LODHA** status=open entry=1261.2 last=1187.5 mfe=5.34 mae=-6.04 opened=2026-11-26
+- **AFIL** status=open entry=8.72 last=8.39 mfe=6.54 mae=-4.93 opened=2026-11-27
+- **NINSYS** status=partial entry=1005.15 last=1291.4 mfe=32.13 mae=-1.54 opened=2026-11-27
+- **OBEROIRLTY** status=open entry=1905.2 last=1894.0 mfe=5.1 mae=-2.56 opened=2026-11-27
+- **AFFLE** status=open entry=1679.7 last=1629.0 mfe=2.2 mae=-5.75 opened=2026-11-30
+- **ITCHOTELS** status=open entry=197.8 last=199.63 mfe=4.1 mae=-3.44 opened=2026-11-30
+- **MCX** status=open entry=4100.7 last=4146.9 mfe=1.91 mae=-4.72 opened=2026-11-30
+- **PNB** status=open entry=149.5 last=153.52 mfe=3.51 mae=-3.19 opened=2026-11-30
+- **KRISHNADEF** status=open entry=1426.4 last=1523.0 mfe=14.2 mae=-1.39 opened=2026-12-02
+- **METROPOLIS** status=open entry=614.95 last=625.25 mfe=3.75 mae=-1.92 opened=2026-12-02
+- **RACLGEAR** status=partial entry=1689.2 last=1967.3 mfe=19.91 mae=-1.02 opened=2026-12-02
+- **SUDEEPPHRM** status=open entry=1441.3 last=1614.2 mfe=14.48 mae=-6.35 opened=2026-12-03
+- **AVTNPL** status=open entry=106.6 last=108.93 mfe=4.13 mae=-1.49 opened=2026-12-04
+- **AXISBANK** status=open entry=1443.0 last=1418.3 mfe=1.37 mae=-2.98 opened=2026-12-04
+- **THOMASCOTT** status=open entry=367.8 last=345.85 mfe=4.99 mae=-6.2 opened=2026-12-04
+- **HONASA** status=open entry=554.7 last=552.35 mfe=0.59 mae=-4.01 opened=2026-12-05
+- **AARTIDRUGS** status=open entry=541.8 last=533.8 mfe=1.65 mae=-5.26 opened=2026-12-08
+- **HINDUNILVR** status=open entry=2253.3 last=2233.6 mfe=0.83 mae=-2.1 opened=2026-12-08
+- **UNIONBANK** status=open entry=211.0 last=211.0 mfe=0.0 mae=0.0 opened=2026-12-09
 
 ## Needs action
 
-- **GLENMARK**: BANK MORE — T2 REACHED — ₹2,984.90 above T2 ₹2,943.32 — trail the remainder toward T3 ₹3,097.16
-- **ICICIBANK**: BANK MORE — T2 REACHED — ₹1,666.50 above T2 ₹1,647.63 — trail the remainder toward T3 ₹1,704.41
-- **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹518.80 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
-- **LAURUSLABS**: BANK PARTIAL — T1 REACHED — ₹2,750.00 above T1 ₹2,675.04 — bank part, trail the rest, move stop to breakeven ₹2,332.00
-- **LODHA**: TIGHTEN / REVIEW — ADX 22 — trend no longer tradeable — one condition gone, thesis thinning
-- **NINSYS**: BANK MORE — T2 REACHED — ₹1,264.90 above T2 ₹1,239.04 — trail the remainder toward T3 ₹1,317.00
-- **RACLGEAR**: BANK PARTIAL — T1 REACHED — ₹1,972.90 above T1 ₹1,959.47 — bank part, trail the rest, move stop to breakeven ₹1,689.20
-- **SHARDAMOTR**: BANK PARTIAL — T1 REACHED — ₹1,166.40 above T1 ₹1,144.92 — bank part, trail the rest, move stop to breakeven ₹987.00
-- **STEL**: BANK PARTIAL — T1 REACHED — ₹722.50 above T1 ₹714.79 — bank part, trail the rest, move stop to breakeven ₹616.20
+- **BANKINDIA**: BANK PARTIAL — T1 REACHED — ₹181.57 above T1 ₹179.58 — bank part, trail the rest, move stop to breakeven ₹161.90
+- **GLENMARK**: BANK MORE — T2 REACHED — ₹3,058.00 above T2 ₹2,943.32 — trail the remainder toward T3 ₹3,097.16
+- **ICICIBANK**: BANK MORE — T2 REACHED — ₹1,665.30 above T2 ₹1,647.63 — trail the remainder toward T3 ₹1,704.41
+- **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹518.70 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
+- **LAURUSLABS**: BANK PARTIAL — T1 REACHED — ₹2,715.50 above T1 ₹2,675.04 — bank part, trail the rest, move stop to breakeven ₹2,332.00
+- **LODHA**: TIGHTEN / REVIEW — ADX 21 — trend no longer tradeable — one condition gone, thesis thinning
+- **NINSYS**: BANK MORE — T2 REACHED — ₹1,291.40 above T2 ₹1,239.04 — trail the remainder toward T3 ₹1,317.00
+- **RACLGEAR**: BANK PARTIAL — T1 REACHED — ₹1,967.30 above T1 ₹1,959.47 — bank part, trail the rest, move stop to breakeven ₹1,689.20
+- **SHARDAMOTR**: BANK PARTIAL — T1 REACHED — ₹1,150.10 above T1 ₹1,144.92 — bank part, trail the rest, move stop to breakeven ₹987.00
 
 ## Swing candidates (top)
 
-- TIRUPATIFL: score=14 rs_nifty=1.12 deliv=45.49
-- MAXESTATES: score=14 rs_nifty=11.52 deliv=69.21
-- BAJAJHCARE: score=13 rs_nifty=3.2 deliv=68.36
-- RAMCOSYS: score=13 rs_nifty=0.94 deliv=59.04
-- SAKAR: score=13 rs_nifty=2.87 deliv=63.49
-- HMVL: score=13 rs_nifty=3.1 deliv=60.28
-- JAYNECOIND: score=13 rs_nifty=0.54 deliv=54.06
-- AKUMS: score=13 rs_nifty=12.52 deliv=43.86
-- TIL: score=13 rs_nifty=2.62 deliv=81.47
-- ROTO: score=13 rs_nifty=6.17 deliv=27.83
-- INDGN: score=13 rs_nifty=5.69 deliv=53.17
-- PRESTIGE: score=13 rs_nifty=0.24 deliv=41.99
-- ACE: score=13 rs_nifty=5.92 deliv=44.34
-- SANGAMIND: score=13 rs_nifty=15.9 deliv=44.35
-- ABDL: score=13 rs_nifty=12.53 deliv=40.94
+- TCS: score=14 rs_nifty=4.47 deliv=43.45
+- ROTO: score=14 rs_nifty=10.2 deliv=54.16
+- TSFINV: score=14 rs_nifty=4.51 deliv=80.48
+- DIFFNKG: score=14 rs_nifty=1.74 deliv=49.67
+- JMA: score=14 rs_nifty=16.53 deliv=55.42
+- HMVL: score=14 rs_nifty=3.09 deliv=57.52
+- DLF: score=14 rs_nifty=1.48 deliv=57.32
+- BAJAJHCARE: score=13 rs_nifty=6.13 deliv=52.93
+- TI: score=13 rs_nifty=13.51 deliv=40.85
+- TIRUPATIFL: score=13 rs_nifty=2.66 deliv=50.33
+- GESHIP: score=13 rs_nifty=14.08 deliv=43.47
+- NAUKRI: score=13 rs_nifty=5.32 deliv=36.55
+- MMFL: score=13 rs_nifty=5.7 deliv=39.17
+- OBEROIRLTY: score=13 rs_nifty=5.74 deliv=57.09
+- NYKAA: score=13 rs_nifty=4.93 deliv=55.48
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -0.26% (bear)
-- Hang Seng: +0.36% (bull)
-- Shanghai: -0.50% (bear)
-- Kospi: +1.15% (bull)
-- Taiwan: -5.07% (bear)
-- ASX 200: -0.22% (bear)
+- Nikkei: -1.10% (bear)
+- Hang Seng: -0.49% (bear)
+- Shanghai: -0.12% (neutral)
+- Kospi: -1.27% (bear)
+- Taiwan: -0.88% (bear)
+- ASX 200: -0.56% (bear)
 
 ### Europe
-- FTSE 100: +0.01% (neutral)
-- DAX: -0.45% (bear)
-- Euro Stoxx 50: -0.21% (bear)
+- FTSE 100: +0.27% (bull)
+- DAX: +0.44% (bull)
+- Euro Stoxx 50: +0.15% (neutral)
 
 ### US
 - S&P 500: +0.48% (bull)
 - Nasdaq: +0.84% (bull)
 - Dow: +0.63% (bull)
-- US VIX: -6.15% (bull)
+- US VIX: +4.17% (bear)
 
 ### Macro
-- USDINR: -0.26% (neutral)
-- Crude WTI: +0.66% (bull)
-- Brent: +0.93% (bull)
-- DXY: +0.11% (neutral)
+- USDINR: -0.27% (neutral)
+- Crude WTI: +0.10% (neutral)
+- Brent: -2.68% (bear)
+- DXY: +0.01% (neutral)
 - US 10Y: +0.00% (neutral)
 - India ETF: +0.47% (bull)
 - EM ETF: +0.67% (bull)
@@ -177,44 +198,66 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** selective_aggressive
 
-The market remains bullish with Nifty up 0.87% and a medium VIX at 14.96, indicating moderate volatility. DII buying (₹14.9bn) offsets modest FII outflows, supporting the upside. Asian cues are mixed while Europe stays bearish, keeping overall risk at medium. The bullish regime favours high‑conviction long ideas.
+The market remains in a neutral regime with Nifty flat (+0.11%) and VIX at a medium 14.43. FII outflows contrast with DII inflows, keeping overall risk at medium. Asian cues are bearish while Europe is bullish, suggesting mixed directional bias.
 
-- **KOVAI** [consider_entry/high] entry=7046.5 stop=6668.88 t1=7801.74 hold=17d — Parkhu score 94.1, entry 7046.5, RR~2.0 in a bullish trend; strong health services exposure.
-- **HINDUNILVR** [consider_entry/high] entry=2253.3 stop=2154.69 t1=2479.6 hold=22d — Score 91.6, entry 2253.3, RR~2.3; consumer non‑durables benefit from rising demand.
-- **RACLGEAR** [consider_entry/medium] entry=1972.9 stop=1815.07 t1=2288.56 hold=14d — Score 83.8, entry 1972.9, RR~2.0; manufacturing sector tailwinds.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached; partial bank, trail remainder, move stop to breakeven as per needs_action.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached; bank more, trail remainder toward T3 per needs_action.
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached; add to position, trail remainder toward T3 as indicated.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached; partial bank, trail rest, move stop to breakeven per guidance.
-- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — Open position modest MFE, no immediate action required.
+- **KOVAI** [consider_entry/high] entry=7188.5 stop=6778.92 t1=8007.65 hold=16d — Parkhu score 93, 2R target, health services tailwind and entry aligns with neutral market outlook.
+- **PNB** [consider_entry/high] entry=153.52 stop=144.79 t1=170.99 hold=16d — Score 92.1, 2R upside in banking, strong DII support and favorable risk‑reward.
+- **UNIONBANK** [consider_entry/high] entry=211.0 stop=199.02 t1=234.96 hold=16d — Score 91.5, 2R target, banking sector resilience under neutral regime.
+- **LAURUSLABS** [consider_entry/high] entry=2715.5 stop=2548.09 t1=3050.32 hold=16d — Score 89.9, health‑tech upside, entry matches neutral market bias.
+- **AARTIDRUGS** [consider_entry/high] entry=533.8 stop=493.43 t1=614.55 hold=16d — Score 87.9, health‑tech exposure, 2R upside fits selective aggressive stance.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached; trail remainder and move stop to breakeven 459.0 as per needs_action.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached; trail remainder toward T3 1,704.41 per needs_action.
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached; trail remainder toward T3 3,097.16 as directed.
+- **LAURUSLABS** [manage_open/high] entry=2715.5 stop=2548.09 t1=3050.32 hold=16d — T1 reached; bank part, trail rest, move stop to breakeven 2,332.00.
+- **LUMAXTECH** [watch/low] entry=2297.6 stop=2113.79 t1=2665.22 hold=12d — Open position with modest MFE 10.45% and MAE -5.34%; no immediate action.
+- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Open position modest upside; monitor for further move.
+- **ACUTAAS** [watch/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Open position showing 9.66% MFE; hold pending clearer signal.
+- **EMCURE** [watch/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — Open position with limited upside; watch for trend confirmation.
+- **HDFCAMC** [watch/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — Open position near entry; low volatility suggests waiting.
+- **BANCOINDIA** [watch/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — Open position modest MFE; no action required now.
+- **INDIANB** [watch/low] entry=936.0 stop=890.05 t1=1027.91 hold=16d — Open position stable; monitor for any breakout.
+- **KPRMILL** [watch/low] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — Open position with small MFE; hold and observe.
 
 ### AI stock reviews
 
-- **KOVAI** [high] Kovai Medical Center & Hospital Ltd. is in a strong bullish trend with an ADX of 34.7 and RSI at 71.8, indicating momentum that can sustain a short‑term rally. The entry at the current market price of 7046.5 offers a 2:1 reward‑to‑risk to the target of 7801.74 within the typical 17‑day hold period, fitting a ≤1‑month swing. High delivery percentage (57.36%) and outperformance versus Nifty and the health services sector further support the upside potential.
-  - catalysts: Q3 earnings beat expectations, Government health spending increase, Positive clinical trial results for new services
-  - risks: Regulatory scrutiny on private hospitals, Escalating input costs, Sector rotation to defensive stocks
-  - watch: A break below the stop level of 6668.88 or a sharp RSI pullback below 60 would invalidate the trade, while sustained buying above the entry and approaching the target reinforces it.
-- **HINDUNILVR** [high] Hindustan Unilever is in a strong bullish trend with ADX above 30 and RSI near overbought, yet still has room to the 52‑week high, offering a short‑term upside to the next resistance around 2,480. The stock’s high delivery percentage and outperformance versus Nifty and its sector suggest strong buying interest, making a ≤1‑month swing viable.
-  - catalysts: Festive season demand surge, Potential price hike on FMCG products, Positive earnings momentum in upcoming quarters
-  - risks: Consumer spending slowdown, Rising input costs, Regulatory or tax changes affecting FMCG
-  - watch: A break below the stop at 2,154.69 or a sharp drop in ADX below 25 would invalidate the trade; a rapid RSI decline below 60 could also signal weakening momentum.
-- **RACLGEAR** [high] RACL Geartech Ltd is in a strong bullish trend with an ADX of 33.6 indicating robust momentum and an RSI of 79 suggesting continued buying pressure. The stock’s relative strength outperforms both the Nifty (29% vs) and its sector (31% vs) over the past month, and the target price of 2,288.56 is projected to be reached in roughly 14 days, fitting a short‑term swing. The combination of a high Parkhu score (83.8) and a 2:1 risk‑reward to the first target supports a ≤1‑month trade horizon.
-  - catalysts: Quarterly earnings release, Announcement of new large orders or contracts, Favorable government policy for producer manufacturing, Sector tailwinds from increased industrial demand
-  - risks: Broad market pullback despite bullish regime, Overbought condition leading to profit‑taking, Supply‑chain disruptions affecting production, Higher‑than‑expected input costs
-  - watch: A break below the stop level of 1,815.07 or a sharp drop in ADX below 20 would invalidate the trade, while a sustained move above the T1 target confirms the thesis.
+- **KOVAI** [high] KOVAI shows strong bullish momentum with a 20% one‑month return, ADX above 30 and RSI near 75, indicating a robust uptrend that can be captured within a 1‑month swing to the 8000‑8400 target range. The stock is trading just 3.6% below its 52‑week high, outpacing both the Nifty and its health‑services peers, making it a timely short‑term play.
+  - catalysts: Q3 earnings release, Announcement of new specialty services, Favorable government health‑care policy, Potential partnership or acquisition news
+  - risks: Overbought RSI may trigger profit‑taking, Adverse earnings surprise, Regulatory or policy headwinds, Increased competition in the health‑services sector
+  - watch: A break below the stop level (6778.92) or failure to hold above the entry (7188.5) would invalidate the swing thesis, while a strong earnings beat could accelerate the move toward T1.
+- **PNB** [high] Punjab National Bank shows a strong bullish trend with ADX above 40 and RSI in the upper mid‑range, indicating momentum that can sustain a short‑term upside. The target of 170.99 is reachable within the 16‑day average hold period, making it suitable for a ≤1‑month swing.
+  - catalysts: Improving credit quality metrics, Potential RBI policy easing for banks, Positive macro data supporting loan growth
+  - risks: Banking sector credit stress, Higher than expected NPA provisions, Market volatility if VIX spikes
+  - watch: If price falls to the stop level of 144.79 or ADX drops below 30, the bullish case weakens; a break above 170.99 confirms the target.
+- **UNIONBANK** [high] Union Bank of India is in a bullish trend with a strong ADX above 40 and RSI around 59, indicating momentum without being overbought. The stock trades just 4% below its 52‑week high and the target of 234.96 is reachable within the projected 16‑day horizon, making it a tight ≤1‑month swing opportunity.
+  - catalysts: Upcoming earnings report in ~37 days, Potential RBI policy easing, Improving net interest margins in the banking sector, Positive credit growth outlook
+  - risks: Earnings miss or guidance downgrade, Macro slowdown affecting loan demand, Regulatory tightening on banks, Deterioration in asset quality
+  - watch: Watch the earnings release for surprise direction and any downgrade that could invalidate the setup; a break below the stop level of 199.02 would also invalidate the trade.
+- **LAURUSLABS** [high] Laurus Labs shows a strong bullish technical setup with a 16‑day target, ADX above 25 indicating a firm uptrend, and RSI near 70 suggesting momentum. Its relative strength outperforms both the Nifty and its health‑technology peers, and recent price action sits just below its 52‑week high, offering upside potential within a one‑month swing.
+  - catalysts: Positive clinical trial results, Regulatory approval for new drug, Sector tailwinds in health‑technology
+  - risks: Regulatory delays or rejections, Unexpected earnings miss when results arrive, Broader market risk if volatility spikes
+  - watch: A break below the stop level (2548.09) or a sharp drop in ADX below 20 would invalidate the trade; sustained RSI decline below 55 could also signal weakening momentum.
+- **AARTIDRUGS** [high] Aarti Drugs exhibits strong bullish momentum with a high ADX and delivery above 70%, indicating robust buying pressure. The stock is near its 52‑week high and outperforms both the Nifty and its sector, supporting a short‑term upside. In a neutral market regime with moderate VIX, the 2:1 risk‑reward target of 614.55 is attractive for a ≤1‑month swing.
+  - catalysts: Upcoming earnings, Sector rally, Positive delivery trend, High ADX confirms trend
+  - risks: RSI overbought reversal, Sector slowdown, VIX spike, Price hits stop
+  - watch: Watch for a pullback below 520 or a break of 533.8; a failure to maintain the 52‑week high would invalidate the setup.
 
 ### Claude feed
 
-Regime: Bullish | Stance: selective_aggressive | Top ideas: KOVAI, HINDUNILVR, RACLGEAR | Caveats: score coverage 65%, missing news/institutional data, provisional scores, no historic win‑rate, R:R assumptions not independently filtered.
+Regime: Neutral (Nifty flat, VIX medium). Stance: selective_aggressive. Top ideas: KOVAI, PNB, UNIONBANK, LAURUSLABS, AARTIDRUGS. Caveats: Score coverage 65%, many KB‑14 points missing, governance data absent, risk‑reward constant, hold periods estimated, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Power Grid Corporation of India Limited approves investment on projects (POWERGRID) — Capital expenditure approval signals increased infrastructure spending in the power transmission sector, likely boosting the energy index and supporting overall market sentiment in a bullish regime.
-2. **[medium]** DCM Shriram Limited commences commercial production/operations (DCMSHRIRAM) — Start of commercial operations for a major agribusiness player adds supply‑side strength to the agriculture and commodities segment, potentially lifting related stocks and the FMCG index.
-3. **[medium]** Himadri Speciality Chemical achieves strong rating in S&P Global's Corporate Sustainability Assessment (HSCL) — A strong ESG rating can attract institutional and sustainable‑fund inflows into the chemicals sector, enhancing investor sentiment toward ESG‑focused stocks.
-4. **[medium]** TTK Prestige launches new customer‑centric product innovations (TTKPRESTIG) — New product launches in the consumer‑durables space can spur demand, lift the consumer‑durables index and provide a catalyst for peers in the household goods sector.
-5. **[low]** Gangotri Textiles seeks clarification on Q3 financial results (GANGOTRI) — Regulatory clarification request introduces short‑term uncertainty for the textile stock, but limited spill‑over to broader market or sector indices.
+1. **[high]** Clarification - Financial Results (SANWARIA) — The exchange sought clarification on Sanwaria’s Q3 results, indicating potential restatement or material misstatement. This can trigger a sharp sell‑off, affect the consumer staples index, and heighten risk sentiment.
+2. **[high]** Updates (TCIEXP) — TCI Express disclosed a substantial acquisition under SEBI takeover rules, signalling a possible takeover bid that can lift the logistics sector and influence overall market risk.
+3. **[high]** Acquisition (CPPLUS) — Aditya Infotech’s stake acquisition in ThroughTek Co., Ltd. expands cross‑border exposure, potentially boosting the IT services sector and affecting index composition.
+4. **[medium]** Acquisition (SHAKTIPUMP) — Investment in a wholly owned subsidiary signals expansion into renewable energy, impacting the energy sector and investor sentiment.
+5. **[medium]** Updates (KAPSTON) — Submission of financial results can alter valuation expectations for the services sector and influence risk appetite.
+6. **[medium]** Updates (ADSL) — Financial results release may affect earnings outlook for the digital services sector, impacting index performance.
+7. **[low]** Analysts/Institutional Investor Meet/Con. Call Updates (SOTL) — Meeting schedule announcement has minimal direct market impact.
+8. **[low]** ESOP/ESOS/ESPS (FSL) — ESOP allotment is routine and unlikely to move indices.
+9. **[low]** Spurt in Volume (MERCURYEV) — Volume spike is company‑specific and unlikely to affect broader market sentiment.
+10. **[low]** Updates (ECLERX) — Investor meeting schedule is routine and has negligible market impact.
 
 ## Deep-dive URLs (after push)
 
