@@ -5,36 +5,36 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-10",
-  "generated_at_ist": "2026-12-10T09:07:47.491683+05:30",
-  "duration_seconds": 332.7,
+  "generated_at_ist": "2026-12-10T18:10:15.462907+05:30",
+  "duration_seconds": 331.2,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
     {
       "agent": "tradingview",
       "status": "ok",
-      "rows": 3242,
-      "seconds": 2.6
+      "rows": 3238,
+      "seconds": 3.8
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14621,
-      "cache_rows": 8045148,
-      "symbols": 2929,
+      "rows": 14599,
+      "cache_rows": 8042870,
+      "symbols": 2926,
       "failed": 43,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2538,
-      "cold": 433,
-      "new_symbols": 44,
+      "warm": 2532,
+      "cold": 435,
+      "new_symbols": 45,
       "retries": 2,
-      "seconds": 240.4
+      "seconds": 245.5
     },
     {
       "agent": "earnings",
       "status": "ok",
-      "rows": 3242,
+      "rows": 3238,
       "seconds": 0.1
     },
     {
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.7
+      "seconds": 1.9
     },
     {
       "agent": "smartmoney",
       "status": "ok",
       "rows": 4,
-      "seconds": 4.9
+      "seconds": 4.5
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 4.4
+      "seconds": 5.4
     },
     {
       "agent": "derivatives",
       "status": "ok",
       "rows": 467,
-      "seconds": 6.9
+      "seconds": 6.6
     },
     {
       "agent": "stock_options",
@@ -78,44 +78,44 @@
     {
       "agent": "delivery",
       "status": "ok",
-      "rows": 2423,
-      "seconds": 17.5
+      "rows": 2416,
+      "seconds": 5.0
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 5.4
+      "seconds": 3.7
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 4.0
+      "seconds": 2.9
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 4.2
+      "seconds": 3.7
     },
     {
       "agent": "relative_strength",
       "status": "ok",
-      "rows": 3242,
-      "seconds": 0.2
+      "rows": 3238,
+      "seconds": 0.3
     },
     {
       "agent": "event_risk",
       "status": "ok",
-      "rows": 3242,
-      "seconds": 0.5
+      "rows": 3238,
+      "seconds": 1.0
     },
     {
       "agent": "fno_momentum",
       "status": "ok",
       "rows": 216,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "agent": "swing_candidates",
@@ -138,44 +138,48 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2925,
-      "with_structure": 2924,
+      "rows": 2922,
+      "with_structure": 2919,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 12.2
+      "seconds": 17.3
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
       "rows": 3250,
-      "seconds": 5.3
+      "seconds": 8.3
     },
     {
       "agent": "swing_brief",
       "status": "ok",
       "rows": 5,
       "ideas": [
-        "KOVAI",
-        "PNB",
-        "UNIONBANK",
-        "LAURUSLABS",
-        "AARTIDRUGS"
+        "RBLBANK",
+        "KPRMILL",
+        "SBIN",
+        "CANTABIL",
+        "GAIL"
       ],
-      "watchlist": 6,
+      "watchlist": 5,
       "open_positions": 44,
       "needing_action": [
-        "BANKINDIA",
+        "AFFLE",
         "GLENMARK",
         "ICICIBANK",
         "KOTAKBANK",
         "LAURUSLABS",
         "LODHA",
         "NINSYS",
-        "RACLGEAR",
-        "SHARDAMOTR"
+        "THOMASCOTT"
       ],
-      "closed_today": [],
-      "seconds": 0.4
+      "closed_today": [
+        "LODHA",
+        "NINSYS",
+        "AFFLE",
+        "THOMASCOTT"
+      ],
+      "seconds": 0.5
     }
   ],
   "ok": 20,
