@@ -5,36 +5,36 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-10",
-  "generated_at_ist": "2026-12-10T06:09:25.316229+05:30",
-  "duration_seconds": 285.8,
+  "generated_at_ist": "2026-12-10T09:07:47.491683+05:30",
+  "duration_seconds": 332.7,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
     {
       "agent": "tradingview",
       "status": "ok",
-      "rows": 3241,
-      "seconds": 3.8
+      "rows": 3242,
+      "seconds": 2.6
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14626,
-      "cache_rows": 8044886,
-      "symbols": 2930,
-      "failed": 42,
+      "rows": 14621,
+      "cache_rows": 8045148,
+      "symbols": 2929,
+      "failed": 43,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2537,
+      "warm": 2538,
       "cold": 433,
       "new_symbols": 44,
       "retries": 2,
-      "seconds": 198.2
+      "seconds": 240.4
     },
     {
       "agent": "earnings",
       "status": "ok",
-      "rows": 3241,
+      "rows": 3242,
       "seconds": 0.1
     },
     {
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.4
+      "seconds": 0.7
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 0.8
+      "seconds": 1.7
     },
     {
       "agent": "smartmoney",
       "status": "ok",
       "rows": 4,
-      "seconds": 5.1
+      "seconds": 4.9
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 5.0
+      "seconds": 4.4
     },
     {
       "agent": "derivatives",
       "status": "ok",
       "rows": 467,
-      "seconds": 5.4
+      "seconds": 6.9
     },
     {
       "agent": "stock_options",
@@ -78,38 +78,38 @@
     {
       "agent": "delivery",
       "status": "ok",
-      "rows": 2424,
-      "seconds": 18.3
+      "rows": 2423,
+      "seconds": 17.5
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 4.3
+      "seconds": 5.4
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 3.0
+      "seconds": 4.0
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 2.3
+      "seconds": 4.2
     },
     {
       "agent": "relative_strength",
       "status": "ok",
-      "rows": 3241,
+      "rows": 3242,
       "seconds": 0.2
     },
     {
       "agent": "event_risk",
       "status": "ok",
-      "rows": 3241,
-      "seconds": 0.6
+      "rows": 3242,
+      "seconds": 0.5
     },
     {
       "agent": "fno_momentum",
@@ -138,17 +138,17 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2926,
-      "with_structure": 2925,
+      "rows": 2925,
+      "with_structure": 2924,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 12.9
+      "seconds": 12.2
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3249,
-      "seconds": 5.2
+      "rows": 3250,
+      "seconds": 5.3
     },
     {
       "agent": "swing_brief",
@@ -161,8 +161,8 @@
         "LAURUSLABS",
         "AARTIDRUGS"
       ],
-      "watchlist": 4,
-      "open_positions": 45,
+      "watchlist": 6,
+      "open_positions": 44,
       "needing_action": [
         "BANKINDIA",
         "GLENMARK",
@@ -170,14 +170,11 @@
         "KOTAKBANK",
         "LAURUSLABS",
         "LODHA",
-        "LUMAXTECH",
         "NINSYS",
         "RACLGEAR",
         "SHARDAMOTR"
       ],
-      "closed_today": [
-        "LUMAXTECH"
-      ],
+      "closed_today": [],
       "seconds": 0.4
     }
   ],
@@ -301,6 +298,10 @@
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-10/relative_strength.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-10/relative_strength.csv"
     },
+    "report.json": {
+      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-10/report.json",
+      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-10/report.json"
+    },
     "research_pack.json": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-10/research_pack.json",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-10/research_pack.json"
@@ -340,10 +341,6 @@
     "watchlist.csv": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-10/watchlist.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-10/watchlist.csv"
-    },
-    "report.json": {
-      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-10/report.json",
-      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-10/report.json"
     }
   }
 }
