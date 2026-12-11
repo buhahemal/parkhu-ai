@@ -1,56 +1,54 @@
-# Parkhu research pack — 2026-12-10
+# Parkhu research pack — 2026-12-11
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-10T20:25:25.073585+05:30
+- **generated_at_ist:** 2026-12-11T06:10:20.632191+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Bearish**
-- nifty: Bearish (-0.94%)
-- india_vix: 14.52 (Medium)
+- market_regime: **Neutral**
+- nifty: Neutral (0.11%)
+- india_vix: 14.45 (Medium)
 - fii_net: 4985.56 | dii_net: 3944.39
 - overall_risk: Medium | global_risk: Risk-Off
 
 ## Funnel
 
-- universe: 3248
-- trend = Bullish: 1009
+- universe: 3252
+- trend = Bullish: 1010
 - price > SMA200: 777
 - price > EMA50: 757
 - ADX14 > 25: 432
 - RSI14 in 40-80: 408
-- RS > 0 vs NIFTY and sector: 225
-- delivery% >= 40: 125
-- relative_volume >= 1: 22
-- no earnings within 21d: 22
-- event_risk_score <= 1: 22
-- TV rating not Sell: 22
+- RS > 0 vs NIFTY and sector: 200
+- delivery% >= 40: 106
+- relative_volume >= 1: 20
+- no earnings within 21d: 20
+- event_risk_score <= 1: 20
+- TV rating not Sell: 20
 
-## Survivors (top 22 of 22)
+## Survivors (top 20 of 20)
 
 - **HINDUNILVR** [rejected] score 93.5 — T1 needs more than 22 trading days (~1 month)
 - **RBLBANK** [idea] score 90.4 — selected as idea
-- **KPRMILL** [idea] score 85.5 — selected as idea
-- **SBIN** [idea] score 82.8 — selected as idea
+- **KPRMILL** [idea] score 85.6 — selected as idea
+- **SBIN** [idea] score 82.7 — selected as idea
 - **CANTABIL** [idea] score 81.6 — selected as idea
 - **EMUDHRA** [rejected] score 80.9 — T1 needs more than 22 trading days (~1 month)
-- **HMVL** [idea] score 80.6 — selected as idea
+- **HMVL** [idea] score 80.7 — selected as idea
 - **BANKBARODA** [rejected] score 80.4 — not selected
 - **GAIL** [watchlist] score 79.1 — score in Watch band (70–80)
 - **NRL** [watchlist] score 76.6 — score in Watch band (70–80)
-- **ASTERDM** [watchlist] score 74.8 — score in Watch band (70–80)
 - **MMFL** [watchlist] score 73.1 — score in Watch band (70–80)
-- **NH** [watchlist] score 73.0 — score in Watch band (70–80)
-- **APOLLOTYRE** [rejected] score 70.5 — T1 needs more than 22 trading days (~1 month)
-- **GULFPETRO** [rejected] score 68.6 — score below Watch band
+- **NH** [watchlist] score 72.7 — score in Watch band (70–80)
+- **APOLLOTYRE** [rejected] score 70.3 — T1 needs more than 22 trading days (~1 month)
+- **GULFPETRO** [rejected] score 68.7 — score below Watch band
 - **UNIENTER** [rejected] score 63.8 — T1 needs more than 22 trading days (~1 month)
 - **360ONE** [rejected] score 62.0 — score below Watch band
-- **RKFORGE** [rejected] score 59.6 — score below Watch band
-- **THELEELA** [rejected] score 55.4 — score below Watch band
-- **AJAXENGG** [rejected] score 54.2 — score below Watch band
+- **RKFORGE** [rejected] score 59.7 — score below Watch band
+- **AJAXENGG** [rejected] score 54.3 — score below Watch band
 - **SHOPERSTOP** [rejected] score 50.3 — score below Watch band
-- **HINDOILEXP** [rejected] score 32.6 — score below Watch band
+- **HINDOILEXP** [rejected] score 32.7 — score below Watch band
 
 ## Ideas
 
@@ -59,12 +57,12 @@
 - entry 412.45 | stop 384.11 | t1 469.13 | t2 497.47 | t3 525.8 | R:R 2.0
 - qty 24 | deployed 9899.0 (9.9%) | risk ₹680.0
 
-### KPRMILL — Buy (score 85.5)
+### KPRMILL — Buy (score 85.6)
 - K.P.R. Mill Limited | risk_sector: Consumer Non-Durables
 - entry 1245.4 | stop 1163.8 | t1 1408.6 | t2 1490.2 | t3 1571.79 | R:R 2.0
 - qty 8 | deployed 9963.0 (9.96%) | risk ₹653.0
 
-### SBIN — Buy (score 82.8)
+### SBIN — Buy (score 82.7)
 - State Bank of India | risk_sector: Banks
 - entry 1130.5 | stop 1083.43 | t1 1234.7 | t2 1281.77 | t3 1328.84 | R:R 2.21
 - qty 8 | deployed 9044.0 (9.04%) | risk ₹377.0
@@ -74,7 +72,7 @@
 - entry 278.78 | stop 258.72 | t1 321.5 | t2 341.56 | t3 361.62 | R:R 2.13
 - qty 35 | deployed 9757.0 (9.76%) | risk ₹702.0
 
-### HMVL — Buy (score 80.6)
+### HMVL — Buy (score 80.7)
 - Hindustan Media Ventures Limited | risk_sector: Consumer Services
 - entry 96.99 | stop 89.23 | t1 112.51 | t2 120.27 | t3 128.03 | R:R 2.0
 - qty 103 | deployed 9990.0 (9.99%) | risk ₹799.0
@@ -132,111 +130,114 @@
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹510.00 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: BANK PARTIAL — T1 REACHED — ₹2,740.00 above T1 ₹2,675.04 — bank part, trail the rest, move stop to breakeven ₹2,332.00
 
-## Closed today
-
-- LUMAXTECH: {'trade_id': '2026-11-09-LUMAXTECH', 'symbol': 'LUMAXTECH', 'company': 'Lumax Auto Technologies Limited', 'risk_sector': 'Producer Manufacturing', 'date_opened': '2026-11-09', 'taken': None, 'entry': 2297.6, 'stop': 2113.79, 't1': 2665.22, 't2': 2849.02, 't3': 3032.83, 'structure_invalidation': 1993.19, 'horizon_days_t1': 12, 'horizon_days_t2': 22, 'score_at_open': 81.9, 'qty': 4, 'risk_rupees': 735.0, 'status': 'closed', 'last_price': 2315.7, 'last_checked': '2026-12-10', 'mfe_pct': 10.45, 'mae_pct': -5.34, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 0, 'notes': None, 'date_closed': '2026-12-10', 'exit_price': 2315.7, 'exit_reason': 'time_stop', 'pct_return': 0.79, 'r_multiple': 0.1, 'days_held': 23}
-- LODHA: {'trade_id': '2026-11-26-LODHA', 'symbol': 'LODHA', 'company': 'Lodha Developers Ltd.', 'risk_sector': 'Real Estate', 'date_opened': '2026-11-26', 'taken': None, 'entry': 1261.2, 'stop': 1170.73, 't1': 1442.15, 't2': 1532.62, 't3': 1623.09, 'structure_invalidation': 1142.66, 'horizon_days_t1': 16, 'horizon_days_t2': 22, 'score_at_open': 84.1, 'qty': 7, 'risk_rupees': 633.0, 'status': 'closed', 'last_price': 1173.9, 'last_checked': '2026-12-10', 'mfe_pct': 5.34, 'mae_pct': -7.39, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 16, 'notes': None, 'date_closed': '2026-12-10', 'exit_price': 1173.9, 'exit_reason': 'stop', 'pct_return': -6.92, 'r_multiple': -0.96, 'days_held': 10}
-- NINSYS: {'trade_id': '2026-11-27-NINSYS', 'symbol': 'NINSYS', 'company': 'NINtec Systems Ltd', 'risk_sector': 'Technology Services', 'date_opened': '2026-11-27', 'taken': None, 'entry': 1005.15, 'stop': 927.19, 't1': 1161.08, 't2': 1239.04, 't3': 1317.0, 'structure_invalidation': 879.93, 'horizon_days_t1': 16, 'horizon_days_t2': 22, 'score_at_open': 84.4, 'qty': 9, 'risk_rupees': 702.0, 'status': 'closed', 'last_price': 1347.6, 'last_checked': '2026-12-10', 'mfe_pct': 34.81, 'mae_pct': -1.54, 'gap_flag': False, 'hit_t1': True, 'hit_t2': True, 'reconfirmed_count': 6, 'notes': None, 'date_closed': '2026-12-10', 'exit_price': 1347.6, 'exit_reason': 't3', 'pct_return': 34.07, 'r_multiple': 4.39, 'days_held': 9}
-- AFFLE: {'trade_id': '2026-11-30-AFFLE', 'symbol': 'AFFLE', 'company': 'Affle 3i Limited', 'risk_sector': 'Technology Services', 'date_opened': '2026-11-30', 'taken': None, 'entry': 1679.7, 'stop': 1581.93, 't1': 1875.24, 't2': 1973.01, 't3': 2070.78, 'structure_invalidation': 1556.03, 'horizon_days_t1': 16, 'horizon_days_t2': 22, 'score_at_open': 81.9, 'qty': 5, 'risk_rupees': 489.0, 'status': 'closed', 'last_price': 1590.4, 'last_checked': '2026-12-10', 'mfe_pct': 2.2, 'mae_pct': -5.96, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 0, 'notes': None, 'date_closed': '2026-12-10', 'exit_price': 1590.4, 'exit_reason': 'stop', 'pct_return': -5.32, 'r_multiple': -0.91, 'days_held': 8}
-- THOMASCOTT: {'trade_id': '2026-12-04-THOMASCOTT', 'symbol': 'THOMASCOTT', 'company': 'Thomas Scott (India) Limited', 'risk_sector': 'Consumer Non-Durables', 'date_opened': '2026-12-04', 'taken': None, 'entry': 367.8, 'stop': 338.38, 't1': 426.65, 't2': 456.07, 't3': 485.5, 'structure_invalidation': 298.23, 'horizon_days_t1': 5, 'horizon_days_t2': 11, 'score_at_open': 88.6, 'qty': 27, 'risk_rupees': 794.0, 'status': 'closed', 'last_price': 328.6, 'last_checked': '2026-12-10', 'mfe_pct': 4.99, 'mae_pct': -10.66, 'gap_flag': True, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 6, 'notes': None, 'date_closed': '2026-12-10', 'exit_price': 328.6, 'exit_reason': 'stop', 'pct_return': -10.66, 'r_multiple': -1.33, 'days_held': 4}
-
 ## Swing candidates (top)
 
-- GULFPETRO: score=14 rs_nifty=3.36 deliv=51.35
-- SHOPERSTOP: score=14 rs_nifty=9.64 deliv=52.35
-- MMFL: score=14 rs_nifty=4.25 deliv=41.96
-- KPRMILL: score=14 rs_nifty=2.94 deliv=50.84
-- HMVL: score=14 rs_nifty=3.08 deliv=59.31
-- AJAXENGG: score=14 rs_nifty=2.89 deliv=56.89
-- CANTABIL: score=14 rs_nifty=3.8 deliv=44.43
-- GESHIP: score=13 rs_nifty=8.16 deliv=44.36
-- CHALET: score=13 rs_nifty=6.38 deliv=49.44
-- AGARWALEYE: score=13 rs_nifty=3.57 deliv=62.1
-- APOLLOHOSP: score=13 rs_nifty=6.44 deliv=62.67
-- THELEELA: score=13 rs_nifty=2.51 deliv=53.96
-- SIGMAADV: score=13 rs_nifty=5.62 deliv=62.74
-- ZOTA: score=13 rs_nifty=9.06 deliv=47.18
-- BELRISE: score=13 rs_nifty=3.3 deliv=49.91
+- GULFPETRO: score=14 rs_nifty=2.32 deliv=51.35
+- HMVL: score=14 rs_nifty=2.04 deliv=59.31
+- CANTABIL: score=14 rs_nifty=2.76 deliv=44.43
+- MMFL: score=14 rs_nifty=3.21 deliv=41.96
+- AJAXENGG: score=14 rs_nifty=1.85 deliv=56.89
+- SHOPERSTOP: score=14 rs_nifty=8.6 deliv=52.35
+- KPRMILL: score=14 rs_nifty=1.9 deliv=50.84
+- TSFINV: score=13 rs_nifty=6.03 deliv=58.24
+- BELRISE: score=13 rs_nifty=2.26 deliv=49.91
+- MEESHO: score=13 rs_nifty=10.19 deliv=48.84
+- DLF: score=13 rs_nifty=1.54 deliv=50.04
+- TCS: score=13 rs_nifty=3.55 deliv=45.11
+- ACE: score=13 rs_nifty=11.55 deliv=44.44
+- NEPHROPLUS: score=13 rs_nifty=6.13 deliv=42.4
+- RBA: score=13 rs_nifty=2.85 deliv=50.31
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +0.77% (bull)
-- Hang Seng: -0.08% (neutral)
-- Shanghai: +0.49% (bull)
-- Kospi: +1.71% (bull)
-- Taiwan: +0.64% (bull)
-- ASX 200: +0.13% (neutral)
+- Nikkei: -2.42% (bear)
+- Hang Seng: -0.49% (bear)
+- Shanghai: -0.12% (neutral)
+- Kospi: -2.11% (bear)
+- Taiwan: -0.88% (bear)
+- ASX 200: -1.61% (bear)
 
 ### Europe
-- FTSE 100: -0.17% (bear)
-- DAX: -0.44% (bear)
-- Euro Stoxx 50: -0.35% (bear)
+- FTSE 100: +0.24% (bull)
+- DAX: +0.84% (bull)
+- Euro Stoxx 50: +0.59% (bull)
 
 ### US
-- S&P 500: -0.30% (bear)
-- Nasdaq: +0.21% (bull)
-- Dow: -1.06% (bear)
-- US VIX: -1.45% (bull)
+- S&P 500: -2.91% (bear)
+- Nasdaq: -3.03% (bear)
+- Dow: -3.13% (bear)
+- US VIX: +26.53% (bear)
 
 ### Macro
-- USDINR: +0.12% (neutral)
-- Crude WTI: +0.94% (bull)
-- Brent: +0.87% (bull)
-- DXY: +0.63% (bear)
-- US 10Y: +1.01% (bear)
-- India ETF: -0.92% (bear)
-- EM ETF: -0.90% (bear)
+- USDINR: +0.17% (neutral)
+- Crude WTI: -1.27% (bear)
+- Brent: -0.49% (bear)
+- DXY: +1.00% (bear)
+- US 10Y: -0.16% (neutral)
+- India ETF: -1.21% (bear)
+- EM ETF: -3.39% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** neutral
 
-The Indian market remains in a bearish regime with Nifty down 0.94% and VIX at a medium 14.5. FII inflows are robust while DII buying is modest, keeping overall risk at medium. Asian cues are bullish but European sentiment is bearish, limiting upside. Risk management remains paramount.
+The Indian market remains neutral with Nifty flat and VIX at a medium 14.45. FII inflows are robust while DII buying is modest. Asia cues are bearish but Europe is bullish, keeping overall risk at medium.
 
-- **RBLBANK** [consider_entry/high] entry=412.45 stop=384.11 t1=469.13 hold=22d — Parkhu score 90.4, 2R target at 469.13, stop at 384.11 offers attractive risk‑reward in a strong bank theme.
-- **KPRMILL** [consider_entry/high] entry=1245.4 stop=1163.8 t1=1408.6 hold=17d — Score 85.5, entry 1245.4 with 2R target 1408.6 and stop 1163.8; consumer non‑durables sector shows resilience.
-- **SBIN** [consider_entry/medium] entry=1130.5 stop=1083.43 t1=1234.7 hold=20d — Score 82.8, solid 2.2R upside to 1234.7, stop 1083.43; aligns with bank exposure but market bias is bearish.
-- **CANTABIL** [consider_entry/medium] entry=278.78 stop=258.72 t1=321.5 hold=19d — Score 81.6, 2.13R target 321.5, stop 258.72; offers upside in consumer non‑durables.
-- **HMVL** [consider_entry/medium] entry=96.99 stop=89.23 t1=112.51 hold=8d — Score 80.6, 2R target 112.51, stop 89.23; consumer services play with short hold horizon.
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached (2990>2943), trail remainder toward T3 3097.16 as per needs_action.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached (1660>1647.63), trail remainder toward T3 1704.41.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached (510>499.77), bank partial, move stop to breakeven 459.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached (2740>2675.04), bank partial, move stop to breakeven 2332.
+- **RBLBANK** [consider_entry/high] entry=412.45 stop=384.11 t1=469.13 hold=22d — Parkhu score 90.4, 2R target at 469.13, strong bank sector bias
+- **KPRMILL** [consider_entry/high] entry=1245.4 stop=1163.8 t1=1408.6 hold=17d — Score 85.6, entry 1245.4 near current price, 2R target at 1408.6, consumer non‑durables upside
+- **SBIN** [consider_entry/medium] entry=1130.5 stop=1083.43 t1=1234.7 hold=20d — Score 82.7, solid bank play with 2R target at 1234.7
+- **CANTABIL** [consider_entry/medium] entry=278.78 stop=258.72 t1=321.5 hold=19d — Score 81.6, attractive risk‑reward (2R) in consumer non‑durables
+- **HMVL** [consider_entry/medium] entry=96.99 stop=89.23 t1=112.51 hold=8d — Score 80.7, short‑term upside in consumer services
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial bank, move stop to breakeven 459
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, trail remainder toward T3 1704.41
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached, trail remainder toward T3 3097.16
+- **PETRONET** [watch/low] entry=329.8 stop=314.34 t1=360.71 hold=16d — Modest MFE, no target hit yet
+- **ACUTAAS** [watch/low] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Position up 9.66% MFE, but still below target
+- **EMCURE** [watch/low] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — Small upside, monitor for reversal
+- **HDFCAMC** [watch/low] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — Near breakeven, limited upside
+- **BANCOINDIA** [watch/low] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE modest, watch for pullback
+- **INDIANB** [watch/low] entry=936.0 stop=890.05 t1=1027.91 hold=16d — Close to stop, risk of downside
+- **KPRMILL** [manage_open/medium] entry=1245.4 stop=1163.8 t1=1408.6 hold=17d — Open position at entry, monitor for 2R move
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, partial bank, move stop to breakeven 2332
+- **MAHABANK** [watch/low] entry=95.27 stop=89.98 t1=105.85 hold=16d — Small MFE, keep under observation
 
 ### AI stock reviews
 
-- **RBLBANK** [high] RBL Bank is trading near its 52‑week high with a bullish technical setup—ADX above 25, RSI in the 60s, and strong delivery indicating buying interest. Relative strength outperforms both the Nifty and its banking peers, and the 1‑month return of over 9% suggests momentum that can be captured within a typical 22‑day swing horizon. The upcoming earnings in roughly a month could provide a catalyst to push the stock toward the target while the stop is comfortably below recent support.
-  - catalysts: Q4 earnings release in ~36 days, Potential RBI policy easing benefiting loan growth, Positive credit cost trends in the banking sector
-  - risks: Overall bearish market regime could suppress upside, Credit quality concerns or regulatory tightening, Failure to meet earnings expectations
-  - watch: A earnings miss or a break below the stop level of 384.11 would invalidate the trade, while a sustained rally above the entry and a breach of the 469.13 target would confirm the thesis.
-- **KPRMILL** [high] The stock shows a bullish technical setup with ADX above 30 and RSI in the upper‑mid range, indicating strong momentum. Relative strength outperforms both the Nifty and its sector, and the price is near a 6.6% discount to its 52‑week high, offering upside potential within a typical 2‑week swing horizon.
-  - catalysts: Strong domestic demand for consumer non‑durables, Positive earnings surprise expected in upcoming quarter, Favorable commodity price trends boosting margins, Sector rotation into defensive stocks
-  - risks: Higher input‑cost inflation eroding profitability, Broad market sell‑off in a bearish regime, Earnings miss or guidance downgrade, Regulatory changes affecting the FMCG sector
-  - watch: A close below the stop level of 1163.8 or failure to breach the target of 1408.6 within about 20 trading days would invalidate the trade.
-- **SBIN** [high] State Bank of India is in a bullish technical trend with a strong ADX above 45 and RSI near 60, indicating momentum. It outperforms both the Nifty and its banking peers, and the price is only 8% below its 52‑week high, making the 1‑month target of 1234.7 realistic. The high delivery percentage shows strong buying interest, supporting a short‑term swing trade.
-  - catalysts: Upcoming earnings in ~53 days, Potential RBI policy easing, Government fiscal stimulus boosting loan demand
-  - risks: Banking sector credit stress, Rising non‑performing assets, Higher interest rate environment, Elevated market volatility (VIX)
-  - watch: A break below the stop level of 1083.43 or a failure to stay above the entry price would invalidate the trade, while a strong earnings beat could accelerate the move toward the target.
-- **CANTABIL** [high] Cantabil Retail India is in a bullish technical trend with strong ADX and RSI, outperforming Nifty and its sector while trading near its 52‑week high, making it apt for a ≤1‑month swing to capture the T1 target.
-  - catalysts: Upcoming earnings in ~2 months, Seasonal consumer demand boost, Positive sector sentiment
-  - risks: Bearish overall market regime, Potential earnings miss, Rising input‑cost inflation
-  - watch: A break below the stop at 258.72 or failure to sustain above 300 would invalidate the setup; a sharp sell‑off below 260 signals risk escalation.
-- **HMVL** [medium] Hindustan Media Ventures shows a clear bullish technical setup with a strong ADX above 30, RSI in the mid‑50s and a delivery rate near 60%, indicating genuine buying interest. The stock trades 10% below its 52‑week high and offers a 2:1 risk‑reward to the first target within roughly eight trading days, fitting a sub‑month swing. Relative strength outpacing both the Nifty and its consumer‑services peers adds momentum, while an upcoming earnings release within the next six weeks could act as a catalyst.
-  - catalysts: Upcoming earnings announcement (~40 days), Potential rebound in advertising spend, Positive media sector sentiment
-  - risks: Broader bearish market pressure, Sector slowdown or ad‑budget cuts, Earnings miss or guidance downgrade
-  - watch: A break below the stop at 89.23 would invalidate the trade, while failure to breach the 112.51 target amid weak volume may signal a stalled move.
+- **RBLBANK** [high] RBL Bank is in a bullish technical setup with ADX above 25, RSI in the 60s and delivery exceeding 60%, indicating strong buying interest. It is trading just 4% below its 52‑week high and outperforms both the Nifty and its banking peers, making a ~13% move to the 469.13 target feasible within the 22‑day horizon.
+  - catalysts: Upcoming earnings in ~35 days, Potential RBI policy easing, Accelerating loan growth, Favourable banking sector tailwinds
+  - risks: Credit quality deterioration, Regulatory scrutiny on banks, Broad market volatility, Earnings miss
+  - watch: A break below the stop level of 384.11 or a failure to sustain bullish momentum after earnings would invalidate the trade; hitting the 469.13 target within ~30 days confirms the thesis.
+- **KPRMILL** [high] K.P.R. Mill shows strong bullish momentum with ADX above 30 and RSI in the mid‑60s, indicating a healthy uptrend that can be captured in a sub‑month swing. The stock is trading near its 52‑week high with a modest pull‑back, offering upside to the target of 1408.6 within the projected 17‑day horizon. Upcoming earnings in roughly two months and solid relative strength versus the Nifty and sector add further upside potential for a short‑term trade.
+  - catalysts: Upcoming earnings announcement, Improving consumer non‑durable demand, Favorable macro environment with low VIX
+  - risks: Earnings miss or guidance downgrade, Sudden increase in market volatility, Sector slowdown or negative consumer sentiment
+  - watch: A break below the stop level of 1163.8 would invalidate the trade, while failure to breach the T1 target of 1408.6 within the expected timeframe suggests weakening momentum.
+- **SBIN** [high] State Bank of India is in a strong bullish trend with ADX above 45 and RSI around 60, indicating momentum without being overbought. The stock is trading 8% below its 52‑week high, offering upside to the 1234.7 target within the projected 20‑day horizon, delivering a >2:1 reward‑to‑risk.
+  - catalysts: Q4 earnings beat, RBI policy easing, Improved loan growth
+  - risks: Rising NPA levels, Unexpected rate hike, Broad market correction
+  - watch: A break below 1083.43 invalidates the trade; a sharp RSI move above 70 or an earnings miss would also prompt exit.
+- **CANTABIL** [high] Cantabil Retail India shows a bullish technical setup with a strong relative strength of +2.76% versus the Nifty and +1.2% versus its sector, a solid ADX above 25 indicating a developing trend, and an RSI in the upper‑mid range (64) suggesting upward momentum. The price is only 13.3% below its 52‑week high, and the projected target of 321.5 offers a risk‑reward of over 2x within an estimated 19‑day horizon, making it suitable for a sub‑month swing trade.
+  - catalysts: Consumer non‑durable demand recovery, Potential positive earnings surprise, Favorable sector tailwinds
+  - risks: Broad market pullback in a neutral regime, Sector slowdown or inventory build‑up, Earnings miss when results are released
+  - watch: A break below the stop level of 258.72 or a sharp decline in ADX below 20 would invalidate the trade, while sustained price above entry with rising volume confirms the upside thesis.
+- **HMVL** [high] Hindustan Media Ventures displays bullish momentum with ADX above 30, RSI in a healthy range, and delivery exceeding 50%, while outpacing both Nifty and its sector, offering a clear 2:1 risk‑reward to the 112.51 target within roughly 8‑12 days, making it suitable for a ≤1‑month swing.
+  - catalysts: Upcoming earnings in ~39 days, Recovery in advertising spend, Launch of new media/content platforms, Improving consumer services demand
+  - risks: Earnings miss or guidance downgrade, Regulatory or licensing setbacks, Sector slowdown affecting ad revenues, Higher market volatility
+  - watch: A break below the stop level of 89.23 would invalidate the setup; failure to move toward the 112.51 target within about 12 days weakens the case.
 
 ### Claude feed
 
-Regime: Bearish (Nifty -0.94%, VIX 14.5, Medium risk). Stance: Defensive. Top ideas: RBLBANK, KPRMILL, SBIN – high scores, 2R targets, tight stops. Caveats: Scores provisional (65% coverage), governance data missing, risk‑reward constants may veto universe, hold periods are estimates, no win‑rate history.
+Regime: Neutral market, Medium VIX, Asia bearish, Europe bullish. Stance: neutral. Top ideas: RBLBANK (high conviction), KPRMILL (high), SBIN (medium). Caveats: Scores provisional (65% coverage), governance data missing, risk‑reward filter limited, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Carborundum Universal partners with Infineon to manufacture silicon carbide substrate wafers (CARBORUNIV) — The partnership positions India as a key player in the high‑performance silicon‑carbide wafer market, boosting the domestic semiconductor supply chain and supporting the IT, automotive and renewable energy sectors. It is likely to lift the NIFTY IT and NIFTY 50 indices and improve risk sentiment.
+1. **[high]** Arisinfra Solutions acquires stake in Thalia Steels Private Limited (ARIS) — Acquisition expands Arisinfra’s presence in the steel sector, potentially boosting its earnings and influencing steel market sentiment; could lead to increased trading in steel stocks.
+2. **[medium]** Power Grid Corp. incorporates India-Nepal Cross Border Transmission JV (POWERGRID) — Cross-border transmission JV enhances regional power connectivity, may improve Power Grid’s revenue prospects and affect power sector valuations.
+3. **[medium]** AU Small Finance Bank announces QIP allotment of 6.25 crore securities (AUBANK) — QIP indicates strong investor demand for small finance banks, could lift banking sector sentiment and support related stocks.
+4. **[low]** Jyoti Resins & Adhesives board meeting outcome flagged as risk event (JYOTIRES) — Risk event may signal potential operational or financial issues, could dampen investor confidence in the adhesives sector.
 
 ## Deep-dive URLs (after push)
 
@@ -249,6 +250,6 @@ Regime: Bearish (Nifty -0.94%, VIX 14.5, Medium risk). Stance: Defensive. Top id
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-10/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-11/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
