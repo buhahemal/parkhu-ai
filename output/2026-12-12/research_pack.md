@@ -1,49 +1,50 @@
 # Parkhu research pack — 2026-12-12
 
 - **session_date:** 2026-07-24 (trading day: False)
-- **generated_at_ist:** 2026-12-12T06:08:54.572208+05:30
+- **generated_at_ist:** 2026-12-12T11:40:05.777080+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Bearish**
-- nifty: Bearish (-0.94%)
-- india_vix: 14.52 (Medium)
+- market_regime: **Bullish**
+- nifty: Bullish (0.79%)
+- india_vix: 14.85 (Medium)
 - fii_net: -444.45 | dii_net: 1272.32
 - overall_risk: Medium | global_risk: Risk-Off
 
 ## Funnel
 
-- universe: 3256
-- trend = Bullish: 973
-- price > SMA200: 750
-- price > EMA50: 736
-- ADX14 > 25: 435
-- RSI14 in 40-80: 412
-- RS > 0 vs NIFTY and sector: 217
-- delivery% >= 40: 113
-- relative_volume >= 1: 27
-- no earnings within 21d: 27
-- event_risk_score <= 1: 26
-- TV rating not Sell: 26
+- universe: 3254
+- trend = Bullish: 971
+- price > SMA200: 753
+- price > EMA50: 739
+- ADX14 > 25: 438
+- RSI14 in 40-80: 415
+- RS > 0 vs NIFTY and sector: 221
+- delivery% >= 40: 119
+- relative_volume >= 1: 28
+- no earnings within 21d: 28
+- event_risk_score <= 1: 27
+- TV rating not Sell: 27
 
-## Survivors (top 26 of 26)
+## Survivors (top 27 of 27)
 
 - **KOVAI** [idea] score 93.8 — selected as idea
 - **RBLBANK** [rejected] score 90.2 — T1 needs more than 22 trading days (~1 month)
-- **KPRMILL** [rejected] score 85.9 — T1 needs more than 22 trading days (~1 month)
+- **KPRMILL** [rejected] score 85.8 — T1 needs more than 22 trading days (~1 month)
 - **TRIGYN** [idea] score 83.9 — selected as idea
-- **AXISBANK** [idea] score 82.2 — selected as idea
+- **AXISBANK** [idea] score 82.3 — selected as idea
 - **AFIL** [idea] score 80.4 — selected as idea
-- **KAMDHENU** [idea] score 80.2 — selected as idea
-- **EIHOTEL** [watchlist] score 79.3 — score in Watch band (70–80)
+- **KAMDHENU** [idea] score 80.3 — selected as idea
+- **EIHOTEL** [watchlist] score 79.2 — score in Watch band (70–80)
 - **NRL** [watchlist] score 77.1 — score in Watch band (70–80)
+- **ORIENTHOT** [rejected] score 77.1 — T1 needs more than 22 trading days (~1 month)
 - **GAIL** [watchlist] score 76.4 — score in Watch band (70–80)
 - **MSUMI** [rejected] score 75.0 — T1 needs more than 22 trading days (~1 month)
 - **GULFPETRO** [rejected] score 69.9 — score below Watch band
 - **ALICON** [rejected] score 68.1 — score below Watch band
 - **ORCHPHARMA** [rejected] score 67.9 — score below Watch band
-- **DLF** [rejected] score 65.6 — score below Watch band
+- **DLF** [rejected] score 65.4 — score below Watch band
 - **M&M** [rejected] score 65.2 — T1 needs more than 22 trading days (~1 month)
 - **ABINFRA** [rejected] score 63.2 — T1 needs more than 22 trading days (~1 month)
 - **NUVOCO** [rejected] score 63.2 — score below Watch band
@@ -68,7 +69,7 @@
 - entry 71.5 | stop 65.78 | t1 82.94 | t2 88.66 | t3 94.38 | R:R 2.0
 - qty 139 | deployed 9938.0 (9.94%) | risk ₹795.0
 
-### AXISBANK — Buy (score 82.2)
+### AXISBANK — Buy (score 82.3)
 - Axis Bank Limited | risk_sector: Banks
 - entry 1467.5 | stop 1399.62 | t1 1603.26 | t2 1671.14 | t3 1739.01 | R:R 2.0
 - qty 6 | deployed 8805.0 (8.8%) | risk ₹407.0
@@ -78,7 +79,7 @@
 - entry 9.57 | stop 8.8 | t1 11.1 | t2 11.87 | t3 12.63 | R:R 2.0
 - qty 1044 | deployed 9991.0 (9.99%) | risk ₹804.0
 
-### KAMDHENU — Buy (score 80.2)
+### KAMDHENU — Buy (score 80.3)
 - Kamdhenu Limited | risk_sector: Non-Energy Minerals
 - entry 38.56 | stop 36.31 | t1 43.7 | t2 45.95 | t3 48.2 | R:R 2.28
 - qty 259 | deployed 9987.0 (9.99%) | risk ₹583.0
@@ -143,36 +144,36 @@
 
 ## Swing candidates (top)
 
-- AXISBANK: score=14 rs_nifty=7.66 deliv=59.02
-- AJAXENGG: score=14 rs_nifty=6.97 deliv=56.98
-- SHADOWFAX: score=14 rs_nifty=10.28 deliv=48.32
-- ORCHPHARMA: score=14 rs_nifty=20.89 deliv=53.0
-- HINDOILEXP: score=14 rs_nifty=38.68 deliv=44.92
-- NUVOCO: score=14 rs_nifty=2.46 deliv=47.02
-- TRIGYN: score=14 rs_nifty=13.76 deliv=48.06
-- DLF: score=14 rs_nifty=3.78 deliv=58.03
-- ALICON: score=14 rs_nifty=17.84 deliv=52.29
-- TIRUPATIFL: score=14 rs_nifty=7.37 deliv=51.1
-- KPRMILL: score=14 rs_nifty=4.79 deliv=49.27
-- KAMDHENU: score=14 rs_nifty=1.47 deliv=61.34
-- GULFPETRO: score=14 rs_nifty=6.2 deliv=66.47
-- LMW: score=13 rs_nifty=5.87 deliv=45.95
-- 63MOONS: score=13 rs_nifty=4.03 deliv=42.2
+- AXISBANK: score=14 rs_nifty=7.71 deliv=59.02
+- KAMDHENU: score=14 rs_nifty=1.52 deliv=61.34
+- HINDOILEXP: score=14 rs_nifty=38.73 deliv=44.92
+- TRIGYN: score=14 rs_nifty=13.81 deliv=48.06
+- NUVOCO: score=14 rs_nifty=2.51 deliv=47.02
+- SHADOWFAX: score=14 rs_nifty=10.33 deliv=48.32
+- DLF: score=14 rs_nifty=3.83 deliv=58.03
+- AJAXENGG: score=14 rs_nifty=7.02 deliv=56.98
+- TIRUPATIFL: score=14 rs_nifty=7.42 deliv=51.1
+- KPRMILL: score=14 rs_nifty=4.84 deliv=49.27
+- ORCHPHARMA: score=14 rs_nifty=20.94 deliv=53.0
+- GULFPETRO: score=14 rs_nifty=6.25 deliv=66.47
+- ALICON: score=14 rs_nifty=17.89 deliv=52.29
+- LUMAXTECH: score=13 rs_nifty=4.01 deliv=39.59
+- OMAXAUTO: score=13 rs_nifty=2.94 deliv=45.44
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +0.77% (bull)
-- Hang Seng: -0.08% (neutral)
-- Shanghai: +0.49% (bull)
-- Kospi: +1.71% (bull)
-- Taiwan: +0.64% (bull)
+- Nikkei: -3.76% (bear)
+- Hang Seng: -0.88% (bear)
+- Shanghai: -0.65% (bear)
+- Kospi: -5.36% (bear)
+- Taiwan: -5.31% (bear)
 - ASX 200: -2.44% (bear)
 
 ### Europe
-- FTSE 100: -0.92% (bear)
-- DAX: -1.43% (bear)
-- Euro Stoxx 50: -1.44% (bear)
+- FTSE 100: -0.79% (bear)
+- DAX: -1.13% (bear)
+- Euro Stoxx 50: -0.74% (bear)
 
 ### US
 - S&P 500: +0.28% (bull)
@@ -181,10 +182,10 @@
 - US VIX: -11.36% (bull)
 
 ### Macro
-- USDINR: +0.27% (neutral)
-- Crude WTI: -6.06% (bear)
-- Brent: -8.25% (bear)
-- DXY: -0.17% (neutral)
+- USDINR: -0.35% (neutral)
+- Crude WTI: -5.75% (bear)
+- Brent: -6.00% (bear)
+- DXY: -0.15% (neutral)
 - US 10Y: -0.93% (bull)
 - India ETF: +1.64% (bull)
 - EM ETF: +0.53% (bull)
@@ -193,57 +194,56 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** selective_aggressive
 
-The Indian market remains in a bearish regime with Nifty down 0.94% and VIX at a medium 14.5, reflecting heightened uncertainty. Foreign Institutional Investors are net sellers while Domestic Institutional Investors are net buyers, providing some support. Sectoral upside is seen in health services, technology services and banks despite the broader downtrend. Risk management remains key as scores are provisional and hold periods are model‑based.
+The Indian equity market stays in a bullish regime with Nifty up 0.8% and VIX at a moderate 14.85, while DII buying (₹1,272 mn) outpaces FII outflows. Overall risk is medium and domestic momentum outweighs bearish cues from Asia and Europe. Parkhu’s funnel retains a focused set of high‑conviction ideas, and several open positions have hit their T2 targets, prompting active management.
 
-- **KOVAI** [consider_entry/high] entry=7281.5 stop=6781.88 t1=8280.74 hold=16d — Parkhu score 93.8, 2R target, health services exposure aligns with defensive play
-- **TRIGYN** [consider_entry/high] entry=71.5 stop=65.78 t1=82.94 hold=7d — Score 83.9, solid 2R upside in technology services, entry at 71.5
-- **AXISBANK** [consider_entry/high] entry=1467.5 stop=1399.62 t1=1603.26 hold=16d — Score 82.2, banking sector buoyed by DII inflows, 2R target reachable
-- **AFIL** [consider_entry/high] entry=9.57 stop=8.8 t1=11.1 hold=8d — Score 80.4, tech services play with clear risk‑reward
-- **KAMDHENU** [consider_entry/high] entry=38.56 stop=36.31 t1=43.7 hold=11d — Score 80.2, non‑energy minerals offer upside in a risk‑averse backdrop
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached, MFE 24%, trail toward T3 as per action note
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, strong upside (MFE 14%), trail to T3
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached, price above T2, trail remaining exposure
-- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, partial bank, move stop to breakeven
-- **MAHABANK** [manage_open/medium] entry=95.27 stop=89.98 t1=105.85 hold=16d — T1 reached, partial bank, stop moved to breakeven
+- **KOVAI** [consider_entry/high] entry=7281.5 stop=6781.88 t1=8280.74 hold=16d — Parkhu score 93.8, 2R target at 8280.74, entry aligns with strong bullish trend.
+- **TRIGYN** [consider_entry/high] entry=71.5 stop=65.78 t1=82.94 hold=7d — Score 83.9, clear 2R upside to 82.94, entry at 71.5 fits risk‑reward.
+- **AXISBANK** [consider_entry/high] entry=1467.5 stop=1399.62 t1=1603.26 hold=16d — Score 82.3, banking sector benefitting from DII flow; 2R target at 1603.26.
+- **AFIL** [consider_entry/high] entry=9.57 stop=8.8 t1=11.1 hold=8d — Score 80.4, technology services exposure with 2R upside to 11.10.
+- **KAMDHENU** [consider_entry/high] entry=38.56 stop=36.31 t1=43.7 hold=11d — Score 80.3, non‑energy minerals play; 2.28R to 43.70 supports entry.
+- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached, trail remainder toward T3 3097.16 as per needs_action.
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, trail remainder toward T3 1704.41 per needs_action.
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached, trail remainder toward T3 540.53 as indicated.
+- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, bank part, trail rest and move stop to breakeven 2332.00.
+- **MAHABANK** [manage_open/medium] entry=95.27 stop=89.98 t1=105.85 hold=16d — T1 reached, partial bank, trail remainder and set stop to breakeven 95.27.
 
 ### AI stock reviews
 
-- **KOVAI** [high] Kovai Medical Center shows strong bullish momentum in a bearish market, with ADX above 30 and RSI near 71, indicating short‑term upside. The stock trades near its 52‑week high with high delivery and a tight ATR, fitting a ≤1‑month swing to the target.
-  - catalysts: Quarterly earnings beat, Positive regulatory approval, Health services sector tailwinds
-  - risks: Broader market sell‑off, Adverse regulatory news, Missed earnings expectations
-  - watch: Break below stop at 6781.88 invalidates the trade; failure to reach target 8280.74 within ~16 days weakens the thesis.
-- **TRIGYN** [high] Trigyn Technologies exhibits a bullish trend, strong relative strength versus Nifty and its sector, and a 2:1 risk‑reward to the first target, making it well‑suited for a ≤1‑month swing.
-  - catalysts: Quarterly earnings beat expectations, Signing of new technology service contracts, Favorable macro tailwinds for tech services
-  - risks: Broad market weakness in a bearish regime, Sector slowdown or pricing pressure, Execution risk on new projects
-  - watch: A break below the stop level (65.78) or a sharp drop in RSI below 50 would invalidate the setup, while sustained buying above entry supports the thesis.
-- **AXISBANK** [medium] Axis Bank shows strong short‑term momentum with a bullish ADX above 45 and RSI in the upper‑mid range, out‑performing both Nifty and its banking peers over the past month. The stock is trading just below its 52‑week high and has a tight ATR‑based stop, making a ≤1‑month swing to the next target realistic, especially with earnings due in ~44 days.
-  - catalysts: Upcoming earnings release, Potential RBI policy easing, Positive net interest margin trends, Sector rotation into banks
-  - risks: Bearish overall market pressure, Credit quality or NPA concerns, Regulatory tightening on banks, Earnings miss or guidance downgrade
-  - watch: A break below the stop at 1399.62 invalidates the trade, while failure to sustain above the entry level or a weak earnings surprise would prompt an early exit.
-- **AFIL** [high] The stock exhibits strong bullish momentum despite a bearish market regime, with ADX above 30 and RSI in the high 70s indicating a robust uptrend. This setup aligns with a ≤1‑month swing targeting the next resistance around 11.1 as indicated by the entry/stop/t1 levels.
-  - catalysts: Quarterly earnings beat expectations, Award of a major technology services contract, Sector rotation into technology services
-  - risks: Broad market sell‑off in a bearish regime, Adverse regulatory announcement affecting tech services, Missed earnings or guidance
-  - watch: A close below the stop at 8.8 or failure to stay above the entry level would invalidate the trade, while a sustained close above 11.1 confirms the target and may prompt profit taking.
-- **KAMDHENU** [high] Kamdhenu Limited exhibits a bullish short‑term trend with ADX above 30, RSI in a neutral‑to‑positive range, and delivery exceeding 60%, while out‑performing both Nifty and its sector, making it well‑suited for a ≤1‑month swing targeting the 43.7 level.
-  - catalysts: Positive earnings beat, Mineral price rally, Sectoral buying pressure
-  - risks: Broader market bearishness persists, Commodity price decline, Unexpected regulatory change
-  - watch: A break below the stop at 36.31 or failure to stay above the entry 38.56 would invalidate the setup.
+- **KOVAI** [high] Kovai Medical Center shows strong bullish momentum in a favorable market regime, with a high Parkhu score (93.8) and ADX above 30 indicating a robust uptrend. The entry at the current market price (₹7,281.5) targets a 1‑month upside to ₹8,280.74, a 2:1 reward‑to‑risk in just 16 trading days, fitting a short‑term swing. Supporting metrics such as a 48% delivery ratio, outperformance versus Nifty (+18.5%) and the health‑services sector (+16.1%) reinforce the near‑term upside potential.
+  - catalysts: Quarterly earnings beat, Positive policy news for health services, Expansion of hospital network, Improved insurance reimbursements
+  - risks: RSI above 70 suggests overbought conditions, Potential macro slowdown affecting discretionary health spend, Regulatory scrutiny on private hospitals, Unexpected earnings miss
+  - watch: A break below the stop level (₹6,781.88) or failure to stay above the entry price within the next week would invalidate the trade; sustained price weakness and a drop in ADX below 25 would also be warning signs.
+- **TRIGYN** [high] The stock is trading at its entry of 71.5 with a target of 82.94, offering a ~2:1 reward‑to‑risk and an expected hold of about 7 days, fitting a sub‑month swing. Technicals show a bullish trend, ADX ~26 and RSI near 69, while delivery at 48% signals strong buying interest. It outperforms the Nifty (+13.8%) and its sector (+10.6%) over the past month, supporting upside momentum.
+  - catalysts: Quarterly earnings beat, New large‑scale contract, Favorable tech services demand
+  - risks: Earnings miss, Broader macro slowdown, Sector rotation away from tech
+  - watch: A break below the stop level of 65.78 or a sharp drop in RSI below 50 would invalidate the trade; weakening ADX below 20 may also signal fading momentum.
+- **AXISBANK** [high] Axis Bank is in a strong bullish trend with a high ADX of 46.9 and RSI around 67, indicating momentum and room for upside. The stock is delivering 59% of its volume, outpacing both the Nifty and its banking sector peers over the past month, and sits just below its 52‑week high, making it a compelling short‑term swing candidate. With a target of 1603.26 reachable within the next 16 days, the setup aligns well with a ≤1‑month horizon.
+  - catalysts: Upcoming earnings release in ~44 days, Potential RBI policy easing boosting loan demand, Positive banking sector sentiment
+  - risks: Rising interest rates affecting net interest margins, Deteriorating credit quality or higher NPA levels, Regulatory scrutiny or policy changes
+  - watch: A miss on earnings or a downgrade could invalidate the upside, while a break below the stop level of 1399.62 would signal a reversal of the swing trade.
+- **AFIL** [high] The stock is in a strong bullish trend with ADX above 35 and RSI near 71, indicating momentum that can sustain a short‑term rally. It has outperformed both the Nifty and its sector by over 30% in the past month and sits 13.8% below its 52‑week high, offering upside potential. With an entry at 9.57, a target of 11.1 reachable in roughly 8 trading days, and a stop at 8.8, the setup aligns with a ≤1‑month swing trade horizon.
+  - catalysts: Upcoming quarterly earnings release, Announcement of new technology service contracts, Positive macro backdrop in a bullish Indian market, Sector‑wide demand growth for tech services
+  - risks: Earnings miss or guidance downgrade, Regulatory tightening on technology services, Broad market correction despite bullish regime, Overextension reflected by high RSI
+  - watch: A break below the stop level of 8.8 or a rapid drop in ADX below 25 would invalidate the trade, while failure to breach the 11.1 target within 12‑15 days suggests weakening momentum.
+- **KAMDHENU** [high] Kamdhenu Limited is in a bullish trend with ADX above 30 and RSI around 57, indicating momentum without overbought pressure. The stock outperforms both the Nifty and its sector and targets the entry price of 38.56 with a short‑term upside to the t1 level of 43.7 within roughly 11 days.
+  - catalysts: Quarterly earnings beat, Favorable commodity price outlook, Sector buying pressure
+  - risks: Commodity price decline, Regulatory slowdown, Broad market correction
+  - watch: A break below the stop level of 36.31 would invalidate the trade, while a move toward the t1 target of 43.7 confirms the swing setup.
 
 ### Claude feed
 
-Regime: Bearish market, Nifty -0.94%, VIX 14.5 (Medium). Stance: Defensive. Top ideas: KOVAI (Score 93.8), TRIGYN (Score 83.9), AXISBANK (Score 82.2). Caveats: Scores provisional (35% missing), governance data absent, R:R floor not independently filtered, hold periods model‑based, no win‑rate history.
+Regime: Bullish (Nifty +0.8%, VIX 14.85, DII net +₹1,272 mn). Stance: selective_aggressive. Top ideas: KOVAI, TRIGYN, AXISBANK, AFIL, KAMDHENU – all with Parkhu scores >80 and 2R targets. Open positions hitting T2/T1 require trailing stops and partial adds (GLENMARK, ICICIBANK, KOTAKBANK, LAURUSLABS, MAHABANK). Caveats: Scores provisional (35% missing data), governance data absent, risk‑reward filter limited, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015. (NAZARA) — Regulatory disclosure under LODR can signal potential compliance or financial issues, raising investor concern and potentially triggering volatility across tech and broader equity markets.
-2. **[high]** Declaration of Commercial Operation of NTPC Renewable Energy Limited, A Wholly Owned Subsidiary Of NTPC Green Energy Limited W.E.F. 00:00 Hrs Of 12.12.2026. (NTPCGREEN) — Operational commencement of a major renewable project boosts the renewable energy sector, supports green‑investment sentiment, and can lift sector indices and overall market confidence.
-3. **[high]** Commencement of commercial production/operations (JNPR) — Start of commercial production signals revenue generation for a renewable energy firm, strengthening the renewable sector and potentially lifting related stocks and indices.
-4. **[medium]** Bagging/Receiving of orders/contracts (JNPR) — Securing a power purchase agreement with Gujarat Urja Vikas Nigam provides long‑term revenue certainty for the company, supporting its valuation and the broader renewable energy sector.
-5. **[medium]** Closure of Buy Back (MEDIASSIST) — The buyback reduces share count, improving EPS and potentially boosting the stock price, which can positively influence the healthcare sector index.
-6. **[medium]** Outcome of Board Meeting (SWARAJ) — Issuing warrants convertible into equity can dilute existing shareholders and affect valuation, creating moderate market sentiment shifts within the industrial sector.
+1. **[high]** Updates (ONMOBILE) — Cyber‑security breach at a major telecom operator raises systemic risk concerns, potentially triggering sell‑offs in the tech sector and increasing market volatility.
+2. **[medium]** Updates (NAZARA) — Regulatory disclosure under SEBI LODR indicates possible compliance or financial issues, affecting investor confidence and could lead to a sell‑off in the gaming/tech sector.
+3. **[medium]** Closure of Buy Back (MEDIASSIST) — Buyback completion signals strong cash flow and may lift the healthcare index, but also reduces future upside for investors, influencing sector sentiment.
+4. **[low]** General Updates (UNICHEMLAB) — Product recall by a pharma subsidiary may affect the company’s stock but has limited spill‑over to the broader market.
+5. **[low]** General Updates (J&KBANK) — GST demand notice is routine and unlikely to impact market indices.
 
 ## Deep-dive URLs (after push)
 
