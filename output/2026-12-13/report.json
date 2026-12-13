@@ -5,8 +5,8 @@
   "is_trading_day": false,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-13",
-  "generated_at_ist": "2026-12-13T06:11:06.953276+05:30",
-  "duration_seconds": 412.2,
+  "generated_at_ist": "2026-12-13T18:09:41.479742+05:30",
+  "duration_seconds": 335.1,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
@@ -14,22 +14,22 @@
       "agent": "tradingview",
       "status": "ok",
       "rows": 3244,
-      "seconds": 3.7
+      "seconds": 3.8
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14598,
-      "cache_rows": 8041717,
+      "rows": 14602,
+      "cache_rows": 8041720,
       "symbols": 2931,
-      "failed": 43,
+      "failed": 44,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2530,
-      "cold": 439,
+      "warm": 2533,
+      "cold": 440,
       "new_symbols": 45,
       "retries": 2,
-      "seconds": 190.2
+      "seconds": 257.0
     },
     {
       "agent": "earnings",
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.4
+      "seconds": 0.8
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 0.8
+      "seconds": 1.5
     },
     {
       "agent": "smartmoney",
-      "status": "partial",
-      "rows": 0,
-      "seconds": 26.4
+      "status": "ok",
+      "rows": 3,
+      "seconds": 4.3
     },
     {
       "agent": "options",
-      "status": "partial",
-      "rows": 0,
-      "seconds": 26.3
+      "status": "ok",
+      "rows": 2,
+      "seconds": 5.2
     },
     {
       "agent": "derivatives",
-      "status": "error",
-      "rows": 0,
-      "seconds": 38.4
+      "status": "ok",
+      "rows": 467,
+      "seconds": 5.3
     },
     {
       "agent": "stock_options",
@@ -77,27 +77,27 @@
     },
     {
       "agent": "delivery",
-      "status": "partial",
-      "rows": 0,
-      "seconds": 63.3
+      "status": "ok",
+      "rows": 2417,
+      "seconds": 5.6
     },
     {
       "agent": "corpactions",
-      "status": "partial",
-      "rows": 0,
-      "seconds": 14.2
+      "status": "ok",
+      "rows": 500,
+      "seconds": 3.3
     },
     {
       "agent": "news",
-      "status": "partial",
-      "rows": 0,
-      "seconds": 14.4
+      "status": "ok",
+      "rows": 20,
+      "seconds": 3.2
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 2.3
+      "seconds": 4.4
     },
     {
       "agent": "relative_strength",
@@ -109,12 +109,12 @@
       "agent": "event_risk",
       "status": "ok",
       "rows": 3244,
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "agent": "fno_momentum",
-      "status": "partial",
-      "rows": 0,
+      "status": "ok",
+      "rows": 216,
       "seconds": 0.1
     },
     {
@@ -131,31 +131,37 @@
     },
     {
       "agent": "news_classify",
-      "status": "partial",
-      "rows": 0,
+      "status": "ok",
+      "rows": 20,
       "seconds": 0.0
     },
     {
       "agent": "ohlc_features",
       "status": "ok",
       "rows": 2926,
-      "with_structure": 2917,
+      "with_structure": 2918,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 12.0
+      "seconds": 12.9
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3258,
+      "rows": 3256,
       "seconds": 5.2
     },
     {
       "agent": "swing_brief",
       "status": "ok",
-      "rows": 0,
-      "ideas": [],
-      "watchlist": 0,
+      "rows": 5,
+      "ideas": [
+        "KOVAI",
+        "TRIGYN",
+        "AXISBANK",
+        "AFIL",
+        "KAMDHENU"
+      ],
+      "watchlist": 3,
       "open_positions": 46,
       "needing_action": [
         "GLENMARK",
@@ -169,15 +175,15 @@
       "seconds": 0.4
     }
   ],
-  "ok": 12,
-  "partial": 8,
-  "errors": 1,
+  "ok": 20,
+  "partial": 1,
+  "errors": 0,
   "data_quality": {
     "critical_ok": true,
     "reasons": [],
-    "agents_ok": 12,
-    "agents_partial": 8,
-    "agents_error": 1
+    "agents_ok": 20,
+    "agents_partial": 1,
+    "agents_error": 0
   },
   "latest_promoted": true,
   "access_note": "Prefer output/latest/research_pack.md (or pack_url in output/index.json) for LLM review \u2014 no zip required. download_url is raw GitHub text; preview_url is the GitHub UI. Links work after this run is pushed.",
@@ -289,6 +295,10 @@
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-13/relative_strength.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-13/relative_strength.csv"
     },
+    "report.json": {
+      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-13/report.json",
+      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-13/report.json"
+    },
     "research_pack.json": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-13/research_pack.json",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-13/research_pack.json"
@@ -328,10 +338,6 @@
     "watchlist.csv": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-13/watchlist.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-13/watchlist.csv"
-    },
-    "report.json": {
-      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-13/report.json",
-      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2026-12-13/report.json"
     }
   }
 }
