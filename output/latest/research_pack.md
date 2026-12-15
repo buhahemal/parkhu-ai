@@ -1,81 +1,82 @@
-# Parkhu research pack — 2026-12-14
+# Parkhu research pack — 2026-12-15
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-14T20:23:31.991696+05:30
+- **generated_at_ist:** 2026-12-15T06:09:47.953198+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Neutral**
-- nifty: Neutral (0.04%)
-- india_vix: 14.97 (Medium)
+- market_regime: **Bullish**
+- nifty: Bullish (0.79%)
+- india_vix: 14.85 (Medium)
 - fii_net: 1741.99 | dii_net: 812.33
 - overall_risk: Medium | global_risk: Risk-Off
 
 ## Funnel
 
-- universe: 3260
+- universe: 3262
 - trend = Bullish: 978
-- price > SMA200: 752
-- price > EMA50: 737
+- price > SMA200: 750
+- price > EMA50: 735
 - ADX14 > 25: 439
 - RSI14 in 40-80: 416
-- RS > 0 vs NIFTY and sector: 217
-- delivery% >= 40: 122
-- relative_volume >= 1: 35
-- no earnings within 21d: 35
-- event_risk_score <= 1: 35
-- TV rating not Sell: 35
+- RS > 0 vs NIFTY and sector: 219
+- delivery% >= 40: 124
+- relative_volume >= 1: 36
+- no earnings within 21d: 36
+- event_risk_score <= 1: 36
+- TV rating not Sell: 36
 
-## Survivors (top 35 of 35)
+## Survivors (top 36 of 36)
 
-- **KPRMILL** [rejected] score 88.0 — T1 needs more than 22 trading days (~1 month)
-- **MAHABANK** [idea] score 86.9 — selected as idea
 - **MANAKSTEEL** [idea] score 86.9 — selected as idea
+- **MAHABANK** [idea] score 86.8 — selected as idea
+- **KPRMILL** [rejected] score 86.6 — T1 needs more than 22 trading days (~1 month)
 - **AFIL** [idea] score 86.5 — selected as idea
 - **VIJAYA** [idea] score 83.3 — selected as idea
-- **SUNTECK** [rejected] score 82.8 — T1 needs more than 22 trading days (~1 month)
-- **HMVL** [idea] score 81.8 — selected as idea
-- **AKUMS** [rejected] score 81.7 — not selected
-- **ANGELONE** [rejected] score 81.7 — not selected
-- **NEULANDLAB** [watchlist] score 79.0 — score in Watch band (70–80)
-- **CHALET** [watchlist] score 77.3 — score in Watch band (70–80)
-- **BANKBARODA** [watchlist] score 76.9 — score in Watch band (70–80)
-- **SUPERHOUSE** [watchlist] score 76.1 — score in Watch band (70–80)
-- **ASTERDM** [watchlist] score 75.4 — score in Watch band (70–80)
-- **SONACOMS** [watchlist] score 75.1 — score in Watch band (70–80)
-- **MMFL** [watchlist] score 74.8 — score in Watch band (70–80)
-- **MSUMI** [rejected] score 71.7 — T1 needs more than 22 trading days (~1 month)
-- **M&M** [rejected] score 68.8 — T1 needs more than 22 trading days (~1 month)
-- **RBA** [rejected] score 67.8 — score below Watch band
+- **MANKIND** [idea] score 82.9 — selected as idea
+- **SUNTECK** [rejected] score 82.7 — T1 needs more than 22 trading days (~1 month)
+- **AKUMS** [rejected] score 81.8 — not selected
+- **ANGELONE** [rejected] score 81.6 — not selected
+- **MEDANTA** [rejected] score 81.2 — not selected
+- **HMVL** [rejected] score 80.4 — not selected
+- **NEULANDLAB** [watchlist] score 79.1 — score in Watch band (70–80)
+- **BANKBARODA** [watchlist] score 76.8 — score in Watch band (70–80)
+- **CHALET** [watchlist] score 75.9 — score in Watch band (70–80)
+- **ASTERDM** [watchlist] score 75.5 — score in Watch band (70–80)
+- **SONACOMS** [watchlist] score 75.2 — score in Watch band (70–80)
+- **SUPERHOUSE** [watchlist] score 74.7 — score in Watch band (70–80)
+- **MMFL** [watchlist] score 74.5 — score in Watch band (70–80)
+- **MSUMI** [rejected] score 71.8 — T1 needs more than 22 trading days (~1 month)
+- **M&M** [rejected] score 68.9 — T1 needs more than 22 trading days (~1 month)
 - **ORCHPHARMA** [rejected] score 67.1 — score below Watch band
-- **MANGLMCEM** [rejected] score 67.0 — T1 needs more than 22 trading days (~1 month)
-- **TORNTPHARM** [rejected] score 66.9 — T1 needs more than 22 trading days (~1 month)
-- **BALKRISIND** [rejected] score 65.1 — T1 needs more than 22 trading days (~1 month)
-- **ALBERTDAVD** [rejected] score 63.0 — score below Watch band
-- **DLF** [rejected] score 62.7 — score below Watch band
-- **GLENMARK** [rejected] score 62.2 — score below Watch band
-- **JKTYRE** [rejected] score 62.0 — T1 needs more than 22 trading days (~1 month)
-- **RKFORGE** [rejected] score 60.4 — score below Watch band
-- **ABINFRA** [rejected] score 59.8 — T1 needs more than 22 trading days (~1 month)
-- **UNIENTER** [rejected] score 59.1 — T1 needs more than 22 trading days (~1 month)
-- **AJAXENGG** [rejected] score 56.6 — score below Watch band
-- **DOMS** [rejected] score 55.4 — score below Watch band
+- **TORNTPHARM** [rejected] score 67.0 — T1 needs more than 22 trading days (~1 month)
+- **MANGLMCEM** [rejected] score 66.7 — T1 needs more than 22 trading days (~1 month)
+- **RBA** [rejected] score 66.4 — score below Watch band
+- **BALKRISIND** [rejected] score 65.3 — T1 needs more than 22 trading days (~1 month)
+- **ALBERTDAVD** [rejected] score 63.2 — score below Watch band
+- **GLENMARK** [rejected] score 62.3 — score below Watch band
+- **JKTYRE** [rejected] score 62.1 — T1 needs more than 22 trading days (~1 month)
+- **RKFORGE** [rejected] score 60.1 — score below Watch band
+- **ABINFRA** [rejected] score 59.4 — T1 needs more than 22 trading days (~1 month)
+- **UNIENTER** [rejected] score 58.8 — T1 needs more than 22 trading days (~1 month)
+- **AJAXENGG** [rejected] score 56.3 — score below Watch band
 - **SKFINDUS** [rejected] score 55.4 — T1 needs more than 22 trading days (~1 month)
-- **NEPHROPLUS** [rejected] score 54.4 — T1 needs more than 22 trading days (~1 month)
-- **SAFARI** [rejected] score 52.5 — T1 needs more than 22 trading days (~1 month)
+- **DOMS** [rejected] score 55.1 — score below Watch band
+- **NEPHROPLUS** [rejected] score 54.5 — T1 needs more than 22 trading days (~1 month)
+- **SAFARI** [rejected] score 52.6 — T1 needs more than 22 trading days (~1 month)
 
 ## Ideas
-
-### MAHABANK — Buy (score 86.9)
-- Bank of Maharashtra | risk_sector: Banks
-- entry 103.98 | stop 96.7 | t1 118.55 | t2 125.83 | t3 133.12 | R:R 2.0
-- qty 96 | deployed 9982.0 (9.98%) | risk ₹699.0
 
 ### MANAKSTEEL — Buy (score 86.9)
 - Manaksia Steels Ltd | risk_sector: Non-Energy Minerals
 - entry 157.26 | stop 144.68 | t1 182.42 | t2 195.0 | t3 207.58 | R:R 2.0
 - qty 63 | deployed 9907.0 (9.91%) | risk ₹793.0
+
+### MAHABANK — Buy (score 86.8)
+- Bank of Maharashtra | risk_sector: Banks
+- entry 103.98 | stop 96.7 | t1 118.55 | t2 125.83 | t3 133.12 | R:R 2.0
+- qty 96 | deployed 9982.0 (9.98%) | risk ₹699.0
 
 ### AFIL — Buy (score 86.5)
 - Akme Fintrade (India) Limited | risk_sector: Technology Services
@@ -87,18 +88,16 @@
 - entry 1632.3 | stop 1523.51 | t1 1849.89 | t2 1958.68 | t3 2067.47 | R:R 2.0
 - qty 6 | deployed 9794.0 (9.79%) | risk ₹653.0
 
-### HMVL — Buy (score 81.8)
-- Hindustan Media Ventures Limited | risk_sector: Consumer Services
-- entry 96.25 | stop 88.55 | t1 111.65 | t2 119.35 | t3 127.05 | R:R 2.0
-- qty 103 | deployed 9914.0 (9.91%) | risk ₹793.0
+### MANKIND — Buy (score 82.9)
+- Mankind Pharma Ltd. | risk_sector: Health Technology
+- entry 2805.0 | stop 2693.06 | t1 3028.89 | t2 3140.83 | t3 3252.77 | R:R 2.0
+- qty 3 | deployed 8415.0 (8.42%) | risk ₹336.0
 
 ## Open ledger
 
 - **KOTAKBANK** status=partial entry=459.0 last=522.4 mfe=17.0 mae=-4.3 opened=2026-10-29
 - **ICICIBANK** status=partial entry=1477.3 last=1678.4 mfe=14.07 mae=-2.13 opened=2026-11-05
 - **GLENMARK** status=partial entry=2481.8 last=2953.9 mfe=24.2 mae=-4.69 opened=2026-11-06
-- **ACUTAAS** status=open entry=3996.1 last=4282.0 mfe=9.66 mae=-6.9 opened=2026-11-12
-- **EMCURE** status=open entry=2302.0 last=2231.0 mfe=4.42 mae=-5.9 opened=2026-11-12
 - **HDFCAMC** status=open entry=2663.0 last=2758.0 mfe=3.74 mae=-3.27 opened=2026-11-14
 - **BANCOINDIA** status=open entry=706.35 last=771.5 mfe=18.07 mae=-5.17 opened=2026-11-17
 - **INDIANB** status=open entry=936.0 last=913.05 mfe=3.04 mae=-3.95 opened=2026-11-17
@@ -140,9 +139,12 @@
 - **VIJAYA** status=open entry=1638.7 last=1632.3 mfe=0.54 mae=-4.11 opened=2026-12-11
 - **ANGELONE** status=open entry=406.0 last=406.0 mfe=1.19 mae=-4.88 opened=2026-12-14
 - **MANAKSTEEL** status=open entry=157.26 last=157.26 mfe=1.49 mae=-3.16 opened=2026-12-14
+- **MANKIND** status=open entry=2805.0 last=2805.0 mfe=0.0 mae=0.0 opened=2026-12-15
 
 ## Needs action
 
+- **ACUTAAS**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +7.15% — capital has an opportunity cost
+- **EMCURE**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at -3.08% — capital has an opportunity cost
 - **GLENMARK**: BANK MORE — T2 REACHED — ₹2,953.90 above T2 ₹2,943.32 — trail the remainder toward T3 ₹3,097.16
 - **ICICIBANK**: BANK MORE — T2 REACHED — ₹1,678.40 above T2 ₹1,647.63 — trail the remainder toward T3 ₹1,704.41
 - **KOTAKBANK**: BANK MORE — T2 REACHED — ₹522.40 above T2 ₹520.15 — trail the remainder toward T3 ₹540.53
@@ -152,119 +154,103 @@
 
 ## Closed today
 
-- PETRONET: {'trade_id': '2026-11-11-PETRONET', 'symbol': 'PETRONET', 'company': 'Petronet Lng Limited', 'risk_sector': 'Utilities', 'date_opened': '2026-11-11', 'taken': None, 'entry': 329.8, 'stop': 314.34, 't1': 360.71, 't2': 376.17, 't3': 391.63, 'structure_invalidation': 295.71, 'horizon_days_t1': 16, 'horizon_days_t2': 22, 'score_at_open': 85.3, 'qty': 30, 'risk_rupees': 464.0, 'status': 'closed', 'last_price': 345.0, 'last_checked': '2026-12-14', 'mfe_pct': 7.16, 'mae_pct': -2.58, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 11, 'notes': None, 'date_closed': '2026-12-14', 'exit_price': 345.0, 'exit_reason': 'time_stop', 'pct_return': 4.61, 'r_multiple': 0.98, 'days_held': 23}
-- STEL: {'trade_id': '2026-11-21-STEL', 'symbol': 'STEL', 'company': 'STEL Holdings Limited', 'risk_sector': 'NBFC & Capital Markets', 'date_opened': '2026-11-21', 'taken': None, 'entry': 616.2, 'stop': 566.9, 't1': 714.79, 't2': 764.09, 't3': 813.38, 'structure_invalidation': 572.86, 'horizon_days_t1': 7, 'horizon_days_t2': 15, 'score_at_open': 82.6, 'qty': 16, 'risk_rupees': 789.0, 'status': 'closed', 'last_price': 676.05, 'last_checked': '2026-12-14', 'mfe_pct': 20.64, 'mae_pct': -1.17, 'gap_flag': False, 'hit_t1': True, 'hit_t2': False, 'reconfirmed_count': 10, 'notes': None, 'date_closed': '2026-12-14', 'exit_price': 676.05, 'exit_reason': 'time_stop', 'pct_return': 9.71, 'r_multiple': 1.21, 'days_held': 16}
+- EMCURE: {'trade_id': '2026-11-12-EMCURE', 'symbol': 'EMCURE', 'company': 'Emcure Pharmaceuticals Limited', 'risk_sector': 'Health Technology', 'date_opened': '2026-11-12', 'taken': None, 'entry': 2302.0, 'stop': 2125.82, 't1': 2654.37, 't2': 2830.55, 't3': 3006.74, 'structure_invalidation': 1966.13, 'horizon_days_t1': 16, 'horizon_days_t2': 22, 'score_at_open': 93.7, 'qty': 4, 'risk_rupees': 705.0, 'status': 'closed', 'last_price': 2231.0, 'last_checked': '2026-12-15', 'mfe_pct': 4.42, 'mae_pct': -5.9, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 13, 'notes': None, 'date_closed': '2026-12-15', 'exit_price': 2231.0, 'exit_reason': 'time_stop', 'pct_return': -3.08, 'r_multiple': -0.4, 'days_held': 23}
+- ACUTAAS: {'trade_id': '2026-11-12-ACUTAAS', 'symbol': 'ACUTAAS', 'company': 'Acutaas Chemicals Ltd', 'risk_sector': 'Health Technology', 'date_opened': '2026-11-12', 'taken': None, 'entry': 3996.1, 'stop': 3676.41, 't1': 4635.48, 't2': 4955.16, 't3': 5274.85, 'structure_invalidation': 3488.83, 'horizon_days_t1': 14, 'horizon_days_t2': 22, 'score_at_open': 86.5, 'qty': 2, 'risk_rupees': 639.0, 'status': 'closed', 'last_price': 4282.0, 'last_checked': '2026-12-15', 'mfe_pct': 9.66, 'mae_pct': -6.9, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 15, 'notes': None, 'date_closed': '2026-12-15', 'exit_price': 4282.0, 'exit_reason': 'time_stop', 'pct_return': 7.15, 'r_multiple': 0.89, 'days_held': 23}
 
 ## Swing candidates (top)
 
-- CHALET: score=14 rs_nifty=6.66 deliv=44.66
-- MMFL: score=14 rs_nifty=9.37 deliv=46.9
-- KPRMILL: score=14 rs_nifty=6.7 deliv=44.35
-- ORCHPHARMA: score=14 rs_nifty=27.33 deliv=41.7
-- AKUMS: score=14 rs_nifty=13.95 deliv=61.38
-- MAHABANK: score=14 rs_nifty=11.39 deliv=43.42
-- DLF: score=14 rs_nifty=1.78 deliv=60.73
-- TORNTPHARM: score=14 rs_nifty=6.32 deliv=61.07
-- HMVL: score=14 rs_nifty=4.39 deliv=70.77
-- MANGLMCEM: score=14 rs_nifty=0.27 deliv=43.81
-- NEPHROPLUS: score=14 rs_nifty=4.7 deliv=54.12
-- RBA: score=14 rs_nifty=5.96 deliv=42.78
-- SKFINDUS: score=14 rs_nifty=7.03 deliv=66.56
-- PARAGMILK: score=13 rs_nifty=9.43 deliv=44.08
-- TEXRAIL: score=13 rs_nifty=3.85 deliv=43.78
+- TORNTPHARM: score=14 rs_nifty=6.18 deliv=61.07
+- HMVL: score=14 rs_nifty=4.25 deliv=70.77
+- CHALET: score=14 rs_nifty=6.52 deliv=44.66
+- ORCHPHARMA: score=14 rs_nifty=27.19 deliv=41.7
+- RBA: score=14 rs_nifty=5.82 deliv=42.78
+- NEPHROPLUS: score=14 rs_nifty=4.56 deliv=54.12
+- KPRMILL: score=14 rs_nifty=6.56 deliv=44.35
+- MEDANTA: score=14 rs_nifty=3.96 deliv=58.93
+- AKUMS: score=14 rs_nifty=13.81 deliv=61.38
+- MANGLMCEM: score=14 rs_nifty=0.13 deliv=43.81
+- MMFL: score=14 rs_nifty=9.23 deliv=46.9
+- MAHABANK: score=14 rs_nifty=11.25 deliv=43.42
+- SKFINDUS: score=14 rs_nifty=6.89 deliv=66.56
+- SETL: score=13 rs_nifty=22.29 deliv=47.47
+- TTKHLTCARE: score=13 rs_nifty=10.52 deliv=56.31
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.94% (bull)
-- Hang Seng: +0.47% (bull)
-- Shanghai: +0.10% (neutral)
-- Kospi: +1.32% (bull)
-- Taiwan: +0.58% (bull)
-- ASX 200: -0.10% (neutral)
+- Nikkei: +1.24% (bull)
+- Hang Seng: -0.88% (bear)
+- Shanghai: -0.65% (bear)
+- Kospi: +0.00% (neutral)
+- Taiwan: -5.31% (bear)
+- ASX 200: -0.49% (bear)
 
 ### Europe
-- FTSE 100: -0.14% (neutral)
-- DAX: +0.30% (bull)
-- Euro Stoxx 50: +0.22% (bull)
+- FTSE 100: -0.79% (bear)
+- DAX: -1.13% (bear)
+- Euro Stoxx 50: -0.74% (bear)
 
 ### US
-- S&P 500: +0.72% (bull)
-- Nasdaq: +1.21% (bull)
-- Dow: +0.14% (neutral)
-- US VIX: -2.45% (bull)
+- S&P 500: -1.15% (bear)
+- Nasdaq: -1.18% (bear)
+- Dow: -1.01% (bear)
+- US VIX: +5.85% (bear)
 
 ### Macro
-- USDINR: -0.62% (bull)
-- Crude WTI: +1.48% (bull)
-- Brent: +1.07% (bull)
-- DXY: +0.29% (neutral)
-- US 10Y: +0.04% (neutral)
-- India ETF: -0.01% (neutral)
-- EM ETF: +0.11% (neutral)
+- USDINR: -0.39% (bull)
+- Crude WTI: +0.23% (bull)
+- Brent: -0.27% (bear)
+- DXY: +0.40% (bear)
+- US 10Y: -0.49% (bull)
+- India ETF: -0.02% (neutral)
+- EM ETF: -1.47% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** neutral
+- **stance:** selective_aggressive
 
-The Indian market remains in a neutral regime with Nifty flat and VIX at a medium 14.97. Foreign Institutional Investors are net buyers while DII remain modestly positive. Asia cues are bullish, but overall risk is medium.
+The market remains in a bullish regime with Nifty up 0.79% and a medium VIX at 14.85, indicating moderate volatility. FII inflows are strong (+₹1.74bn) while DII buying adds support. Asia cues are mixed but Europe remains bearish, keeping risk sentiment at a medium level. The funnel retained only ~30% of the universe after trend and volume filters, underscoring selectivity.
 
-- **MAHABANK** [consider_entry/high] entry=103.98 stop=96.7 t1=118.55 hold=17d — Parkhu score 86.9, 2R target (118.55) from entry 103.98, strong bank sector bias.
-- **MANAKSTEEL** [consider_entry/high] entry=157.26 stop=144.68 t1=182.42 hold=11d — Parkhu score 86.9, 2R target (182.42) from entry 157.26, solid minerals exposure.
-- **AFIL** [consider_entry/high] entry=9.4 stop=8.65 t1=11.1 hold=9d — Parkhu score 86.5, 2.26R target (11.1) from entry 9.4, attractive tech services upside.
-- **VIJAYA** [consider_entry/high] entry=1632.3 stop=1523.51 t1=1849.89 hold=16d — Parkhu score 83.3, 2R target (1849.89) from entry 1632.3, health services upside.
-- **HMVL** [consider_entry/high] entry=96.25 stop=88.55 t1=111.65 hold=8d — Parkhu score 81.8, 2R target (111.65) from entry 96.25, consumer services play.
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached (2,943.32) with price 2,953.9; trail remainder toward T3 3,097.16.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached (1,647.63) with price 1,678.4; trail remainder toward T3 1,704.41.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached (520.15) with price 522.4; trail remainder toward T3 540.53.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached (2,675.04) with price 2,775; bank part, trail rest, move stop to breakeven 2,332.
-- **ACUTAAS** [watch/medium] entry=3996.1 stop=3676.41 t1=4635.48 hold=14d — Open position up 9.66% MFE, no target hit yet.
-- **EMCURE** [watch/medium] entry=2302.0 stop=2125.82 t1=2654.37 hold=16d — MFE 4.42% modest, price below entry target.
-- **HDFCAMC** [watch/medium] entry=2663.0 stop=2525.77 t1=2937.46 hold=15d — MFE 3.74% modest, holding.
-- **BANCOINDIA** [watch/medium] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE 18.07% strong but stop not yet hit; monitor.
-- **INDIANB** [watch/medium] entry=936.0 stop=890.05 t1=1027.91 hold=16d — MFE 3.04% limited upside.
-- **KPRMILL** [watch/medium] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — MFE 4.92% modest.
-- **MAHABANK** [watch/medium] entry=103.98 stop=96.7 t1=118.55 hold=17d — Open trade at 103.98, above entry; no target reached yet.
-- **PHOENIXLTD** [watch/medium] entry=2229.0 stop=2092.99 t1=2501.03 hold=16d — MFE 15.06% but still below T2; monitor.
+- **MANAKSTEEL** [consider_entry/high] entry=157.26 stop=144.68 t1=182.42 hold=11d — Parkhu score 86.9, 2R target at 182.42, entry 157.26 aligns with sector tailwinds in non‑energy minerals.
+- **MAHABANK** [consider_entry/high] entry=103.98 stop=96.7 t1=118.55 hold=17d — Score 86.8, strong banking fundamentals, entry 103.98 with 2R target 118.55.
+- **AFIL** [consider_entry/high] entry=9.4 stop=8.65 t1=11.1 hold=9d — Score 86.5, technology services upside, entry 9.40 and RR 2.26 to 11.10.
+- **VIJAYA** [consider_entry/high] entry=1632.3 stop=1523.51 t1=1849.89 hold=16d — Score 83.3, health services growth, entry 1632.30 with 2R target 1849.89.
+- **MANKIND** [consider_entry/high] entry=2805.0 stop=2693.06 t1=3028.89 hold=16d — Score 82.9, health tech demand, entry 2805.00 and 2R target 3028.89.
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — Last price 522.4 > T2 (520.15); trail stop toward T3 540.53 as per needs_action.
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Last price 1678.4 > T2 (1647.63); trail stop toward T3 1704.41.
+- **GLENMARK** [manage_open/medium] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — Last price 2953.9 > T2 (2943.32); trail remainder toward T3 3097.16.
+- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — Last price 2775.0 > T1 (2675.04); bank part, trail rest, move stop to breakeven 2332.0.
+- **SHARDAMOTR** [manage_open/medium] entry=987.0 stop=908.04 t1=1144.92 hold=15d — Last price 1165.9 > T1 (1144.92); partial bank, trail remainder, stop to breakeven 987.0.
 
 ### AI stock reviews
 
-- **MAHABANK** [high] The stock is in a bullish trend with ADX above 40 and RSI around 65, indicating strong upward momentum. It is trading just 3.3% below its 52‑week high, offering a tight entry at 103.98 with a 2:1 reward‑to‑risk to the 118.55 target within the typical 17‑day hold period. Outperformance versus the Nifty (+11.4%) and the banking sector (+9.2%) supports a short‑term upside play.
-  - catalysts: Positive earnings surprise, RBI policy easing, Banking sector credit growth, Improved asset quality reports
-  - risks: Higher‑than‑expected credit losses, Rising interest rates, Regulatory tightening, Broader market sell‑off
-  - watch: A break below the 96.7 stop or a sharp decline in ADX below 30 would invalidate the setup; a sustained move above 118.55 confirms the target.
-- **MANAKSTEEL** [high] Manaksia Steels Ltd shows strong bullish momentum with a high ADX (≈40) and RSI above 70, indicating a robust uptrend that can be captured in a ≤1‑month swing. Its relative strength outperforms both the Nifty (≈27% excess) and the minerals sector (≈38% excess), and the stock is trading just 4% below its 52‑week high, suggesting limited upside left to run. The combination of a high Parkhu score (86.9) and solid 1‑month returns (≈29%) supports a short‑term buying bias.
-  - catalysts: Q4 earnings beat expectations, Rising steel prices on global demand, Government infrastructure spending announcements, Potential reduction in steel import duties
-  - risks: Unexpected slowdown in construction activity, Escalating raw‑material costs, Policy shift affecting non‑energy minerals, Broad market sell‑off in a neutral regime
-  - watch: A break below the stop level (144.68) or a sharp drop in ADX below 30 would invalidate the setup; a rapid decline in RSI toward 50 could also signal weakening momentum.
-- **AFIL** [high] The stock is in a bullish trend with ADX14 at 38.3 indicating strong momentum and RSI14 at 67 suggesting upward pressure. Its delivery percentage of 60% and outperformance versus Nifty (31.98%) and sector (28.96%) support a short‑term upside, while the projected target (T1=11.1) can be reached within the estimated 9‑day hold period, fitting a ≤1‑month swing.
-  - catalysts: Quarterly earnings beat, Accelerating demand for technology services in India, Positive sector rotation into tech services, Potential macro‑neutral environment sustaining VIX around 15
-  - risks: Unexpected market sell‑off lowering VIX, Sector rotation to defensive stocks, Execution shortfall on earnings guidance, Higher than expected valuation pressure
-  - watch: A break below the stop level 8.65 or a sharp drop in ADX below 25 would invalidate the setup; conversely, a sustained move above 11.1 confirms the thesis.
-- **VIJAYA** [high] Vijaya Diagnostic Centre Ltd. shows a strong bullish technical setup with ADX above 30 and RSI in the 60s, indicating momentum and room for upside. The stock is trading near its 52‑week high with a 1‑month return of 16% and a relative strength advantage over both the Nifty and its health services sector. With a target of 1849.89 against a stop at 1523.51, the risk‑reward ratio of 2.0 and an estimated 16‑day hold aligns well with a sub‑one‑month swing trade, especially in a neutral market regime and moderate VIX environment.
-  - catalysts: Sector tailwinds in health services demand, Potential new diagnostic service launches, Regulatory approvals for expanded testing capabilities, Positive earnings momentum as the next report approaches
-  - risks: Earnings miss or weaker guidance, Adverse regulatory changes affecting diagnostics, Increased competition from larger lab chains, Macro slowdown reducing discretionary health spending
-  - watch: A breach of the 1523.51 stop level or a sharp sell‑off on earnings would invalidate the trade, while a move above 1849.89 confirms the upside thesis.
-- **HMVL** [high] Hindustan Media Ventures (HMVL) shows a clear bullish setup with a strong ADX of 35, moderate RSI, and a 70% delivery ratio indicating institutional backing. The stock is 11% below its 52‑week high yet outperforms both the Nifty and its sector over the past month, delivering 6.9% in 1‑month and 21.7% in 3‑months. With a 2:1 risk‑reward target at ₹111.65 and a tight stop at ₹88.55, the trade fits a ≤1‑month swing strategy.
-  - catalysts: Upcoming earnings in 36 days, Strong institutional delivery, Positive relative strength vs Nifty & sector, High ADX confirming trend
-  - risks: Earnings miss or weak guidance, Sector slowdown in consumer services, Market volatility (VIX 14.97), Stop hit at ₹88.55
-  - watch: Watch for a break below ₹90 or failure to reach ₹100 within 10 days; a pullback beyond the 20‑day moving average would signal a potential reversal.
+- **MANAKSTEEL** [high] Manaksia Steels is in a strong bullish trend with ADX around 40 and RSI above 70, indicating robust momentum. The stock is trading near its 52‑week high with a tight stop at 144.68 and a target of 182.42, delivering roughly a 2:1 risk‑reward in about 11 days, making it suitable for a ≤1‑month swing.
+  - catalysts: Quarterly earnings beat, Higher steel demand, Favorable commodity prices
+  - risks: Price correction below support, Rising raw material costs, Regulatory slowdown in mining sector
+  - watch: A break below the stop level of 144.68 would invalidate the bullish case, while failure to breach the 170 resistance within the next 10 days would diminish upside potential.
+- **MAHABANK** [high] The stock is in a strong bullish trend with ADX ≈ 44 and RSI ≈ 65, out‑performing both Nifty and its banking peers by double‑digit percentages over the past month. With the price only 3.3% below its 52‑week high and a target of 118.55 reachable in roughly 2‑3 weeks, the setup aligns with a ≤1‑month swing trade. High delivery (43%) and a solid Parkhu score (86.8) further support short‑term upside.
+  - catalysts: Upcoming earnings release in ~2 months may reinforce momentum, RBI policy easing or credit‑growth data, Positive sector flow into banks
+  - risks: Broad market pull‑back if VIX spikes, Deterioration in asset quality or regulatory curbs, Failure to meet earnings expectations
+  - watch: A break below the stop 96.7 or a drop in ADX below 30 would invalidate the trade; a decisive move above 118.55 confirms the target.
+- **AFIL** [high] Akme Fintrade (India) Ltd is in a strong bullish trend with an ADX of 38 and RSI of 67, indicating robust momentum. The stock has outperformed both the Nifty and its technology services sector by over 30% in the past month and sits 15% below its 52‑week high, offering upside potential. With an ATR of 6% of price, the price can comfortably move to the target within a typical 9‑day swing horizon, making it a suitable ≤1‑month trade.
+  - catalysts: Q4 earnings release, Announcement of new technology service contracts, Positive sector tailwinds in technology services, Continued bullish market regime
+  - risks: Earnings miss or guidance downgrade, Regulatory changes affecting tech services, Broad market correction despite bullish regime, Potential overextension after rapid price rise
+  - watch: A break below the stop level of 8.65 or a sharp drop in ADX below 25 would invalidate the setup; sustained failure to stay above the entry price of 9.4 also signals caution.
+- **VIJAYA** [high] The stock is in a bullish trend with ADX above 30 and RSI above 60, indicating strong momentum. Entry at the current market price of 1632.3 offers a 2:1 reward‑to‑risk to the target of 1849.9 within the expected 16‑day hold, fitting a sub‑month swing. The health services sector is benefiting from rising diagnostic demand and supportive policy backdrop.
+  - catalysts: Quarterly earnings release in ~2 months boosting visibility, Government health initiatives increasing diagnostic volumes, Positive analyst upgrades reinforcing bullish bias
+  - risks: Unexpected market pullback despite low VIX, Regulatory changes affecting diagnostic pricing, Higher‑than‑expected earnings miss
+  - watch: A break below the stop level of 1523.51 or failure to hold above the 1632.3 entry would invalidate the trade; sustained price weakness could also signal a trend reversal.
+- **MANKIND** [high] Mankind Pharma shows strong bullish momentum with ADX above 40 and RSI near 70, and the price is trading just below its 52‑week high. The entry at 2805 with a 2:1 risk‑reward to the 3029 target and a 16‑day horizon fits a ≤1‑month swing in the current bullish regime.
+  - catalysts: Upcoming earnings release, Health‑tech sector tailwinds, Potential regulatory approval for new product
+  - risks: Earnings miss, Adverse regulatory action, Broad market correction
+  - watch: A break below the stop at 2693 invalidates the setup; failure to reach the 3029 target within ~20 days may signal weakening momentum.
 
 ### Claude feed
 
-Regime: Neutral | Stance: neutral | Top ideas: MAHABANK, MANAKSTEEL, AFIL, VIJAYA, HMVL | Caveats: scores provisional (65% coverage), governance data missing, risk‑reward filter limited, hold periods are estimates.
+Regime: Bullish (Nifty +0.79%, VIX medium). Stance: selective_aggressive. Top ideas: MANAKSTEEL, MAHABANK, AFIL – all high Parkhu scores (>86) with 2R targets. Caveats: 35% of score points missing, governance data absent, R:R floor applied without historic resistance, hold periods are estimates, no win‑rate history.
 
-
-## Market news (AI top impact)
-
-1. **[high]** Corporate Insolvency Resolution Process (SHRENIK) — Shrenik Limited’s insolvency may trigger asset liquidation and creditor losses, signalling distress in the manufacturing sector and potentially dragging down sector indices while raising overall risk sentiment.
-2. **[high]** Trading Window Closure (ONMOBILE) — The trading window closure due to insider‑trading regulations restricts liquidity, can cause price volatility, and may dampen investor confidence in the tech sector.
-3. **[medium]** TDS on Dividend Update (ENRIN) — Dividend tax adjustment reduces after‑tax yield for investors, affecting the valuation of Siemens Energy India and potentially influencing the broader energy sector.
-4. **[medium]** Change in Management (HDFCBANK) — Leadership change in a major bank can alter credit policy and risk appetite, impacting banking sector performance and the Nifty Bank index.
-5. **[medium]** Strategic Tie‑up with NVIDIA (LT) — L&T’s partnership with NVIDIA expands its footprint in AI/semiconductor space, boosting its valuation and positively influencing investor sentiment in the conglomerate and tech sectors.
-6. **[medium]** Government Approval for LPG Connections (TIMETECHNO) — Approval for new LPG connections increases demand for LPG cylinders, benefiting Time Technoplast and the energy sector, potentially lifting related stocks.
 
 ## Deep-dive URLs (after push)
 
@@ -277,6 +263,6 @@ Regime: Neutral | Stance: neutral | Top ideas: MAHABANK, MANAKSTEEL, AFIL, VIJAY
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-14/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-15/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
