@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-16
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-16T01:26:04.420631+05:30
+- **generated_at_ist:** 2026-12-16T06:09:29.764568+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -15,9 +15,9 @@
 ## Funnel
 
 - universe: 3252
-- trend = Bullish: 947
-- price > SMA200: 733
-- price > EMA50: 725
+- trend = Bullish: 948
+- price > SMA200: 734
+- price > EMA50: 726
 - ADX14 > 25: 427
 - RSI14 in 40-80: 400
 - RS > 0 vs NIFTY and sector: 220
@@ -29,57 +29,57 @@
 
 ## Survivors (top 39 of 39)
 
-- **HMVL** [idea] score 87.9 — selected as idea
 - **MANAKSTEEL** [idea] score 86.9 — selected as idea
+- **HMVL** [idea] score 86.5 — selected as idea
 - **TECHM** [rejected] score 86.4 — T1 needs more than 22 trading days (~1 month)
 - **EICHERMOT** [idea] score 83.9 — selected as idea
 - **SAMBHV** [idea] score 83.6 — selected as idea
 - **HDFCBANK** [rejected] score 82.1 — T1 needs more than 22 trading days (~1 month)
-- **VIJAYA** [idea] score 81.2 — selected as idea
-- **MANKIND** [rejected] score 81.1 — not selected
-- **AKUMS** [rejected] score 80.9 — not selected
-- **NEULANDLAB** [rejected] score 80.7 — unaffordable at this capital
-- **GLAXO** [rejected] score 80.5 — not selected
+- **VIJAYA** [watchlist] score 79.8 — score in Watch band (70–80)
+- **MANKIND** [watchlist] score 79.6 — score in Watch band (70–80)
+- **AKUMS** [watchlist] score 79.5 — score in Watch band (70–80)
+- **NEULANDLAB** [watchlist] score 79.3 — score in Watch band (70–80)
+- **GLAXO** [watchlist] score 79.1 — score in Watch band (70–80)
 - **LUMAXTECH** [watchlist] score 78.8 — score in Watch band (70–80)
 - **MMFL** [watchlist] score 74.8 — score in Watch band (70–80)
 - **SANSERA** [watchlist] score 74.0 — score in Watch band (70–80)
-- **ASTERDM** [watchlist] score 73.2 — score in Watch band (70–80)
 - **ASAHIINDIA** [watchlist] score 73.0 — score in Watch band (70–80)
-- **HONASA** [watchlist] score 73.0 — score in Watch band (70–80)
 - **MOTILALOFS** [watchlist] score 73.0 — score in Watch band (70–80)
 - **LT** [watchlist] score 72.0 — score in Watch band (70–80)
 - **STEL** [watchlist] score 71.9 — score in Watch band (70–80)
+- **ASTERDM** [watchlist] score 71.7 — score in Watch band (70–80)
+- **HONASA** [watchlist] score 71.6 — score in Watch band (70–80)
 - **M&M** [rejected] score 70.9 — T1 needs more than 22 trading days (~1 month)
-- **TATACONSUM** [rejected] score 70.9 — T1 needs more than 22 trading days (~1 month)
 - **POONAWALLA** [rejected] score 69.7 — score below Watch band
-- **SUNPHARMA** [rejected] score 69.6 — score below Watch band
-- **RUBICON** [rejected] score 68.0 — score below Watch band
-- **TORNTPHARM** [rejected] score 67.6 — T1 needs more than 22 trading days (~1 month)
-- **ALBERTDAVD** [rejected] score 63.1 — score below Watch band
-- **THELEELA** [rejected] score 62.2 — score below Watch band
+- **TATACONSUM** [rejected] score 69.5 — T1 needs more than 22 trading days (~1 month)
+- **SUNPHARMA** [rejected] score 68.2 — score below Watch band
+- **RUBICON** [rejected] score 66.6 — score below Watch band
+- **TORNTPHARM** [rejected] score 66.2 — T1 needs more than 22 trading days (~1 month)
+- **ALBERTDAVD** [rejected] score 61.7 — score below Watch band
 - **ABINFRA** [rejected] score 61.6 — T1 needs more than 22 trading days (~1 month)
+- **THELEELA** [rejected] score 60.8 — score below Watch band
 - **360ONE** [rejected] score 60.6 — score below Watch band
-- **GLENMARK** [rejected] score 60.1 — score below Watch band
+- **GLENMARK** [rejected] score 58.7 — score below Watch band
 - **AJAXENGG** [rejected] score 57.3 — score below Watch band
 - **SKFINDUS** [rejected] score 56.3 — T1 needs more than 22 trading days (~1 month)
-- **BIOCON** [rejected] score 55.8 — score below Watch band
 - **DOMS** [rejected] score 55.7 — T1 needs more than 22 trading days (~1 month)
-- **ITC** [rejected] score 55.3 — score below Watch band
 - **MARUTI** [rejected] score 55.0 — T1 needs more than 22 trading days (~1 month)
+- **BIOCON** [rejected] score 54.4 — score below Watch band
+- **ITC** [rejected] score 53.9 — score below Watch band
 - **PRESTIGE** [rejected] score 48.6 — score below Watch band
 - **HINDOILEXP** [rejected] score 27.9 — score below Watch band
 
 ## Ideas
 
-### HMVL — Buy (score 87.9)
-- Hindustan Media Ventures Limited | risk_sector: Consumer Services
-- entry 98.62 | stop 90.73 | t1 114.4 | t2 122.29 | t3 130.18 | R:R 2.0
-- qty 101 | deployed 9961.0 (9.96%) | risk ₹797.0
-
 ### MANAKSTEEL — Buy (score 86.9)
 - Manaksia Steels Ltd | risk_sector: Non-Energy Minerals
 - entry 165.12 | stop 151.91 | t1 191.54 | t2 204.75 | t3 217.96 | R:R 2.0
 - qty 60 | deployed 9907.0 (9.91%) | risk ₹793.0
+
+### HMVL — Buy (score 86.5)
+- Hindustan Media Ventures Limited | risk_sector: Consumer Services
+- entry 98.62 | stop 90.73 | t1 114.4 | t2 122.29 | t3 130.18 | R:R 2.0
+- qty 101 | deployed 9961.0 (9.96%) | risk ₹797.0
 
 ### EICHERMOT — Buy (score 83.9)
 - Eicher Motors Limited | risk_sector: Consumer Durables
@@ -90,11 +90,6 @@
 - Sambhv Steel Tubes Limited | risk_sector: Non-Energy Minerals
 - entry 184.54 | stop 170.9 | t1 211.81 | t2 225.45 | t3 239.08 | R:R 2.0
 - qty 54 | deployed 9965.0 (9.97%) | risk ₹737.0
-
-### VIJAYA — Buy (score 81.2)
-- Vijaya Diagnostic Centre Ltd. | risk_sector: Health Services
-- entry 1585.4 | stop 1493.09 | t1 1770.03 | t2 1862.34 | t3 1954.66 | R:R 2.0
-- qty 6 | deployed 9512.0 (9.51%) | risk ₹554.0
 
 ## Open ledger
 
@@ -146,7 +141,6 @@
 ## Needs action
 
 - **GLENMARK**: BANK MORE — T2 REACHED — ₹3,083.10 above T2 ₹2,943.32 — trail the remainder toward T3 ₹3,097.16
-- **HDFCAMC**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +1.99% — capital has an opportunity cost
 - **ICICIBANK**: BANK MORE — T2 REACHED — ₹1,667.50 above T2 ₹1,647.63 — trail the remainder toward T3 ₹1,704.41
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹516.20 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: BANK PARTIAL — T1 REACHED — ₹2,826.50 above T1 ₹2,675.04 — bank part, trail the rest, move stop to breakeven ₹2,332.00
@@ -158,103 +152,93 @@
 
 ## Swing candidates (top)
 
-- MMFL: score=14 rs_nifty=11.49 deliv=44.98
-- TORNTPHARM: score=14 rs_nifty=6.61 deliv=69.17
-- SKFINDUS: score=14 rs_nifty=5.04 deliv=84.89
-- AKUMS: score=14 rs_nifty=17.18 deliv=50.41
-- LUMAXTECH: score=14 rs_nifty=4.25 deliv=45.78
-- HMVL: score=14 rs_nifty=7.02 deliv=81.3
-- STEL: score=14 rs_nifty=9.58 deliv=83.67
-- ASAHIINDIA: score=14 rs_nifty=8.04 deliv=53.68
-- SAMBHV: score=14 rs_nifty=7.69 deliv=49.54
-- MCX: score=14 rs_nifty=7.58 deliv=39.63
-- LT: score=14 rs_nifty=0.3 deliv=53.05
 - HDFCBANK: score=14 rs_nifty=5.69 deliv=43.06
+- HMVL: score=14 rs_nifty=7.02 deliv=81.3
+- MMFL: score=14 rs_nifty=11.49 deliv=44.98
+- ASAHIINDIA: score=14 rs_nifty=8.04 deliv=53.68
+- TORNTPHARM: score=14 rs_nifty=6.61 deliv=69.17
+- MCX: score=14 rs_nifty=7.58 deliv=39.63
 - MPHASIS: score=14 rs_nifty=3.14 deliv=48.53
 - GLAXO: score=14 rs_nifty=6.11 deliv=72.44
-- ALBERTDAVD: score=13 rs_nifty=5.23 deliv=95.06
+- STEL: score=14 rs_nifty=9.58 deliv=83.67
+- LUMAXTECH: score=14 rs_nifty=4.25 deliv=45.78
+- SAMBHV: score=14 rs_nifty=7.69 deliv=49.54
+- SKFINDUS: score=14 rs_nifty=5.04 deliv=84.89
+- LT: score=14 rs_nifty=0.3 deliv=53.05
+- AKUMS: score=14 rs_nifty=17.18 deliv=50.41
+- TSFINV: score=13 rs_nifty=4.44 deliv=67.75
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.94% (bull)
+- Nikkei: -2.73% (bear)
 - Hang Seng: +0.47% (bull)
 - Shanghai: +0.10% (neutral)
-- Kospi: +1.32% (bull)
+- Kospi: -5.11% (bear)
 - Taiwan: +0.58% (bull)
-- ASX 200: -0.31% (bear)
+- ASX 200: -1.76% (bear)
 
 ### Europe
-- FTSE 100: -1.42% (bear)
-- DAX: -0.85% (bear)
-- Euro Stoxx 50: -1.10% (bear)
+- FTSE 100: -0.31% (bear)
+- DAX: +0.17% (bull)
+- Euro Stoxx 50: +0.00% (neutral)
 
 ### US
-- S&P 500: -0.68% (bear)
-- Nasdaq: -0.12% (neutral)
-- Dow: -1.19% (bear)
-- US VIX: -0.49% (bull)
+- S&P 500: -1.30% (bear)
+- Nasdaq: -0.87% (bear)
+- Dow: -1.62% (bear)
+- US VIX: +3.21% (bear)
 
 ### Macro
-- USDINR: -0.43% (bull)
-- Crude WTI: -1.96% (bear)
-- Brent: -3.62% (bear)
-- DXY: -0.17% (neutral)
-- US 10Y: -0.45% (bull)
-- India ETF: +0.08% (neutral)
-- EM ETF: -2.50% (bear)
+- USDINR: -0.21% (neutral)
+- Crude WTI: -2.03% (bear)
+- Brent: -3.55% (bear)
+- DXY: -0.11% (neutral)
+- US 10Y: -0.41% (bull)
+- India ETF: -0.13% (neutral)
+- EM ETF: -2.96% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** neutral
+- **stance:** selective_aggressive
 
-India’s equity market remains range‑bound with Nifty flat (+0.04%) and VIX at a medium 14.97. FII inflows are positive while DII stays net sellers, keeping overall risk at medium. Asian cues stay bullish while Europe is bearish, supporting a neutral stance.
+India’s market stays neutral with a flat Nifty and medium VIX. FII net buying of ~₹1 bn offsets DII net selling, keeping overall risk medium. Asian cues are bearish while Europe is mixed, limiting upside momentum.
 
-- **HMVL** [consider_entry/high] entry=98.62 stop=90.73 t1=114.4 hold=8d — Buy band, parkhu_score 87.9; entry 98.62, stop 90.73, target 114.4 offering ~2R.
-- **MANAKSTEEL** [consider_entry/high] entry=165.12 stop=151.91 t1=191.54 hold=11d — Buy band, parkhu_score 86.9; entry 165.12, stop 151.91, target 191.54 (~2R).
-- **EICHERMOT** [consider_entry/medium] entry=8460.0 stop=8093.45 t1=9193.1 hold=16d — Buy band, parkhu_score 83.9; entry 8460, stop 8093.45, target 9193.1 (~2R).
-- **SAMBHV** [consider_entry/medium] entry=184.54 stop=170.9 t1=211.81 hold=16d — Buy band, parkhu_score 83.6; entry 184.54, stop 170.9, target 211.81 (~2R).
-- **VIJAYA** [consider_entry/medium] entry=1585.4 stop=1493.09 t1=1770.03 hold=11d — Buy band, parkhu_score 81.2; entry 1585.4, stop 1493.09, target 1770.03 (~2R).
-- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — T2 reached, price 3083 > target; trail remainder toward T3, 25% MFE indicates strong upside.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T2 reached, price 1667.5 > target; trail toward T3, 14% MFE supports aggressive management.
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, price 516 > target; partial bank, move stop to breakeven 459.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, price 2826 > target; partial bank, trail remainder, stop to breakeven 2332.
-- **SHARDAMOTR** [manage_open/high] entry=987.0 stop=908.04 t1=1144.92 hold=15d — T1 reached, price 1175 > target; partial bank, trail remainder, stop to breakeven 987.
+- **MANAKSTEEL** [consider_entry/high] entry=165.12 stop=151.91 t1=191.54 hold=11d — Parkhu score 86.9, 2R target, short hold fits neutral backdrop
+- **HMVL** [consider_entry/high] entry=98.62 stop=90.73 t1=114.4 hold=8d — Parkhu score 86.5, 2R target, consumer services upside potential
+- **EICHERMOT** [consider_entry/high] entry=8460.0 stop=8093.45 t1=9193.1 hold=16d — Parkhu score 83.9, strong 2R upside in consumer durables
+- **SAMBHV** [consider_entry/high] entry=184.54 stop=170.9 t1=211.81 hold=16d — Parkhu score 83.6, 2R target, mineral sector resilience
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — MFE 17% and T1 reached; trail stop to breakeven per needs_action
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — MFE 14% and T2 reached; trail stop toward T3
+- **GLENMARK** [manage_open/high] entry=2481.8 stop=2327.96 t1=2789.48 hold=19d — MFE 25% and T2 reached; trail remainder toward T3
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — MFE 22% and T1 reached; partial bank and move stop to breakeven
+- **SHARDAMOTR** [manage_open/high] entry=987.0 stop=908.04 t1=1144.92 hold=15d — MFE 20% and T1 reached; partial bank and trail stop
 
 ### AI stock reviews
 
-- **HMVL** [high] Hindustan Media Ventures is in a bullish technical setup with ADX above 30 and RSI around 57, indicating strength without being overbought. The stock has outperformed the Nifty and its sector over the past month, trades at an 8.8% discount to its 52‑week high and offers a 2:1 risk‑reward to the first target of 114.4 within eight trading days, making it suitable for a ≤1‑month swing.
-  - catalysts: Upcoming earnings release in ~34 days, Potential rebound in advertising spend, New media partnership announcements
-  - risks: Earnings miss or guidance downgrade, Regulatory scrutiny on media sector, Broader market volatility affecting consumer services
-  - watch: A positive earnings surprise or a break above 110 would reinforce the upside, while a breach of the stop level at 90.73 or failure to hold above 100 would invalidate the trade.
-- **MANAKSTEEL** [high] Manaksia Steels shows a strong bullish technical setup with ADX above 40, RSI near 75, and a delivery rate of 79%, indicating robust buying pressure. The stock is trading at its 52‑week high, and the target of 191.54 (T1) is reachable within the projected 11‑day hold, offering a 2:1 risk‑reward. Relative strength against both Nifty and the sector further supports a short‑term upside in a neutral market regime.
-  - catalysts: Q4 earnings beat expectations, Government infrastructure spending boosting steel demand, Potential price hike in raw material costs, Positive foreign institutional inflows
-  - risks: Broad market pullback increasing VIX, Unexpected drop in steel prices, Policy slowdown on construction projects, Higher than expected input cost inflation
-  - watch: A break below the stop at 151.91 or a sharp decline in ADX below 30 would invalidate the bullish case, while a sustained move above 191.54 confirms the upside thesis.
-- **EICHERMOT** [high] Eicher Motors is in a strong bullish trend with an ADX of ~40 and a robust 12% one‑month return, offering a clear upside to the next resistance around 9193. The entry at the current 8460 price, a tight stop at 8093.45 and a 2:1 reward‑to‑risk makes it a suitable ≤1‑month swing.
-  - catalysts: Upcoming earnings in ~2 months, Potential demand pickup in commercial vehicles, Seasonal sales push in Q1
-  - risks: Earnings miss or guidance downgrade, Rising input costs or raw material price pressure, Broader market volatility if VIX spikes
-  - watch: A break below the stop at 8093.45 invalidates the trade; a decisive move above 9193.1 confirms the target and may extend the upside.
-- **SAMBHV** [high] Sambhv Steel Tubes is in a clear bullish trend with a strong ADX above 30 and RSI comfortably above 60, indicating momentum and limited downside. The stock is trading just 2.35% below its 52‑week high and offers a 2:1 risk‑reward to the first target within the typical 16‑day holding period, making it a tight‑rope swing suitable for a sub‑month timeframe.
-  - catalysts: Rising infrastructure and steel demand in India, Potential positive earnings guidance as earnings approach, Sector rotation into non‑energy minerals
-  - risks: Broader market pullback if VIX spikes, Unexpected slowdown in steel demand, Regulatory or policy changes affecting the sector
-  - watch: A break below the stop level of 170.9 or a sustained drop of RSI below 50 would invalidate the setup; weakening ADX below 25 would also signal fading momentum.
-- **VIJAYA** [high] Vijaya Diagnostic Centre shows a strong bullish setup with ADX above 30, RSI near neutral, and delivery exceeding 50%, indicating solid buying interest. It outperforms both the Nifty and its health services sector by over 10% and 5% respectively over the past month, while trading just 4.7% below its 52‑week high, offering upside potential to the 1770.03 target within the 11‑day horizon. The entry at the current price of 1585.4 with a stop at 1493.09 provides a 2:1 risk‑reward profile, making it suitable for a ≤1‑month swing.
-  - catalysts: Quarterly earnings release in ~2 months, Potential new diagnostic contracts, Favorable health policy reforms
-  - risks: Broad market pullback, Regulatory setbacks in health sector, Earnings miss or guidance downgrade
-  - watch: A break below the stop level of 1493.09 or failure to sustain above the entry price would invalidate the trade, while a strong earnings beat could accelerate the move toward target.
+- **MANAKSTEEL** [high] Manaksia Steels is in a strong bullish momentum with an ADX of 40.5 and RSI of 75, indicating a robust uptrend. The stock has outperformed both the Nifty and its sector by over 30% in the past month and is trading near its 52‑week high, making the 11‑day target of 191.54 realistic for a ≤1‑month swing.
+  - catalysts: Q4 earnings beat expectations, Accelerated infrastructure spending boosting steel demand, Favorable raw material cost outlook, Positive foreign institutional inflows
+  - risks: Softening steel demand, Rising iron ore prices, Regulatory or environmental compliance issues, Broader market sell‑off
+  - watch: A break below the stop level of 151.91 or a sharp fall in ADX below 30 would invalidate the trade; a sustained drop of RSI below 60 could also signal weakening momentum.
+- **HMVL** [high] Hindustan Media Ventures shows a strong bullish technical setup with ADX above 30, solid relative strength versus the Nifty and its sector, and a high delivery percentage indicating buying interest. The upcoming earnings in roughly a month and a clear target within the next 8‑10 trading days make it a suitable ≤1‑month swing trade.
+  - catalysts: Upcoming earnings announcement, Potential increase in advertising spend, New content or channel launches, Positive consumer services sector sentiment
+  - risks: Earnings miss or guidance downgrade, Regulatory or compliance concerns, Ad spend slowdown affecting revenue, Broader market volatility or rising VIX
+  - watch: A miss on earnings or a break below the stop level of 90.73 would invalidate the trade, while a sustained move toward the 114.4 target confirms the thesis.
+- **EICHERMOT** [high] Eicher Motors displays strong bullish momentum with ADX above 30 and RSI in the upper band, outperforming both Nifty and its sector, and a delivery percentage over 40%. The 16‑day target horizon and 2:1 reward‑to‑risk make it suitable for a ≤1‑month swing.
+  - catalysts: Upcoming earnings release, New commercial vehicle product launches, Improving consumer durables demand
+  - risks: Earnings miss, Rising input costs, Regulatory changes in automotive sector
+  - watch: A break below the stop at 8093.45 or a significant earnings miss would invalidate the trade, while a move above the T1 target of 9193.1 confirms the upside.
+- **SAMBHV** [high] The stock is in a bullish trend with ADX above 30 and RSI above 60, indicating strong momentum. Relative strength outperforms both the Nifty and sector, and the price is near its 52‑week high, supporting a short‑term upside to the T1 target within the next 2‑3 weeks.
+  - catalysts: Sustained demand in construction and infrastructure projects, Positive steel price outlook, Potential earnings guidance lift, Sector tailwinds in non‑energy minerals
+  - risks: Earnings miss when results are announced, Escalating raw material costs, Regulatory or policy headwinds, Broad market risk if VIX spikes
+  - watch: A break below the stop level of 170.9 or a sharp decline in ADX below 25 would invalidate the setup; a move above the T1 target of 211.81 confirms the thesis.
 
 ### Claude feed
 
-Regime: Neutral market, Nifty flat, VIX medium. Stance: neutral. Top ideas: HMVL, MANAKSTEEL (high conviction), EICHERMOT, SAMBHV, VIJAYA (medium). Open book actions: GLENMARK, ICICIBANK (trail to T3), KOTAKBANK, LAURUSLABS, SHARDAMOTR (partial exits, stop to breakeven). Caveats: score coverage 65%, several score components missing, R:R floor assumptions, hold periods are estimates, no win‑rate history.
+Regime: Neutral market, Medium VIX, FII net buying. Stance: selective_aggressive. Top ideas: MANAKSTEEL, HMVL, EICHERMOT, SAMBHV (high Parkhu scores, 2R targets). Open‑book actions: trail stops on KOTAKBANK, ICICIBANK, GLENMARK, LAURUSLABS, SHARDAMOTR per T1/T2 hits. Caveats: scores provisional (35% missing), governance data absent, R:R floor assumptions, no win‑rate history.
 
-
-## Market news (AI top impact)
-
-1. **[high]** Power Grid Acquisition of Pune West Power Transmission (POWERGRID) — Expands Power Grid’s transmission network, strengthens the utilities sector, and is likely to lift the NIFTY Utilities index and overall market sentiment; signals regulatory approval and growth potential for the sector.
-2. **[medium]** Hero Motors Board Meeting Outcome Risk Event (HEROMOTORS) — Risk event flagged by regulators; could indicate material changes in the company’s strategy or financials, potentially affecting the automotive sector and investor sentiment in related indices.
 
 ## Deep-dive URLs (after push)
 
