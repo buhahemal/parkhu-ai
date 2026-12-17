@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-17
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-17T02:59:17.682858+05:30
+- **generated_at_ist:** 2026-12-17T06:11:46.276253+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -134,48 +134,48 @@
 
 ## Swing candidates (top)
 
-- ORCHPHARMA: score=14 rs_nifty=10.35 deliv=43.62
-- LAURUSLABS: score=14 rs_nifty=6.54 deliv=42.94
-- TORNTPHARM: score=14 rs_nifty=7.1 deliv=50.81
-- ACE: score=14 rs_nifty=9.04 deliv=50.44
-- HONASA: score=14 rs_nifty=1.57 deliv=51.63
-- LMW: score=14 rs_nifty=3.81 deliv=46.51
-- KAMDHENU: score=14 rs_nifty=3.79 deliv=45.07
 - LT: score=14 rs_nifty=0.19 deliv=55.82
+- TORNTPHARM: score=14 rs_nifty=7.1 deliv=50.81
+- LMW: score=14 rs_nifty=3.81 deliv=46.51
+- HONASA: score=14 rs_nifty=1.57 deliv=51.63
+- ACE: score=14 rs_nifty=9.04 deliv=50.44
 - HMVL: score=14 rs_nifty=9.67 deliv=74.75
-- ABDL: score=13 rs_nifty=6.66 deliv=41.18
-- MTARTECH: score=13 rs_nifty=13.37 deliv=55.75
-- TCS: score=13 rs_nifty=2.21 deliv=55.13
-- AXISBANK: score=13 rs_nifty=4.13 deliv=55.12
-- SASKEN: score=13 rs_nifty=21.28 deliv=52.27
-- HDFCBANK: score=13 rs_nifty=6.32 deliv=59.17
+- KAMDHENU: score=14 rs_nifty=3.79 deliv=45.07
+- LAURUSLABS: score=14 rs_nifty=6.54 deliv=42.94
+- ORCHPHARMA: score=14 rs_nifty=10.35 deliv=43.62
+- DLF: score=13 rs_nifty=1.47 deliv=43.12
+- HINDOILEXP: score=13 rs_nifty=12.5 deliv=33.31
+- NIRAJISPAT: score=13 rs_nifty=12.51 deliv=45.88
+- APOLLOHOSP: score=13 rs_nifty=8.68 deliv=55.35
+- LOTUSDEV: score=13 rs_nifty=2.38 deliv=47.21
+- SHOPERSTOP: score=13 rs_nifty=7.57 deliv=58.15
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -0.83% (bear)
+- Nikkei: +1.33% (bull)
 - Hang Seng: -0.92% (bear)
 - Shanghai: -0.14% (neutral)
-- Kospi: -2.36% (bear)
+- Kospi: +2.47% (bull)
 - Taiwan: -2.50% (bear)
-- ASX 200: -1.32% (bear)
+- ASX 200: -1.01% (bear)
 
 ### Europe
-- FTSE 100: -1.02% (bear)
-- DAX: -1.27% (bear)
-- Euro Stoxx 50: -0.99% (bear)
+- FTSE 100: -1.42% (bear)
+- DAX: -0.85% (bear)
+- Euro Stoxx 50: -1.10% (bear)
 
 ### US
-- S&P 500: +1.17% (bull)
+- S&P 500: -1.30% (bear)
 - Nasdaq: +1.48% (bull)
 - Dow: +0.43% (bull)
-- US VIX: -6.61% (bull)
+- US VIX: -6.42% (bull)
 
 ### Macro
-- USDINR: -0.10% (neutral)
-- Crude WTI: +3.59% (bull)
-- Brent: +2.18% (bull)
-- DXY: +0.83% (bear)
+- USDINR: -0.19% (neutral)
+- Crude WTI: +3.48% (bull)
+- Brent: +2.06% (bull)
+- DXY: +0.82% (bear)
 - US 10Y: +1.16% (bear)
 - India ETF: -0.81% (bear)
 - EM ETF: +1.93% (bull)
@@ -186,63 +186,46 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** neutral
 
-The Indian market remains neutral with Nifty flat and VIX at a medium 14.25. FII inflows are modest while DII selling persists, and external cues from Asia and Europe are bearish. Risk is medium, suggesting selective positioning.
+The Indian market remains neutral with Nifty flat and VIX at a medium 14.25. FII inflows are positive while DII are net sellers, keeping overall risk medium. Asian cues are bullish but Europe is bearish, limiting upside. Sector bias leans toward health‑tech and consumer services.
 
-- **LAURUSLABS** [consider_entry/high] entry=2662.0 stop=2491.5 t1=3003.0 hold=16d — Parkhu score 87.7, health‑tech tailwinds, 2R target at 3003
-- **HMVL** [consider_entry/high] entry=100.0 stop=92.0 t1=116.0 hold=8d — Parkhu score 86.4, consumer services upside, 2R target at 116
-- **ACE** [consider_entry/high] entry=1321.8 stop=1244.4 t1=1476.61 hold=16d — Parkhu score 85.1, manufacturing demand, 2R target at 1476.61
-- **EIHOTEL** [consider_entry/high] entry=375.0 stop=347.67 t1=429.67 hold=16d — Parkhu score 83.6, consumer services recovery, 2R target at 429.67
-- **MANAKSTEEL** [consider_entry/high] entry=163.14 stop=150.09 t1=189.24 hold=9d — Parkhu score 83.1, non‑energy minerals demand, 2R target at 189.24
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven ₹1,477.30
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven ₹459.00
-- **LAURUSLABS** [watch/medium] entry=2662.0 stop=2491.5 t1=3003.0 hold=16d — Open position hit entry target, monitor for exit
-- **KPRMILL** [watch/medium] entry=1217.1 stop=1135.7 t1=1379.9 hold=16d — Modest MFE, still upside potential
-- **BANCOINDIA** [watch/medium] entry=706.35 stop=652.24 t1=817.0 hold=17d — Positive MFE, keep eye on price action
-- **SHARDAMOTR** [watch/medium] entry=987.0 stop=908.04 t1=1144.92 hold=15d — Strong upside, MFE 20%
-- **BANKINDIA** [watch/medium] entry=161.9 stop=153.06 t1=179.58 hold=16d — Steady move, modest MFE
-- **MEDANTA** [watch/medium] entry=1475.5 stop=1388.57 t1=1649.36 hold=16d — Healthcare exposure, slight upside
-- **APOLLOHOSP** [watch/medium] entry=9226.0 stop=8799.73 t1=10078.54 hold=17d — Healthcare, limited upside so far
-- **EICHERMOT** [watch/medium] entry=8058.5 stop=7634.82 t1=8905.86 hold=17d — Auto sector, modest gains
-- **MAHABANK** [watch/medium] entry=95.27 stop=89.98 t1=105.85 hold=16d — Banking, near breakeven
-- **PHOENIXLTD** [watch/medium] entry=2229.0 stop=2092.99 t1=2501.03 hold=16d — Industrial, MFE positive
+- **LAURUSLABS** [consider_entry/high] entry=2662.0 stop=2491.5 t1=3003.0 hold=16d — Parkhu score 87.7, entry 2662 aligns with gate criteria and offers 2R target.
+- **HMVL** [consider_entry/high] entry=100.0 stop=92.0 t1=116.0 hold=8d — Score 86.4, consumer services exposure, entry 100 with clear 2R upside.
+- **ACE** [consider_entry/high] entry=1321.8 stop=1244.4 t1=1476.61 hold=16d — Score 85.1, manufacturing sector, entry 1321.8 and 2R target.
+- **EIHOTEL** [consider_entry/high] entry=375.0 stop=347.67 t1=429.67 hold=16d — Score 83.6, consumer services, entry 375 and 2R upside.
+- **MANAKSTEEL** [consider_entry/high] entry=163.14 stop=150.09 t1=189.24 hold=9d — Score 83.1, minerals, entry 163.14 with 2R target.
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial profit taken, trail stop to breakeven 459.
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, partial profit taken, trail stop to breakeven 1477.3.
+- **BANCOINDIA** [manage_open/medium] entry=706.35 stop=652.24 t1=817.0 hold=17d — MFE 18% above entry, maintain position with stop at 652.24.
+- **SHARDAMOTR** [manage_open/medium] entry=987.0 stop=908.04 t1=1144.92 hold=15d — Strong upside (MFE 20%), consider scaling in and tighten stop.
+- **BANKINDIA** [manage_open/low] entry=161.9 stop=153.06 t1=179.58 hold=16d — Modest gain, monitor stop at 153.06.
 
 ### AI stock reviews
 
-- **LAURUSLABS** [high] Laurus Labs shows a bullish trend with ADX around 30 and RSI near 58, strong delivery at 42.9% and outperformance versus Nifty and its sector, offering a clear 2:1 risk‑reward to the 3003 target within the projected 16‑day horizon, making it suitable for a sub‑month swing.
-  - catalysts: Upcoming earnings release in ~6 weeks, Potential FDA approval for new drug, Positive sector tailwinds in health tech
-  - risks: Earnings miss could trigger sell‑off, Regulatory setbacks, Broader market volatility
-  - watch: A miss on the earnings or a sharp move below the stop at 2491.5 would invalidate the trade; a break above 3003 would confirm the upside.
-- **HMVL** [high] Hindustan Media Ventures is in a strong bullish trend with ADX above 30 and RSI near 60, outperforming both the Nifty and its consumer services sector by roughly 9% over the past month. The stock trades near a 7.5% discount to its 52‑week high and offers a clear 2:1 risk‑reward to the first target (116) from the entry (100) within an eight‑day horizon, making it ideal for a sub‑month swing.
-  - catalysts: Upcoming earnings in ~33 days, Recovery in advertising spend, Positive consumer services demand
-  - risks: Earnings miss or guidance downgrade, Regulatory or policy headwinds affecting media, Broad market sell‑off, Weakening delivery or volume trends
-  - watch: Watch the earnings release for catalyst confirmation and any breach below the stop level of 92; failure to breach 110 resistance or a sharp drop below 92 would invalidate the trade.
-- **ACE** [high] Action Construction Equipment Ltd is in a clear bullish trend with an ADX of 48 and RSI above 60, indicating strong momentum, and it is trading just 3.4% below its 52‑week high, positioning it well for a short‑term upside to the T1 target of 1476.61 within the projected 16‑day horizon. The neutral market regime and medium overall risk further support a ≤1‑month swing trade.
-  - catalysts: Quarterly earnings beat expectations, Government infrastructure spending increase, Strong order book growth
-  - risks: Earnings miss or guidance downgrade, Rising raw material costs, Broad market sell‑off
-  - watch: A break below the stop level of 1244.4 or failure to approach the T1 target within 30 days would invalidate the setup.
-- **EIHOTEL** [high] EIH Limited shows a strong bullish momentum with a high ADX of 45.6 and RSI near 75, indicating a robust uptrend that aligns with the 16‑day target horizon. The stock is outperforming both the Nifty and its sector by ~15% over the past month and is only 4.6% below its 52‑week high, suggesting limited upside left but enough room to reach the projected target within a month.
-  - catalysts: Seasonal increase in hotel bookings during upcoming holiday period, Positive earnings outlook as the next results are due in ~2 months, Improving consumer sentiment in the travel sector
-  - risks: RSI in overbought territory could trigger a pullback, Potential profit‑taking near the 52‑week high, Macro slowdown affecting discretionary travel spending
-  - watch: A break below the stop level of 347.67 or a failure to sustain above the 430 resistance would invalidate the trade; a sharp decline in ADX or a drop in delivery percentage could also signal weakening momentum.
-- **MANAKSTEEL** [high] Manaksia Steels Ltd is in a strong bullish trend with an ADX of 41.6 and RSI of 72, indicating robust momentum. The stock outperforms both the Nifty and its sector by over 25% and 36% respectively, and trades just 5% below its 52‑week high, offering upside potential. With a target of 189.24 reachable in about nine days, the setup aligns with a ≤1‑month swing trade horizon.
-  - catalysts: Quarterly earnings beat expectations, Recovery in steel demand, Favorable raw‑material pricing, Positive sector sentiment
-  - risks: Raw‑material cost surge, Policy or regulatory slowdown, Technical overbought reversal, Broader market volatility
-  - watch: A break below the stop level of 150.09 or failure to sustain above the entry around 163 would invalidate the trade; a sharp drop in RSI or a sudden market sell‑off would also be a cue to exit.
+- **LAURUSLABS** [high] The stock is in a bullish trend with ADX ~30 and RSI ~58, indicating strong momentum. Relative strength outperforms Nifty and its sector, and the upcoming earnings in ~42 days provide a clear catalyst within a one‑month horizon. The entry at the current market price aligns with a risk‑reward target of 2:1, making it suitable for a short‑term swing.
+  - catalysts: Upcoming earnings announcement, Potential drug approval news, Sector tailwinds in health tech, Positive analyst upgrades
+  - risks: Earnings miss or guidance downgrade, Regulatory setbacks on product pipeline, Broad market sell‑off if VIX spikes, Sector rotation away from health tech
+  - watch: A breach of the stop at 2491.5 or a weak earnings surprise would invalidate the trade; conversely, the price approaching the T1 target of 3003 signals success.
+- **HMVL** [high] Hindustan Media Ventures Ltd shows a bullish technical setup with a strong ADX above 30 and RSI in the mid‑50s, indicating momentum without being overbought. The stock is trading at its entry level of 100 and targets 116 within the next eight trading days, delivering a 2:1 reward‑to‑risk ratio suitable for a sub‑month swing. Upcoming earnings in 33 days and a solid delivery percentage of 74.75% add fundamental upside, while the neutral market regime and moderate VIX support a short‑term rally.
+  - catalysts: Q4 earnings release, Improved advertising spend in consumer services, Positive regulatory news for media sector, Sector rotation into consumer services
+  - risks: Earnings miss or guidance downgrade, Rising market volatility (VIX), Sector rotation out of consumer services, Unexpected macro slowdown
+  - watch: A break below the stop level of 92 would invalidate the trade, while failure to breach the 110 mark by day 10 may signal weakening momentum.
+- **ACE** [high] Action Construction Equipment Limited is in a strong bullish trend with a high ADX indicating robust momentum and a RSI comfortably above 60, suggesting continued upside potential. The stock is trading near its 52‑week high and outperforms both the Nifty and its sector, supporting a short‑term swing play within the next month. With a risk‑reward profile of 2:1 and an expected hold time of about two weeks, the setup aligns well with a ≤1‑month swing horizon.
+  - catalysts: Infrastructure spending boost, Positive earnings surprise, Order‑book expansion, Sector tailwinds
+  - risks: Broader market pullback, Earnings miss, Policy slowdown on construction, Competitive pricing pressure
+  - watch: A break below the stop level (1244.4) or failure to sustain above the entry price would invalidate the trade; a sharp move past the target (1476.6) could trigger an early exit.
+- **EIHOTEL** [high] EIH Limited shows a strong bullish trend with an ADX above 45 and RSI near 75, indicating momentum that can sustain a short‑term upside. The stock is trading near its 52‑week high with a modest 4.65% gap, and the target of 429.67 is reachable within the 16‑day hold horizon, fitting a ≤1‑month swing.
+  - catalysts: Upcoming earnings in ~56 days may beat expectations, Seasonal travel demand boosting hotel occupancy, Positive consumer services sentiment in a neutral market regime
+  - risks: Broader macro slowdown affecting discretionary spending, Competitive pressure from larger hotel chains, Regulatory changes impacting hospitality operations
+  - watch: A miss on earnings or a sharp pullback below the 347.67 stop would invalidate the trade; sustained price action below the 375 entry level also signals weakening momentum.
+- **MANAKSTEEL** [high] Manaksia Steels is in a strong bullish trend with ADX above 40 and RSI near 72, indicating robust momentum. Its relative strength outperforms both the Nifty and the sector, and the 9‑day hold estimate aligns with a short‑term swing. The entry at the current market price offers a 2:1 reward‑to‑risk to the first target, making it suitable for a ≤1‑month trade.
+  - catalysts: Quarterly earnings beat, Rising steel demand from infrastructure projects, Favorable raw‑material cost outlook
+  - risks: Slower construction activity, Unexpected raw‑material price spikes, Policy or regulatory changes affecting steel sector
+  - watch: A break below the stop at 150.09 or a sharp drop in ADX below 30 would invalidate the setup; watch for RSI falling below 60 as a momentum warning.
 
 ### Claude feed
 
-Regime: Neutral market, Nifty flat, VIX medium. Stance: neutral. Top ideas: LAURUSLABS, HMVL, ACE, EIHOTEL, MANAKSTEEL – all high conviction 2R entries. Open book actions: ICICIBANK and KOTAKBANK require trailing stops after T1 hit. Caveats: Scores provisional (65% coverage), missing promoter data, R:R not independently filtered, hold periods are estimates.
+Regime: Neutral market, Nifty flat, VIX 14.25 (Medium). Stance: neutral. Top ideas: LAURUSLABS, HMVL, ACE, EIHOTEL, MANAKSTEEL. Caveats: Scores provisional (35% missing), governance data absent, risk‑reward floor applied mechanically, hold periods are estimates, no win‑rate history.
 
-
-## Market news (AI top impact)
-
-1. **[high]** GMR Power And Urban Infra Limited Incorporates Step-Down Wholly Owned Subsidiary (GMRP&UI) — Signals expansion and potential revenue diversification in the infrastructure sector, likely to lift the NIFTY Infra index and boost investor sentiment.
-2. **[high]** Max Healthcare Institute Limited Announces Regulatory Update under SEBI Listing Regulations (MAXHEALTH) — Major healthcare player; regulatory disclosures can influence sector valuation and affect the NIFTY Healthcare index.
-3. **[medium]** Shadowfax Technologies Limited Reports Pendency of Litigation (SHADOWFAX) — Litigation risk may weigh on logistics sector and increase perceived risk, impacting the NIFTY Logistics index.
-4. **[medium]** CESC Limited Provides Regulatory Update under SEBI Listing Regulations (CESC) — Updates in the power sector can affect the utilities segment and influence the NIFTY Utilities index.
-5. **[medium]** Arkade Developers Limited Announces Acquisition of Units in Sahar CHSL (ARKADE) — Acquisition in real estate may boost the property sector and impact the NIFTY Property index.
-6. **[medium]** KWIL Limited Announces Acquisition of Shares in SKKY Desserts Private Limited (KWIL) — Share acquisition in consumer goods can affect the NIFTY FMCG index and investor sentiment in the sector.
-7. **[medium]** Honasa Pharmacy Limited Announces Step-Down Subsidiary Incorporation (HONASA) — Corporate restructuring in pharma may influence the NIFTY Pharma index and investor expectations.
 
 ## Deep-dive URLs (after push)
 
