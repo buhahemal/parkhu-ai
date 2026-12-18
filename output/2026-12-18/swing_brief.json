@@ -25,24 +25,24 @@
     "best_sector_perf_1m": 4.46,
     "worst_sector": "Energy Minerals",
     "worst_sector_perf_1m": -6.41,
-    "fii_net": 1472.66,
-    "dii_net": 1350.49,
-    "crude": 80.15,
-    "crude_pct_change": -1.67,
-    "usdinr": 92.31,
-    "usdinr_pct_change": 0.23,
-    "us_sp500_pct": 3.19,
-    "us_dow_pct": 2.21,
-    "us_vix": 20.67,
-    "us_vix_pct": 1.42,
-    "dxy": 106.17,
-    "dxy_pct": 0.12,
-    "us_10y": 4.97,
+    "fii_net": 4126.17,
+    "dii_net": -150.79,
+    "crude": 81.18,
+    "crude_pct_change": -0.4,
+    "usdinr": 92.29,
+    "usdinr_pct_change": 0.22,
+    "us_sp500_pct": 1.24,
+    "us_dow_pct": 1.34,
+    "us_vix": 18.28,
+    "us_vix_pct": -10.3,
+    "dxy": 106.29,
+    "dxy_pct": 0.22,
+    "us_10y": 4.98,
     "asia_cue": "Bullish",
     "europe_cue": "Bullish",
     "global_risk": "Neutral",
     "overall_risk": "Low",
-    "generated_at_ist": "2026-12-18T18:10:43.096643+05:30"
+    "generated_at_ist": "2026-12-18T23:27:29.550656+05:30"
   },
   "funnel": [
     {
@@ -692,7 +692,6 @@
         "SRD",
         "ARROWGREEN",
         "AETHER",
-        "CHOICEIN",
         "OBEROIRLTY",
         "VIJAYA",
         "SAILIFE",
@@ -704,7 +703,8 @@
         "NITINSPIN",
         "TPLPLASTEH",
         "PNB",
-        "KEN"
+        "KEN",
+        "KOPRAN"
       ],
       "survivor_symbols_truncated": true,
       "dropped_symbols_truncated": true
@@ -1441,10 +1441,10 @@
         "composite_factor_rank": 77.0,
         "risk_score": 60,
         "in_oi_spurt": true,
-        "oi_change_pct": 7.13,
+        "oi_change_pct": 0.2,
         "tech_rating": "Strong buy",
-        "analyst_rec": 1.541667,
-        "price_target_avg": 381.2,
+        "analyst_rec": 1.54,
+        "price_target_avg": 381.923077,
         "days_to_earnings": 54.0,
         "trend_score": 100.0,
         "momentum_score": 100,
@@ -2567,6 +2567,26 @@
         "score_now": null
       },
       {
+        "symbol": "NYKAA",
+        "date_opened": "2026-12-18",
+        "status": "open",
+        "entry": 385.0,
+        "stop": 365.19,
+        "t1": 424.62,
+        "price": 385.0,
+        "pct": 0.0,
+        "r_multiple": 0.0,
+        "days_held": 0,
+        "horizon_t1": 16,
+        "mfe_pct": 0.52,
+        "mae_pct": -1.94,
+        "gap_flag": false,
+        "action": "HOLD",
+        "detail": "+0.00% (+0.00R), 0d held, ~16d left to the T1 horizon",
+        "score_at_open": 84.1,
+        "score_now": null
+      },
+      {
         "symbol": "OBEROIRLTY",
         "date_opened": "2026-11-27",
         "status": "open",
@@ -2707,6 +2727,26 @@
         "score_now": null
       },
       {
+        "symbol": "SBCL",
+        "date_opened": "2026-12-18",
+        "status": "open",
+        "entry": 1259.9,
+        "stop": 1159.11,
+        "t1": 1461.48,
+        "price": 1259.9,
+        "pct": 0.0,
+        "r_multiple": 0.0,
+        "days_held": 0,
+        "horizon_t1": 12,
+        "mfe_pct": 0.72,
+        "mae_pct": -5.21,
+        "gap_flag": false,
+        "action": "HOLD",
+        "detail": "+0.00% (+0.00R), 0d held, ~12d left to the T1 horizon",
+        "score_at_open": 84.2,
+        "score_now": null
+      },
+      {
         "symbol": "SUDEEPPHRM",
         "date_opened": "2026-12-03",
         "status": "open",
@@ -2785,14 +2825,13 @@
     }
   },
   "ledger": {
-    "opened": [
-      "SBCL",
-      "NYKAA"
-    ],
+    "opened": [],
     "reconfirmed": [
       "HMVL",
       "MANAKSTEEL",
-      "AVTNPL"
+      "AVTNPL",
+      "SBCL",
+      "NYKAA"
     ]
   },
   "run_mode": "post_close",

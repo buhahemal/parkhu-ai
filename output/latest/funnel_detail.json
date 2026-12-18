@@ -649,7 +649,6 @@
         "SRD",
         "ARROWGREEN",
         "AETHER",
-        "CHOICEIN",
         "OBEROIRLTY",
         "VIJAYA",
         "SAILIFE",
@@ -661,7 +660,8 @@
         "NITINSPIN",
         "TPLPLASTEH",
         "PNB",
-        "KEN"
+        "KEN",
+        "KOPRAN"
       ],
       "survivor_symbols_truncated": true,
       "dropped_symbols_truncated": true

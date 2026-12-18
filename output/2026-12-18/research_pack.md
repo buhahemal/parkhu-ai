@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-18
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-18T18:11:03.410666+05:30
+- **generated_at_ist:** 2026-12-18T23:27:50.824842+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -9,7 +9,7 @@
 - market_regime: **Bullish**
 - nifty: Bullish (0.27%)
 - india_vix: 13.39 (Low)
-- fii_net: 1472.66 | dii_net: 1350.49
+- fii_net: 4126.17 | dii_net: -150.79
 - overall_risk: Low | global_risk: Neutral
 
 ## Funnel
@@ -134,8 +134,8 @@
 - **ACE** status=open entry=1321.8 last=1380.9 mfe=6.45 mae=-2.24 opened=2026-12-16
 - **EIHOTEL** status=open entry=375.0 last=362.85 mfe=0.91 mae=-4.25 opened=2026-12-16
 - **PGIL** status=open entry=1643.8 last=1697.5 mfe=3.72 mae=-4.14 opened=2026-12-17
-- **NYKAA** status=open entry=385.0 last=385.0 mfe=0.0 mae=0.0 opened=2026-12-18
-- **SBCL** status=open entry=1259.9 last=1259.9 mfe=0.0 mae=0.0 opened=2026-12-18
+- **NYKAA** status=open entry=385.0 last=385.0 mfe=0.52 mae=-1.94 opened=2026-12-18
+- **SBCL** status=open entry=1259.9 last=1259.9 mfe=0.72 mae=-5.21 opened=2026-12-18
 
 ## Needs action
 
@@ -154,107 +154,96 @@
 
 ## Swing candidates (top)
 
-- BANKBARODA: score=14 rs_nifty=8.5 deliv=57.99
-- PDSL: score=14 rs_nifty=9.39 deliv=54.63
-- CPPLUS: score=14 rs_nifty=10.79 deliv=55.17
-- BLUESTARCO: score=14 rs_nifty=8.94 deliv=56.56
-- HMVL: score=14 rs_nifty=7.89 deliv=60.39
 - 360ONE: score=14 rs_nifty=3.27 deliv=80.71
+- BLUESTARCO: score=14 rs_nifty=8.94 deliv=56.56
 - BALKRISIND: score=14 rs_nifty=2.57 deliv=63.33
-- SUNPHARMA: score=13 rs_nifty=14.16 deliv=58.88
+- CPPLUS: score=14 rs_nifty=10.79 deliv=55.17
+- BANKBARODA: score=14 rs_nifty=8.5 deliv=57.99
+- HMVL: score=14 rs_nifty=7.89 deliv=60.39
+- PDSL: score=14 rs_nifty=9.39 deliv=54.63
+- DLF: score=13 rs_nifty=1.82 deliv=71.01
+- NEPHROPLUS: score=13 rs_nifty=1.78 deliv=52.29
+- SKFINDUS: score=13 rs_nifty=14.04 deliv=60.91
+- TORNTPHARM: score=13 rs_nifty=10.77 deliv=57.88
+- AVALON: score=13 rs_nifty=20.19 deliv=43.03
 - LT: score=13 rs_nifty=2.11 deliv=63.55
-- M&M: score=13 rs_nifty=0.14 deliv=65.69
-- BSE: score=13 rs_nifty=9.72 deliv=37.5
-- TSFINV: score=13 rs_nifty=5.28 deliv=59.12
-- EIMCOELECO: score=13 rs_nifty=4.14 deliv=44.68
-- NAUKRI: score=13 rs_nifty=4.77 deliv=68.56
+- EICHERMOT: score=13 rs_nifty=5.92 deliv=69.37
 - HDFCBANK: score=13 rs_nifty=5.71 deliv=64.45
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.20% (bull)
-- Hang Seng: +0.61% (bull)
-- Shanghai: +0.10% (neutral)
-- Kospi: -0.06% (neutral)
-- Taiwan: +0.44% (bull)
+- Nikkei: +2.99% (bull)
+- Hang Seng: -0.38% (bear)
+- Shanghai: -0.17% (bear)
+- Kospi: +2.26% (bull)
+- Taiwan: +3.80% (bull)
 - ASX 200: +0.73% (bull)
 
 ### Europe
-- FTSE 100: +0.37% (bull)
-- DAX: +0.73% (bull)
-- Euro Stoxx 50: +0.68% (bull)
+- FTSE 100: +0.84% (bull)
+- DAX: +1.15% (bull)
+- Euro Stoxx 50: +1.15% (bull)
 
 ### US
-- S&P 500: +3.19% (bull)
-- Nasdaq: +4.14% (bull)
-- Dow: +2.21% (bull)
-- US VIX: +1.42% (bear)
+- S&P 500: +1.24% (bull)
+- Nasdaq: +1.25% (bull)
+- Dow: +1.34% (bull)
+- US VIX: -10.30% (bull)
 
 ### Macro
-- USDINR: +0.23% (neutral)
-- Crude WTI: -1.67% (bear)
-- Brent: -2.79% (bear)
-- DXY: +0.12% (neutral)
-- US 10Y: +1.55% (bear)
-- India ETF: +0.40% (bull)
-- EM ETF: +3.01% (bull)
+- USDINR: +0.22% (neutral)
+- Crude WTI: -0.40% (bear)
+- Brent: -1.67% (bear)
+- DXY: +0.22% (neutral)
+- US 10Y: +0.16% (neutral)
+- India ETF: +0.07% (neutral)
+- EM ETF: -0.75% (bear)
 
 
 ## Groq desk note
 
-- **model:** openai/gpt-oss-20b (fallback)
+- **model:** openai/gpt-oss-120b
 - **stance:** selective_aggressive
 
-Bullish market with Nifty up 0.27% and low VIX at 13.39, supported by strong FII and DII inflows. The regime is favorable for high‑scoring buy ideas with 2:1 risk‑reward targets. Volatility remains low, keeping downside risk manageable. Overall, the environment is conducive to selective aggressive buying.
+The Indian equity market stays bullish with Nifty up 0.27% and VIX at a low 13.4, indicating subdued volatility. FII net buying of over ₹4,100 mn supports the upside while DII remains marginally negative. Parkhu’s gate filters retain a focused set of high‑score long ideas across consumer, minerals and retail. Existing long positions are showing strong MFE, prompting partial profit‑taking.
 
-- **HMVL** [consider_entry/high] entry=101.08 stop=92.99 t1=117.25 hold=8d — Parkhu score 87.5, 2R target, bullish regime
-- **MANAKSTEEL** [consider_entry/high] entry=179.85 stop=165.46 t1=208.63 hold=11d — Parkhu score 86.4, 2R target, bullish regime
-- **AVTNPL** [consider_entry/high] entry=111.5 stop=102.58 t1=129.34 hold=15d — Parkhu score 85.3, 2R target, bullish regime
-- **SBCL** [consider_entry/high] entry=1259.9 stop=1159.11 t1=1461.48 hold=12d — Parkhu score 84.2, 2R target, bullish regime
-- **NYKAA** [consider_entry/high] entry=385.0 stop=365.19 t1=424.62 hold=16d — Parkhu score 84.1, 2R target, bullish regime
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, partial exit, trail rest, move stop to breakeven
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached, trail remainder toward T3
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, partial exit, trail rest, move stop to breakeven
+- **HMVL** [consider_entry/high] entry=101.08 stop=92.99 t1=117.25 hold=8d — Parkhu score 87.5, 2R target at 117.25, low VIX supports upside
+- **MANAKSTEEL** [consider_entry/high] entry=179.85 stop=165.46 t1=208.63 hold=11d — Parkhu score 86.4, 2R target at 208.63, bullish minerals sector
+- **AVTNPL** [consider_entry/high] entry=111.5 stop=102.58 t1=129.34 hold=15d — Parkhu score 85.3, 2R target at 129.34, consumer non‑durables strength
+- **SBCL** [consider_entry/high] entry=1259.9 stop=1159.11 t1=1461.48 hold=12d — Parkhu score 84.2, 2R target at 1461.48, minerals exposure
+- **NYKAA** [consider_entry/high] entry=385.0 stop=365.19 t1=424.62 hold=16d — Parkhu score 84.1, 2R target at 424.62, retail tailwinds
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached at 1,590.85, trail stop to breakeven 1,477.30
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached at 520.15, trail remainder toward T3 540.53
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached at 2,675.04, trail stop to breakeven 2,332.00
 
 ### AI stock reviews
 
-- **HMVL** [high] Hindustan Media Ventures Ltd shows a strong bullish technical setup with ADX above 30, RSI near 60 and delivery over 60%, out‑performing both the Nifty and its Consumer Services peers. The stock is trading near its entry of 101.08 with a target of 117.25 within eight trading days, fitting a ≤1‑month swing in the current low‑risk, bullish regime.
-  - catalysts: Q4 earnings release in ~32 days, Increasing advertising spend in Indian media, Launch of new digital content platforms, Favourable regulatory environment for media companies
-  - risks: Earnings miss or guidance downgrade, Tightening media regulations, Slower ad revenue growth due to macro slowdown, Intensifying competition from OTT players
-  - watch: A break below the stop level of 92.99 or failure to stay above the entry price would invalidate the trade; a strong earnings beat could accelerate the move toward the T1 target.
-- **MANAKSTEEL** [high] Manaksia Steels is in a strong bullish trend with ADX above 40 and RSI near 80, indicating momentum. The stock trades at its 52‑week high with a 43% one‑month return and outperforms both Nifty and its sector, fitting a short‑term swing of about 10‑12 days to the T1 target.
-  - catalysts: Quarterly earnings beat, Higher steel demand from infrastructure projects, Favorable commodity price outlook
-  - risks: Broad market pullback, Steel price decline, Rising raw material costs, Regulatory changes in mining sector
-  - watch: A break below the stop at 165.46 or a sharp drop in ADX below 30 would invalidate the trade; weakening RSI below 60 could also signal loss of momentum.
-- **AVTNPL** [high] AVT Natural Products is trading near its 52‑week high with strong bullish momentum (ADX 35) and RSI in the upper‑mid range, indicating continued upside potential over the next month. The stock outperforms both the Nifty and its consumer non‑durables sector, and its delivery percentage suggests solid buying interest, supporting a short‑term swing to the target of 129.34.
-  - catalysts: Quarterly earnings beat, Positive demand outlook for natural products, Favorable regulatory environment for consumer goods
-  - risks: Erosion of margins due to raw material cost rise, Broader market correction if VIX spikes, Execution shortfall on new product launches
-  - watch: A break below the stop at 102.58 or a reversal in ADX below 25 would invalidate the trade; sustained price above 120 strengthens the case for hitting T1.
-- **SBCL** [high] SBCL is in a strong bullish trend with ADX above 25 and RSI in the upper‑mid range, indicating solid momentum; it trades near its 52‑week high with a tight ATR, offering a favorable risk‑reward for a ≤1‑month swing.
-  - catalysts: Upcoming earnings release in ~2 weeks, Positive demand in non‑energy minerals sector, Potential new infrastructure orders
-  - risks: Earnings miss could trigger a sell‑off, Rising input costs for bimetal production, Broad market correction despite low VIX
-  - watch: Monitor earnings surprise and sector momentum; a break below the stop at 1159.11 or ADX falling below 20 would invalidate the setup.
-- **NYKAA** [high] NYKAA is in a strong bullish trend with an ADX above 30 and RSI in the upper-mid range, indicating robust momentum that can be captured in a short‑term swing. The stock is trading near its 52‑week high with a favorable risk‑reward profile (RR≈2) and a projected 16‑day hold to the first target, fitting a ≤1‑month horizon.
-  - catalysts: Festive season e‑commerce demand, Potential earnings beat in upcoming quarter, Positive retail sector sentiment
-  - risks: Earnings miss or guidance downgrade, Macro slowdown affecting consumer spending, Intensifying competition in online retail
-  - watch: A break below the stop level of 365.19 or a sharp drop in ADX below 30 would invalidate the setup; sustained price above entry with momentum staying bullish supports the thesis.
+- **HMVL** [high] Hindustan Media Ventures is in a strong bullish trend with ADX above 30 and RSI near 60, indicating momentum without being overbought. The stock trades near its 52‑week high and offers a risk‑reward of ~2:1 to the 117.25 target within 8‑10 trading days, fitting a short‑term swing.
+  - catalysts: Upcoming earnings in ~32 days, Positive media ad spend trends, Sector outperformance vs Nifty
+  - risks: Earnings miss could trigger a pullback, Higher VIX volatility, Regulatory scrutiny on media sector
+  - watch: A miss on earnings or a break below the 92.99 stop invalidates the thesis; a strong beat could accelerate the move to T1.
+- **MANAKSTEEL** [high] Manaksia Steels is in a strong bullish trend with ADX14 above 40 and RSI14 near 80, indicating momentum and strength. The stock trades at its 52‑week high with a target of 208.63 reachable within the projected 11‑day horizon, fitting a sub‑month swing. Low market volatility (VIX 13.39) and a high Parkhu score (86.4) further support a short‑term upside bias.
+  - catalysts: Quarterly earnings beat, Rising infrastructure orders, Improved steel demand outlook
+  - risks: Overbought condition may trigger pullback, Macro slowdown affecting construction, Higher raw‑material costs
+  - watch: A break below the stop level 165.46 or a sharp RSI decline below 60 would invalidate the trade; weakening ADX below 30 would also signal fading momentum.
+- **AVTNPL** [high] The stock is in a bullish trend with ADX above 35 and RSI near 66, indicating strong momentum. Relative strength outperforms Nifty (+8.18%) and the consumer non‑durables sector (+6.93%) while the market regime is bullish and VIX low, supporting a short‑term upside to the T1 target of 129.34 within the 15‑day horizon.
+  - catalysts: Quarterly earnings beat, New product launch in FMCG, Import duty reduction on raw materials, Seasonal demand surge
+  - risks: Earnings miss, Regulatory changes affecting pricing, Input cost inflation, Broad market correction
+  - watch: A break below the stop level of 102.58 would invalidate the trade; failure to stay above the 115 support may delay the target.
+- **SBCL** [high] Shivalik Bimetal Controls Ltd is in a clear bullish momentum with ADX above 25 and RSI around 66, indicating strong trend strength. The stock is delivering 46.8% of its volume, outpacing both the Nifty and its sector by over 25% in the past month, and sits just 2% below its 52‑week high, making a short‑term upside to the T1 target realistic within the 12‑day horizon. The low ATR (4.68% of price) and a tight stop at 1159.11 provide a favorable risk‑reward profile for a ≤1‑month swing.
+  - catalysts: Rising demand for non‑energy minerals, Positive metal price outlook, Upcoming sector‑wide policy support
+  - risks: Broad market pullback despite bullish regime, Unexpected drop in commodity prices, Earnings miss when results are announced
+  - watch: A break below the stop level of 1159.11 or a sharp decline in ADX below 20 would invalidate the trade, while a sustained move above the T1 target of 1461.48 would confirm the thesis.
+- **NYKAA** [high] NYKAA is in a strong bullish trend with an ADX of 39 and RSI above 60, indicating momentum, while its delivery percentage of 53.55% and outperformance versus Nifty (+5.56%) and its sector (+4.31%) support a short‑term upside. The low VIX environment and a 1‑month return of 7.5% further fit a ≤1‑month swing targeting the entry at 385 and t1 at 424.62.
+  - catalysts: Upcoming earnings in ~54 days, Festive season consumer demand surge, Expansion of product assortment, Positive retail sector sentiment
+  - risks: Earnings miss or guidance downgrade, Regulatory or tax changes affecting e‑commerce, Intensifying competition from larger players, Broader consumer spending slowdown
+  - watch: A break below the stop level of 365.19 or a failure to hold above it would invalidate the trade, as would the price stalling well short of the t1 target of 424.62 by the 16‑day horizon.
 
 ### Claude feed
 
-Regime: Bullish
-Stance: Selective Aggressive
-Top Ideas: HMVL, MANAKSTEEL, AVTNPL, SBCL, NYKAA
-Caveats: 35 of KB-14's 100 score points provisional; governance veto not applied; trade levels rebuilt; T1 exactly 2R; no real resistance levels; hold periods are estimates; no outcome history.
+Regime: Bullish; Stance: selective_aggressive; Top ideas: HMVL, MANAKSTEEL, AVTNPL, SBCL, NYKAA; Caveats: provisional scores, missing governance data, R:R floor not independently filtered.
 
-
-## Market news (AI top impact)
-
-1. **[medium]** Sky Gold & Diamonds Outlines Accelerated Growth Strategy Building on a Stronger Capital Base to Accelerate Our Next Phase of Growth (SKYGOLD) — The press release signals a strategic expansion and stronger balance sheet for a precious‑metals player, which can lift sentiment in the gold/diamond sector and add upward pressure on related indices.
-2. **[medium]** Jubilant Biosys Appoints Marcel Velterop as Chief Executive Officer effective February 1, 2027 (JUBLPHARMA) — A new CEO at a pharma‑focused firm may reshape product pipelines and growth outlook, influencing investor sentiment in the broader healthcare sector.
-3. **[medium]** ICICI Bank Files Semi‑Annual Report with Director of Kanto Regional Finance Bureau (ICICIBANK) — ICICI Bank is a bellwether for the banking sector; its semi‑annual filing provides fresh data that can affect sector weightings in the Nifty Bank index and overall market sentiment.
-4. **[low]** Insolation Energy Grants 90,000 ESOP Options (INA) — Employee stock option grants are routine but indicate confidence in the renewable‑energy firm’s future, offering a modest positive cue for the clean‑energy segment.
-5. **[low]** Amara Raja Energy & Mobility Announces Analyst/Investor Meet Schedule (ARE&M) — Upcoming investor interaction may provide guidance that could sway sentiment in the energy‑mobility space, though immediate market impact is limited.
 
 ## Deep-dive URLs (after push)
 
