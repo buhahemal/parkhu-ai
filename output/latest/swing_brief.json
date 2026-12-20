@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-19",
+  "data_date": "2026-12-20",
   "capital": 100000.0,
   "kb_version": "KB v1.0 (2026-06-21)",
   "limits": {
@@ -42,7 +42,7 @@
     "europe_cue": "Bullish",
     "global_risk": "Neutral",
     "overall_risk": "Low",
-    "generated_at_ist": "2026-12-19T18:08:47.176771+05:30"
+    "generated_at_ist": "2026-12-20T06:09:33.021661+05:30"
   },
   "funnel": [
     {
@@ -1137,7 +1137,7 @@
         "tech_rating": "Buy",
         "analyst_rec": null,
         "price_target_avg": null,
-        "days_to_earnings": 31.0,
+        "days_to_earnings": 30.0,
         "trend_score": 100.0,
         "momentum_score": 80,
         "fundamental_score": 80,
@@ -1368,7 +1368,7 @@
         "tech_rating": "Strong buy",
         "analyst_rec": 1.0,
         "price_target_avg": 1215.0,
-        "days_to_earnings": 52.0,
+        "days_to_earnings": 51.0,
         "trend_score": 100.0,
         "momentum_score": 80,
         "fundamental_score": 80,
@@ -1445,7 +1445,7 @@
         "tech_rating": "Strong buy",
         "analyst_rec": 1.54,
         "price_target_avg": 381.923077,
-        "days_to_earnings": 53.0,
+        "days_to_earnings": 52.0,
         "trend_score": 100.0,
         "momentum_score": 100,
         "fundamental_score": 60,
@@ -2836,5 +2836,5 @@
   },
   "run_mode": "post_close",
   "session_date": "2026-07-24",
-  "source_brief_date": "2026-12-19"
+  "source_brief_date": "2026-12-20"
 }
