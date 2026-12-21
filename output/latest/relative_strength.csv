@@ -1277,8 +1277,8 @@ NGLFINE,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,0.0169560
 KRISHNAGVK,Consumer Services,Hotels/Resorts/Cruise lines,NIFTY_FMCG,sector,-2.9362696029362736,-2.9362696029362736,-0.75,1.98,3.23,-2.19,-4.92,-6.17
 NELCAST,Non-Energy Minerals,Steel,NIFTY_METAL,industry,10.65608465608465,42.03056027164685,-0.75,1.98,-4.78,11.41,40.05,46.81
 SMCGLOBAL,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,2.0850512427847754,-4.821526633717738,-0.75,1.98,2.55,2.84,-6.8,-7.37
-JISLDVREQS,Producer Manufacturing,Trucks/Construction/Farm Machinery,NIFTY_INFRA,industry,1.9931662870159537,-6.718749999999996,-0.75,1.98,-2.11,2.74,-8.7,-4.61
 JISLJALEQS,Producer Manufacturing,Trucks/Construction/Farm Machinery,NIFTY_INFRA,industry,-0.23999999999999488,-5.24316109422492,-0.75,1.98,-2.11,0.51,-7.22,-3.13
+JISLDVREQS,Producer Manufacturing,Trucks/Construction/Farm Machinery,NIFTY_INFRA,industry,1.9931662870159537,-6.718749999999996,-0.75,1.98,-2.11,2.74,-8.7,-4.61
 PRIZOR,Distribution Services,Wholesale Distributors,,unmapped,-0.5833333333333334,1.3766145479265806,-0.75,1.98,,0.17,-0.6,
 PRAKASH,Non-Energy Minerals,Steel,NIFTY_METAL,industry,-5.4667788057191,-10.239574090505773,-0.75,1.98,-4.78,-4.72,-12.22,-5.46
 JNKINDIA,Producer Manufacturing,Building Products,NIFTY_INFRA,sector,-1.1134838316046474,-9.125315391084948,-0.75,1.98,-2.11,-0.36,-11.11,-7.02
@@ -1345,8 +1345,8 @@ INDIANHUME,Producer Manufacturing,Building Products,NIFTY_INFRA,sector,-4.353312
 GYFTR,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-4.47809278350515,-9.307406598208425,-0.75,1.98,2.55,-3.73,-11.29,-11.86
 YATRA,Consumer Services,Other Consumer Services,NIFTY_FMCG,sector,6.939764111204722,6.793563992007565,-0.75,1.98,3.23,7.69,4.81,3.56
 BAJEL,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,-5.6310013717421175,-13.252632242607659,-0.75,1.98,-2.11,-4.88,-15.23,-11.14
-IVALUE,Technology Services,Information Technology Services,NIFTY_IT,industry,-0.33611139692012837,23.655319148936158,-0.75,1.98,4.58,0.41,21.68,19.08
 BAFNAPH,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-2.1639344262295115,39.87499999999999,-0.75,1.98,12.39,-1.41,37.89,27.48
+IVALUE,Technology Services,Information Technology Services,NIFTY_IT,industry,-0.33611139692012837,23.655319148936158,-0.75,1.98,4.58,0.41,21.68,19.08
 PNBGILTS,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,4.999401985408452,10.441564976726648,-0.75,1.98,2.55,5.75,8.46,7.89
 EIMCOELECO,Producer Manufacturing,Trucks/Construction/Farm Machinery,NIFTY_INFRA,industry,-1.194945848375448,6.122528111671194,-0.75,1.98,-2.11,-0.44,4.14,8.23
 NELCO,Electronic Technology,Electronic Production Equipment,NIFTY_IT,sector,-5.08521165475536,-14.529702970297027,-0.75,1.98,4.58,-4.34,-16.51,-19.11
@@ -1743,8 +1743,8 @@ SADHNANIQ,Process Industries,Chemicals: Specialty,,unmapped,-9.126984126984127,-
 VIVIANA,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,0.9970674486803452,-4.333333333333339,-0.75,1.98,-2.11,1.75,-6.31,-2.22
 BRIGHTOUTD,Commercial Services,Advertising/Marketing Services,,unmapped,-4.790240999702476,-15.074309978768579,-0.75,1.98,,-4.04,-17.05,
 YOGI,Finance,Real Estate Development,NIFTY_REALTY,industry,-1.567398119122257,-3.0864197530864197,-0.75,1.98,1.2,-0.82,-5.07,-4.29
-ATLPP.E1,Transportation,Marine Shipping,,unmapped,-2.9816513761467864,9.161290322580657,-0.75,1.98,,-2.23,7.18,
 ATL,Transportation,Marine Shipping,,unmapped,-0.9583333333333351,-9.962121212121207,-0.75,1.98,,-0.21,-11.94,
+ATLPP.E1,Transportation,Marine Shipping,,unmapped,-2.9816513761467864,9.161290322580657,-0.75,1.98,,-2.23,7.18,
 TREL,Finance,Real Estate Development,NIFTY_REALTY,industry,-0.63157894736842,7.394766780432307,-0.75,1.98,1.2,0.12,5.41,6.19
 VEEGALAND,Finance,Real Estate Development,NIFTY_REALTY,industry,-8.800513149454778,2.162822447366544,-0.75,1.98,1.2,-8.05,0.18,0.96
 PARTH,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,16.676487919858573,-0.9900990099009879,-0.75,1.98,-2.11,17.43,-2.97,1.12
@@ -2452,11 +2452,11 @@ RAJPUTANA,Process Industries,Chemicals: Specialty,,unmapped,-2.0262747717657588,
 DTIL,Process Industries,Agricultural Commodities/Milling,,unmapped,0.37564766839377206,-0.04514672686231641,-0.75,1.98,,1.13,-2.03,
 TIPSFILMS,Consumer Services,Movies/Entertainment,NIFTY_FMCG,sector,-1.3108614232209828,3.015917341524701,-0.75,1.98,3.23,-0.56,1.04,-0.21
 NRVANDANA,Consumer Non-Durables,Apparel/Footwear,NIFTY_FMCG,sector,0.0,-2.857142857142857,-0.75,1.98,3.23,0.75,-4.84,-6.09
-SINGLON,Non-Energy Minerals,Steel,NIFTY_METAL,industry,2.5,2.5,-0.75,1.98,-4.78,3.25,0.52,7.28
 IPRINGLTD,Producer Manufacturing,Industrial Conglomerates,NIFTY_INFRA,sector,-4.545454545454546,-6.005221932114891,-0.75,1.98,-2.11,-3.8,-7.99,-3.9
 ONDOOR,Retail Trade,Food Retail,NIFTY_FMCG,sector,4.626830969541961,-16.589434661723818,-0.75,1.98,3.23,5.38,-18.57,-19.82
 COMFINTE,Commercial Services,Miscellaneous Commercial Services,,unmapped,-13.416815742397137,-15.384615384615383,-0.75,1.98,,-12.67,-17.36,
 MURUDCERA,Producer Manufacturing,Building Products,NIFTY_INFRA,sector,-2.9965424510180605,-7.23732549595885,-0.75,1.98,-2.11,-2.25,-9.22,-5.13
+SINGLON,Non-Energy Minerals,Steel,NIFTY_METAL,industry,2.5,2.5,-0.75,1.98,-4.78,3.25,0.52,7.28
 BAIDFIN,Finance,Finance/Rental/Leasing,NIFTY_FIN_SERVICE,industry,-0.6349206349206215,-7.305034550839094,-0.75,1.98,2.55,0.12,-9.29,-9.86
 AGOL,Consumer Durables,Other Consumer Specialties,NIFTY_AUTO,sector,-7.84313725490195,-20.608108108108105,-0.75,1.98,3.66,-7.09,-22.59,-24.27
 EXIMROUTES,Distribution Services,Wholesale Distributors,,unmapped,7.225806451612896,3.874999999999993,-0.75,1.98,,7.98,1.89,
@@ -2728,8 +2728,8 @@ LRRPL,Process Industries,Chemicals: Specialty,,unmapped,-5.369484316852735,-12.1
 KAYTEX,Process Industries,Textiles,,unmapped,1.551724137931032,-1.8333333333333357,-0.75,1.98,,2.3,-3.81,
 REXPIPES,Producer Manufacturing,Miscellaneous Manufacturing,NIFTY_INFRA,sector,-14.192037470726,-36.84936228886592,-0.75,1.98,-2.11,-13.44,-38.83,-34.74
 UTKAL,Process Industries,Containers/Packaging,,unmapped,5.106888361045127,-4.1170097508125645,-0.75,1.98,,5.86,-6.1,
-GATECH,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-3.921568627450984,-7.547169811320761,-0.75,1.98,2.55,-3.17,-9.53,-10.1
 GATECHDVR,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,0.0,-6.818181818181825,-0.75,1.98,2.55,0.75,-8.8,-9.37
+GATECH,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-3.921568627450984,-7.547169811320761,-0.75,1.98,2.55,-3.17,-9.53,-10.1
 AMDIND,Producer Manufacturing,Miscellaneous Manufacturing,NIFTY_INFRA,sector,-9.010989010989007,-5.811789038262672,-0.75,1.98,-2.11,-8.26,-7.79,-3.7
 PACIFICI,Non-Energy Minerals,Construction Materials,NIFTY_INFRA,industry,-0.7852433513593616,-4.322046006572355,-0.75,1.98,-2.11,-0.04,-6.3,-2.21
 SOMICONVEY,Producer Manufacturing,Miscellaneous Manufacturing,NIFTY_INFRA,sector,-3.9643474790474977,-5.013157894736845,-0.75,1.98,-2.11,-3.21,-6.99,-2.9
@@ -3213,48 +3213,48 @@ CMICABLES,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,2.0304
 JALAN,Transportation,Air Freight/Couriers,,unmapped,5.405405405405397,29.999999999999996,-0.75,1.98,,6.16,28.02,
 PERFECT,Consumer Services,Other Consumer Services,NIFTY_FMCG,sector,-2.702702702702705,-5.2631578947368345,-0.75,1.98,3.23,-1.95,-7.24,-8.49
 VASA,Process Industries,Textiles,,unmapped,8.064516129032258,-4.285714285714283,-0.75,1.98,,8.81,-6.27,
+KKVAPOW,Utilities,Electric Utilities,NIFTY_ENERGY,industry,-3.9872408293460926,-8.787878787878787,-0.75,1.98,-1.12,-3.24,-10.77,-7.67
+ROCKPP.E1,Distribution Services,Wholesale Distributors,,unmapped,-4.285714285714286,30.097087378640776,-0.75,1.98,,-3.54,28.12,
+HGSINDIALT,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,-9.813084112149523,-27.867320719458075,-0.75,1.98,-2.11,-9.06,-29.85,-25.76
 IGLSPIRITS,,,,unmapped,-8.485675306957715,-8.109589041095896,-0.75,1.98,,-7.74,-10.09,
+BIRDYS,Consumer Non-Durables,Food: Specialty/Candy,NIFTY_FMCG,industry,-4.285714285714286,1.6691957511380793,-0.75,1.98,3.23,-3.54,-0.31,-1.56
+DRSCARGO,Transportation,Other Transportation,,unmapped,-4.137931034482752,-4.137931034482752,-0.75,1.98,,-3.39,-6.12,
+ARISTO,Process Industries,Chemicals: Agricultural,,unmapped,-6.822033898305083,-13.391098857818038,-0.75,1.98,,-6.07,-15.37,
+ISHAN,Distribution Services,Wholesale Distributors,,unmapped,0.0,-9.090909090909099,-0.75,1.98,,0.75,-11.07,
 SUMEDHA,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-5.350000000000001,-18.29952524816574,-0.75,1.98,2.55,-4.6,-20.28,-20.85
-TRIVENIPT,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,-5.392107641329444,-3.64082634485579,-0.75,1.98,-2.11,-4.64,-5.62,-1.53
-APOORVA,Finance,Financial Conglomerates,NIFTY_FIN_SERVICE,industry,-0.3663003663003715,-0.1834862385321127,-0.75,1.98,2.55,0.38,-2.16,-2.73
-NEPHROCARE,Health Services,Medical/Nursing Services,NIFTY_PHARMA,industry,0.34924330616996174,-9.263157894736839,-0.75,1.98,12.39,1.1,-11.24,-21.65
-ENSER,Commercial Services,Miscellaneous Commercial Services,,unmapped,-13.586956521739122,-39.543726235741445,-0.75,1.98,,-12.84,-41.52,
-MOXSH,Technology Services,Internet Software/Services,NIFTY_IT,industry,-6.5905552672547945,-14.285714285714286,-0.75,1.98,4.58,-5.84,-16.27,-18.87
 INVICTA,Health Services,Medical/Nursing Services,NIFTY_PHARMA,industry,9.066487575554063,8.26666666666667,-0.75,1.98,12.39,9.82,6.29,-4.12
-BMISL,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,17.718080289767578,-1.115618661257601,-0.75,1.98,-2.11,18.47,-3.1,0.99
-ENNATURE,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-11.360714285714286,38.53753837566285,-0.75,1.98,12.39,-10.61,36.56,26.15
 SAIFL,Finance,Financial Conglomerates,NIFTY_FIN_SERVICE,industry,-5.74712643678161,1.2345679012345636,-0.75,1.98,2.55,-5.0,-0.75,-1.32
 SRIKPRIND,Non-Energy Minerals,Construction Materials,NIFTY_INFRA,industry,-3.3535353535353467,-6.562499999999998,-0.75,1.98,-2.11,-2.6,-8.54,-4.45
-JFLLIFE,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-11.3744075829384,-24.291497975708502,-0.75,1.98,12.39,-10.62,-26.27,-36.68
-ADVIKCA,Finance,Investment Managers,NIFTY_FIN_SERVICE,industry,-2.469135802469138,-8.139534883720923,-0.75,1.98,2.55,-1.72,-10.12,-10.69
-KKVAPOW,Utilities,Electric Utilities,NIFTY_ENERGY,industry,-3.9872408293460926,-8.787878787878787,-0.75,1.98,-1.12,-3.24,-10.77,-7.67
-ISHAN,Distribution Services,Wholesale Distributors,,unmapped,0.0,-9.090909090909099,-0.75,1.98,,0.75,-11.07,
-BIRDYS,Consumer Non-Durables,Food: Specialty/Candy,NIFTY_FMCG,industry,-4.285714285714286,1.6691957511380793,-0.75,1.98,3.23,-3.54,-0.31,-1.56
-COREIN,Commercial Services,Personnel Services,,unmapped,-0.948022229486753,16.53846153846154,-0.75,1.98,,-0.2,14.56,
-RFBL,Process Industries,Containers/Packaging,,unmapped,1.694915254237288,29.58963282937365,-0.75,1.98,,2.44,27.61,
-UMA,Process Industries,Containers/Packaging,,unmapped,6.312292358803981,-8.571428571428571,-0.75,1.98,,7.06,-10.55,
-ARHAM,Consumer Durables,Electronics/Appliances,NIFTY_AUTO,sector,-7.798440311937615,-4.625298329355608,-0.75,1.98,3.66,-7.05,-6.61,-8.29
-HEGRAPHITE,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,3.7396963123644174,1.8398637137989702,-0.75,1.98,-2.11,4.49,-0.14,3.95
-BMLL,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-2.5806451612903225,2.3728813559322033,-0.75,1.98,12.39,-1.83,0.39,-10.02
 STRIDERS,Consumer Durables,Recreational Products,NIFTY_AUTO,sector,-4.545454545454546,3.2448377581120913,-0.75,1.98,3.66,-3.8,1.26,-0.42
-AILIMITED,Transportation,Other Transportation,,unmapped,0.0,-12.68882175226587,-0.75,1.98,,0.75,-14.67,
-GREENLEAF,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,-3.4042553191489393,-8.513853904282119,-0.75,1.98,-2.11,-2.65,-10.49,-6.4
-SARTELE,Finance,Finance/Rental/Leasing,NIFTY_FIN_SERVICE,industry,6.073567151411457,-15.875169606512893,-0.75,1.98,2.55,6.82,-17.86,-18.43
-HGSINDIALT,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,-9.813084112149523,-27.867320719458075,-0.75,1.98,-2.11,-9.06,-29.85,-25.76
-KJMCFIN,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,3.828863742055493,-6.95929990276426,-0.75,1.98,2.55,4.58,-8.94,-9.51
-ROCKPP.E1,Distribution Services,Wholesale Distributors,,unmapped,-4.285714285714286,30.097087378640776,-0.75,1.98,,-3.54,28.12,
-ACETEC,Commercial Services,Miscellaneous Commercial Services,,unmapped,-3.4642857142857104,-8.620689655172413,-0.75,1.98,,-2.71,-10.6,
-KDL,Communications,Specialty Telecommunications,,unmapped,1.4051522248243427,-2.914798206278036,-0.75,1.98,,2.16,-4.89,
-APSISAERO,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,20.828343313373257,14.94351087059718,-0.75,1.98,-2.11,21.58,12.96,17.05
-GURUNANAK,Producer Manufacturing,Trucks/Construction/Farm Machinery,NIFTY_INFRA,industry,1.6981132075471672,-12.783171521035598,-0.75,1.98,-2.11,2.45,-14.76,-10.67
-MAXENGS,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,-8.485339818943396,12.883333333333326,-0.75,1.98,-2.11,-7.74,10.9,14.99
-ARISTO,Process Industries,Chemicals: Agricultural,,unmapped,-6.822033898305083,-13.391098857818038,-0.75,1.98,,-6.07,-15.37,
-SAICAPI,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-2.347222222222219,-3.6651366719188836,-0.75,1.98,2.55,-1.6,-5.65,-6.22
-TIMESCAN,Transportation,Air Freight/Couriers,,unmapped,-3.5294117647058822,-3.981264637002348,-0.75,1.98,,-2.78,-5.96,
-DRSCARGO,Transportation,Other Transportation,,unmapped,-4.137931034482752,-4.137931034482752,-0.75,1.98,,-3.39,-6.12,
-SFABTECH,Producer Manufacturing,Metal Fabrication,NIFTY_INFRA,industry,11.499999999999996,11.499999999999996,-0.75,1.98,-2.11,12.25,9.52,13.61
-WALPAR,Health Technology,Pharmaceuticals: Other,NIFTY_PHARMA,industry,26.995305164319248,31.951219512195127,-0.75,1.98,12.39,27.75,29.97,19.56
-GKWLIMITED,Transportation,Other Transportation,,unmapped,-0.006060238773402161,0.4505052964811939,-0.75,1.98,,0.74,-1.53,
 AGASTYAEN,Process Industries,Chemicals: Specialty,,unmapped,6.025428413488115,-19.966617984560816,-0.75,1.98,,6.78,-21.95,
-TIERAMET,Non-Energy Minerals,Other Metals/Minerals,NIFTY_METAL,industry,-20.668896321070235,-20.668896321070235,-0.75,1.98,-4.78,-19.92,-22.65,-15.89
+SFABTECH,Producer Manufacturing,Metal Fabrication,NIFTY_INFRA,industry,11.499999999999996,11.499999999999996,-0.75,1.98,-2.11,12.25,9.52,13.61
+NEPHROCARE,Health Services,Medical/Nursing Services,NIFTY_PHARMA,industry,0.34924330616996174,-9.263157894736839,-0.75,1.98,12.39,1.1,-11.24,-21.65
 AHIMSA,Process Industries,Containers/Packaging,,unmapped,5.000000000000005,5.000000000000005,-0.75,1.98,,5.75,3.02,
+HEGRAPHITE,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,3.7396963123644174,1.8398637137989702,-0.75,1.98,-2.11,4.49,-0.14,3.95
+RFBL,Process Industries,Containers/Packaging,,unmapped,1.694915254237288,29.58963282937365,-0.75,1.98,,2.44,27.61,
+SAICAPI,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-2.347222222222219,-3.6651366719188836,-0.75,1.98,2.55,-1.6,-5.65,-6.22
+ADVIKCA,Finance,Investment Managers,NIFTY_FIN_SERVICE,industry,-2.469135802469138,-8.139534883720923,-0.75,1.98,2.55,-1.72,-10.12,-10.69
+GREENLEAF,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,-3.4042553191489393,-8.513853904282119,-0.75,1.98,-2.11,-2.65,-10.49,-6.4
+APSISAERO,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,20.828343313373257,14.94351087059718,-0.75,1.98,-2.11,21.58,12.96,17.05
+TIMESCAN,Transportation,Air Freight/Couriers,,unmapped,-3.5294117647058822,-3.981264637002348,-0.75,1.98,,-2.78,-5.96,
+JFLLIFE,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-11.3744075829384,-24.291497975708502,-0.75,1.98,12.39,-10.62,-26.27,-36.68
+ENSER,Commercial Services,Miscellaneous Commercial Services,,unmapped,-13.586956521739122,-39.543726235741445,-0.75,1.98,,-12.84,-41.52,
+APOORVA,Finance,Financial Conglomerates,NIFTY_FIN_SERVICE,industry,-0.3663003663003715,-0.1834862385321127,-0.75,1.98,2.55,0.38,-2.16,-2.73
+ACETEC,Commercial Services,Miscellaneous Commercial Services,,unmapped,-3.4642857142857104,-8.620689655172413,-0.75,1.98,,-2.71,-10.6,
+TIERAMET,Non-Energy Minerals,Other Metals/Minerals,NIFTY_METAL,industry,-20.668896321070235,-20.668896321070235,-0.75,1.98,-4.78,-19.92,-22.65,-15.89
+GURUNANAK,Producer Manufacturing,Trucks/Construction/Farm Machinery,NIFTY_INFRA,industry,1.6981132075471672,-12.783171521035598,-0.75,1.98,-2.11,2.45,-14.76,-10.67
+KJMCFIN,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,3.828863742055493,-6.95929990276426,-0.75,1.98,2.55,4.58,-8.94,-9.51
+TRIVENIPT,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,-5.392107641329444,-3.64082634485579,-0.75,1.98,-2.11,-4.64,-5.62,-1.53
+KDL,Communications,Specialty Telecommunications,,unmapped,1.4051522248243427,-2.914798206278036,-0.75,1.98,,2.16,-4.89,
+BMLL,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-2.5806451612903225,2.3728813559322033,-0.75,1.98,12.39,-1.83,0.39,-10.02
+AILIMITED,Transportation,Other Transportation,,unmapped,0.0,-12.68882175226587,-0.75,1.98,,0.75,-14.67,
+SARTELE,Finance,Finance/Rental/Leasing,NIFTY_FIN_SERVICE,industry,6.073567151411457,-15.875169606512893,-0.75,1.98,2.55,6.82,-17.86,-18.43
+COREIN,Commercial Services,Personnel Services,,unmapped,-0.948022229486753,16.53846153846154,-0.75,1.98,,-0.2,14.56,
+WALPAR,Health Technology,Pharmaceuticals: Other,NIFTY_PHARMA,industry,26.995305164319248,31.951219512195127,-0.75,1.98,12.39,27.75,29.97,19.56
+UMA,Process Industries,Containers/Packaging,,unmapped,6.312292358803981,-8.571428571428571,-0.75,1.98,,7.06,-10.55,
+MOXSH,Technology Services,Internet Software/Services,NIFTY_IT,industry,-6.5905552672547945,-14.285714285714286,-0.75,1.98,4.58,-5.84,-16.27,-18.87
+GKWLIMITED,Transportation,Other Transportation,,unmapped,-0.006060238773402161,0.4505052964811939,-0.75,1.98,,0.74,-1.53,
+MAXENGS,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,-8.485339818943396,12.883333333333326,-0.75,1.98,-2.11,-7.74,10.9,14.99
+ENNATURE,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-11.360714285714286,38.53753837566285,-0.75,1.98,12.39,-10.61,36.56,26.15
+ARHAM,Consumer Durables,Electronics/Appliances,NIFTY_AUTO,sector,-7.798440311937615,-4.625298329355608,-0.75,1.98,3.66,-7.05,-6.61,-8.29
+BMISL,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,17.718080289767578,-1.115618661257601,-0.75,1.98,-2.11,18.47,-3.1,0.99

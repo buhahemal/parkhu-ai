@@ -1,0 +1,2 @@
+market_regime,nifty_trend,nifty_pct_change,banknifty_trend,banknifty_pct_change,india_vix,vix_level,best_sector,best_sector_perf_1m,worst_sector,worst_sector_perf_1m,fii_net,dii_net,crude,crude_pct_change,usdinr,usdinr_pct_change,us_sp500_pct,us_dow_pct,us_vix,us_vix_pct,dxy,dxy_pct,us_10y,asia_cue,europe_cue,global_risk,overall_risk,generated_at_ist
+Bullish,Bullish,0.27,Bullish,0.52,13.39,Low,Health Technology,4.46,Energy Minerals,-6.41,4126.17,-150.79,81.21,-0.05,92.29,-0.0,1.46,1.23,17.39,-14.67,106.29,0.0,4.98,Bullish,Bullish,Neutral,Low,2026-12-21T06:10:05.810612+05:30
