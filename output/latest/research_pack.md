@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-22
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-22T02:53:49.009322+05:30
+- **generated_at_ist:** 2026-12-22T06:09:55.863903+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -121,14 +121,11 @@
 
 ## Needs action
 
-- **AFIL**: EXIT — STOP HIT — session low at/below stop ₹8.27 (last ₹8.90)
 - **APLLTD**: BANK PARTIAL — T1 REACHED — ₹1,178.80 above T1 ₹1,156.59 — bank part, trail the rest, move stop to breakeven ₹1,018.80
-- **BANKINDIA**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at -0.68% — capital has an opportunity cost
 - **ICICIBANK**: BANK PARTIAL — T1 REACHED — ₹1,624.40 above T1 ₹1,590.85 — bank part, trail the rest, move stop to breakeven ₹1,477.30
 - **KOTAKBANK**: BANK MORE — T2 REACHED — ₹522.00 above T2 ₹520.15 — trail the remainder toward T3 ₹540.53
 - **LAURUSLABS**: BANK PARTIAL — T1 REACHED — ₹2,690.60 above T1 ₹2,675.04 — bank part, trail the rest, move stop to breakeven ₹2,332.00
 - **MANAKSTEEL**: BANK PARTIAL — T1 REACHED — ₹188.84 above T1 ₹182.42 — bank part, trail the rest, move stop to breakeven ₹157.26
-- **MEDANTA**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +6.05% — capital has an opportunity cost
 
 ## Closed today
 
@@ -138,48 +135,48 @@
 
 ## Swing candidates (top)
 
-- BOSCHLTD: score=14 rs_nifty=12.84 deliv=42.36
-- LUMAXTECH: score=14 rs_nifty=4.28 deliv=42.22
 - CANTABIL: score=14 rs_nifty=8.17 deliv=47.87
 - HONASA: score=14 rs_nifty=4.86 deliv=53.82
 - ORCHPHARMA: score=14 rs_nifty=12.01 deliv=45.21
 - CHALET: score=14 rs_nifty=10.16 deliv=65.67
-- MTARTECH: score=13 rs_nifty=23.86 deliv=52.15
-- KHADIM: score=13 rs_nifty=13.13 deliv=79.45
-- DIACABS: score=13 rs_nifty=10.41 deliv=52.78
-- SHADOWFAX: score=13 rs_nifty=3.04 deliv=50.84
-- HTMEDIA: score=13 rs_nifty=1.42 deliv=86.18
-- EIHOTEL: score=13 rs_nifty=14.96 deliv=50.31
-- NRBBEARING: score=13 rs_nifty=17.69 deliv=50.56
+- LUMAXTECH: score=14 rs_nifty=4.28 deliv=42.22
+- BOSCHLTD: score=14 rs_nifty=12.84 deliv=42.36
+- NIRAJISPAT: score=13 rs_nifty=6.99 deliv=100.0
+- APOLLOHOSP: score=13 rs_nifty=6.82 deliv=60.83
+- LODHA: score=13 rs_nifty=2.9 deliv=41.04
+- MANAKCOAT: score=13 rs_nifty=23.26 deliv=51.12
+- SHARDAMOTR: score=13 rs_nifty=13.48 deliv=48.03
 - SAMBHV: score=13 rs_nifty=15.25 deliv=36.33
-- ABINFRA: score=13 rs_nifty=33.0 deliv=50.35
+- NYKAA: score=13 rs_nifty=5.76 deliv=45.61
+- PDSL: score=13 rs_nifty=11.01 deliv=42.73
+- IDEAFORGE: score=13 rs_nifty=27.06 deliv=25.74
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.20% (bull)
+- Nikkei: +1.31% (bull)
 - Hang Seng: +0.61% (bull)
 - Shanghai: +0.10% (neutral)
-- Kospi: -0.06% (neutral)
+- Kospi: +1.42% (bull)
 - Taiwan: +0.44% (bull)
-- ASX 200: +0.99% (bull)
+- ASX 200: +1.30% (bull)
 
 ### Europe
-- FTSE 100: +0.64% (bull)
-- DAX: +1.26% (bull)
-- Euro Stoxx 50: +0.65% (bull)
+- FTSE 100: +0.84% (bull)
+- DAX: +1.15% (bull)
+- Euro Stoxx 50: +1.15% (bull)
 
 ### US
 - S&P 500: +0.66% (bull)
 - Nasdaq: +0.52% (bull)
 - Dow: +0.45% (bull)
-- US VIX: -2.36% (bull)
+- US VIX: -2.24% (bull)
 
 ### Macro
-- USDINR: +0.07% (neutral)
-- Crude WTI: +0.63% (bull)
-- Brent: -1.50% (bear)
-- DXY: -0.07% (neutral)
+- USDINR: +0.01% (neutral)
+- Crude WTI: +0.68% (bull)
+- Brent: -1.46% (bear)
+- DXY: -0.14% (neutral)
 - US 10Y: +0.62% (bear)
 - India ETF: -0.53% (bear)
 - EM ETF: +0.86% (bull)
@@ -190,61 +187,54 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** selective_aggressive
 
-The Indian equity market remains in a bullish macro environment with Nifty up 0.27% and VIX at a low 13.4, indicating subdued volatility. DII buying offsets modest FII outflows, supporting the upside. Parkhu’s funnel retains a focused set of high‑conviction names, while several open positions have hit profit targets and require active management.
+The Indian market remains in a bullish regime with Nifty up 0.27% and VIX at a low 13.4, indicating subdued volatility. DII buying (₹7.65k) offsets modest FII outflows, keeping overall risk low. Macro cues from Asia and Europe stay bullish, supporting equity upside.
 
-- **AGIIL** [consider_entry/high] entry=383.0 stop=352.36 t1=444.28 hold=12d — Parkhu score 87.4, Buy band, 2R target in a bullish, low‑risk regime.
-- **NYKAA** [consider_entry/high] entry=383.65 stop=363.9 t1=423.14 hold=16d — Score 83.3, strong upside to ₹423.14, aligns with bullish trend and low VIX.
-- **HONASA** [consider_entry/medium] entry=559.85 stop=517.52 t1=644.52 hold=16d — Score 80.1, Buy band, 2R upside, retail trade sector benefits from consumer confidence.
-- **EICHERMOT** [manage_open/high] entry=8363.0 stop=8009.45 t1=9070.09 hold=17d — Existing long profitable (MFE +5.9%); price at entry level, aligns with bullish consumer durables theme.
-- **AFIL** [manage_open/high] entry=8.9 stop=8.27 t1=10.2 hold=5d — Stop hit at ₹8.27; needs immediate exit per needs_action.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached; trail remainder toward T3 as per needs_action.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached; bank partial, trail rest and move stop to breakeven.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached; bank partial, trail rest and move stop to breakeven.
-- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached; bank partial, trail rest and move stop to breakeven.
-- **APOLLOHOSP** [watch/medium] entry=9226.0 stop=8799.73 t1=10078.54 hold=17d — Position up 5.3% with modest MFE; monitor for further upside.
-- **POONAWALLA** [watch/medium] entry=504.75 stop=470.83 t1=572.58 hold=17d — Holding gains; no specific target hit yet.
-- **AUROPHARMA** [watch/medium] entry=1843.0 stop=1761.63 t1=2005.75 hold=17d — Steady performance; watch for sector catalysts.
-- **KOVAI** [watch/medium] entry=6691.0 stop=6297.49 t1=7478.03 hold=16d — Positive MFE; maintain stop and monitor.
-- **ITCHOTELS** [watch/medium] entry=197.8 stop=185.97 t1=221.45 hold=17d — Small upside; keep under observation.
-- **MCX** [watch/medium] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Near‑flat MFE; wait for clearer trend.
-- **KRISHNADEF** [watch/medium] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Strong MFE; consider scaling if momentum persists.
+- **AGIIL** [consider_entry/high] entry=383.0 stop=352.36 t1=444.28 hold=12d — Parkhu score 87.4, buy band, 2R target at 444.28, real‑estate sector aligns with bullish macro
+- **NYKAA** [consider_entry/medium] entry=383.65 stop=363.9 t1=423.14 hold=16d — Score 83.3, solid buy band, 2R target, retail trade benefits from consumer sentiment
+- **AFIL** [consider_entry/medium] entry=8.9 stop=8.27 t1=10.2 hold=5d — Score 82.0, technology services, entry at 8.9 with 2R upside, low VIX supports risk‑on
+- **EICHERMOT** [consider_entry/medium] entry=8363.0 stop=8009.45 t1=9070.09 hold=17d — Score 80.5, consumer durables, entry aligns with existing position, 2R target at 9070.09
+- **HONASA** [consider_entry/medium] entry=559.85 stop=517.52 t1=644.52 hold=16d — Score 80.1, retail trade, entry at 559.85, 2R upside in a bullish market
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, bank partial, trail stop to breakeven 1,018.80
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, bank partial, trail stop to breakeven 1,477.30
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached, trail remainder toward T3 540.53
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, bank partial, move stop to breakeven 2,332.00
 
 ### AI stock reviews
 
-- **AGIIL** [high] Agi Infra Ltd. displays strong bullish momentum with ADX above 50 and RSI near 70, while the broader market is in a low‑risk bullish regime and the stock outperforms both Nifty and its sector. Trading at the entry of 383, the setup targets 444 within roughly 12 days, offering a ~2:1 reward‑to‑risk profile suitable for a ≤1‑month swing.
-  - catalysts: Quarterly earnings beat, Increased infrastructure spending, Favourable regulatory developments
-  - risks: Macro slowdown, Real‑estate sector weakness, RSI overbought reversal
-  - watch: A break below the stop at 352.36 or a sharp decline in ADX below 30 would invalidate the trade, while a move above 444.28 confirms the target.
-- **NYKAA** [high] NYKAA is in a strong bullish trend with an ADX above 40 and a solid relative strength versus both the Nifty and its retail sector, making a short‑term upside plausible within a month. The stock is trading just below its 52‑week high and the entry level aligns with the current market price, offering a clear upside target before the upcoming earnings window. With a high Parkhu score and low overall market risk, the setup fits a ≤1‑month swing targeting the t1 level of 423.14.
-  - catalysts: Festive season consumer demand surge, Launch of new product lines, Positive Q4 earnings surprise
-  - risks: Earnings miss or guidance downgrade, Regulatory scrutiny on e‑commerce sector, Intensifying competition from larger players
-  - watch: A move to the t1 target of 423.14 validates the thesis, while a break below the stop at 363.9 or a sharp RSI rise above 70 would invalidate the trade.
-- **AFIL** [high] AFIL is in a strong bullish trend with ADX above 30 and RSI in a comfortable mid‑range, indicating momentum without overbought pressure. The stock outperforms both the Nifty and its sector, offering a >2:1 reward‑to‑risk target at 10.2 within five trading days, making it ideal for a ≤1‑month swing.
-  - catalysts: Quarterly earnings beat, New technology services contract, Favorable sector tailwinds
-  - risks: Earnings miss, Regulatory change affecting tech services, Broad market pullback
-  - watch: A break below the stop at 8.27 or failure to sustain above the 9.5 level would invalidate the trade, while a strong earnings surprise could accelerate the move toward the target.
-- **EICHERMOT** [high] Eicher Motors is in a strong bullish trend with ADX above 40 and RSI in the mid‑60s, delivering over 60% of trades and trading near its 52‑week high. The setup targets a ~7% upside to the T1 level within ~2 weeks, fitting a ≤1‑month swing.
-  - catalysts: Robust demand for commercial vehicles, Positive earnings momentum, Favorable consumer durables outlook
-  - risks: Unexpected macro slowdown, Policy changes affecting automotive sector, Price slipping below stop level
-  - watch: Break below the stop at 8009.45 or failure to stay above entry would invalidate the trade; a breach of the T1 target at 9070.09 confirms the upside.
-- **HONASA** [high] Honasa Consumer is trading in a bullish market regime with a strong relative strength of +4.86% versus Nifty and +3.61% versus its sector, supported by a robust ADX of 33 indicating a firm uptrend and an RSI of 61 suggesting continued momentum. The stock is near its 52‑week high (only 3.7% below) with high delivery (53.8%) and a solid 1‑month return of 6.8%, making it suitable for a short‑term swing of up to one month.
-  - catalysts: Upcoming earnings announcement in ~2 weeks, Launch of new product lines in the personal care segment, Expansion of offline retail footprint, Positive consumer sentiment in discretionary spending
-  - risks: Earnings miss or guidance downgrade, Broader macro slowdown affecting retail demand, Intensifying competition from larger FMCG players, Regulatory or tax changes impacting pricing
-  - watch: A break below the stop level of 517.52 or a drop in ADX below 25 would invalidate the bullish setup; a sharp earnings surprise either way could accelerate the move beyond the target.
+- **AGIIL** [high] Agi Infra Ltd. shows a strong bullish trend with an ADX of 53.98 and RSI above 70, indicating momentum that can sustain a short‑term rally. The stock is trading near its 52‑week high with a delivery percentage over 50%, suggesting institutional buying. With a target of 444.28 reachable within the projected 12‑day hold, the setup aligns with a ≤1‑month swing trade.
+  - catalysts: New infrastructure contract award, Upcoming earnings beat expectations, Favourable real‑estate policy reforms, Sector‑wide buying pressure
+  - risks: Policy or regulatory slowdown, Project execution delays, Broad market correction, Liquidity constraints
+  - watch: A break below the stop level of 352.36 or a sharp fall in ADX below 30 would invalidate the trade; a pullback of RSI below 55 also signals weakening momentum.
+- **NYKAA** [high] NYKAA is in a bullish trend with strong ADX (40) and RSI (62) indicating momentum, and it is out‑performing both the Nifty and its retail sector over the past month. These technical strengths and a clear entry at 383.65 with a target of 423.14 make it a suitable ≤1‑month swing trade.
+  - catalysts: Upcoming earnings in ~50 days, Sustained e‑commerce demand in India, Retail sector tailwinds, Potential new product or partnership announcements
+  - risks: Broad market correction or rise in India VIX, Execution risk around earnings release, Intensifying competition in online retail, Liquidity constraints if price approaches stop
+  - watch: A break below the stop level of 363.9 or a sharp drop in ADX below 25 would invalidate the setup; failure to make progress toward the 423.14 target within the 16‑day horizon also signals caution.
+- **AFIL** [high] Akme Fintrade (India) Ltd shows strong bullish momentum with an ADX above 30 and a 56% RSI, outpacing both the Nifty and its technology services peers by over 9% and 6% respectively. The stock trades near its 52‑week high with a favorable risk‑reward profile (entry 8.9, target 10.2, stop 8.27) and a Parkhu score of 82, making it well‑suited for a short‑term swing of up to one month.
+  - catalysts: Q3 earnings release, Announcement of new technology services contract, Positive macro data supporting Indian tech sector
+  - risks: Unexpected earnings miss, Sector rotation to defensive stocks, Sudden increase in market volatility
+  - watch: A break below the stop level of 8.27 or failure to stay above the entry price would invalidate the trade; a rapid move toward the target of 10.2 would accelerate profit taking.
+- **EICHERMOT** [high] Eicher Motors is in a strong bullish trend with ADX above 40 and RSI in the mid‑60s, indicating solid momentum. The stock trades near its 52‑week high with a delivery percentage over 60%, showing strong buying interest, making it suitable for a short‑term swing of under a month.
+  - catalysts: Upcoming earnings in ~56 days, Rising consumer durable demand, New product launches
+  - risks: Earnings miss, Macro slowdown, Regulatory changes
+  - watch: A break below the stop level of 8009.45 invalidates the trade, while failure to reach the target of 9070.09 within the expected 17‑day horizon may signal weakening momentum.
+- **HONASA** [high] Honasa Consumer Limited is riding a strong bullish trend with a robust ADX14 of 33.3 and an RSI14 of 61, indicating momentum that can sustain a short‑term swing. The stock is trading near its 52‑week low but has a 53.82% delivery participation, suggesting institutional backing. With a 2:1 risk‑reward target at ₹644.52 and a tight stop at ₹517.52, the setup offers a clear upside potential within the next 16 days.
+  - catalysts: Upcoming earnings in 58 days, Strong delivery participation, Positive sector relative strength (3.61)
+  - risks: Sector risk in Retail Trade, Potential reversal if price hits stop, Overbought RSI may trigger pullback
+  - watch: Monitor price action around the stop at ₹517.52; a break below could invalidate the trade. Watch for a reversal in RSI or a sharp dip in delivery participation as warning signs.
 
 ### Claude feed
 
-Regime: Bullish market, low VIX, DII support. Stance: selective_aggressive. Top ideas: AGIIL, NYKAA, HONASA (high conviction entries). Manage open: AFIL exit, KOTAKBANK trail to T3, ICICIBANK/LAURUSLABS/APLLTD partial bank and breakeven stops. Caveats: score coverage 65%, some KB metrics missing, R:R based on constant 0.67, hold periods are estimates.
+Regime: Bullish (Nifty up, low VIX, DII net buying). Stance: selective_aggressive. Top ideas: AGIIL, NYKAA, AFIL, EICHERMOT, HONASA. Caveats: Scores provisional (65% coverage), governance data missing, R:R based on constant floor, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Acquisition (JKCEMENT) — JK Cement’s acquisition signals consolidation in the cement sector, likely boosting demand and influencing the NIFTY Cement Index, thereby affecting broader market sentiment.
-2. **[high]** General Updates (AJAXENGG) — Ajax Engineering’s acquisition announcement indicates a strategic move in the engineering and EPC sector, potentially reshaping sector dynamics and impacting the NIFTY Engineering Index.
-3. **[medium]** Trading Window (PAKKA) — The trading window closure limits liquidity for PAKKA shares, raising short‑term volatility and influencing overall market risk perception.
-4. **[medium]** Updates (FUSIONCX) — Insider trading disclosure triggers regulatory scrutiny and can erode investor confidence, affecting risk sentiment across the market.
-5. **[medium]** Outcome of Board Meeting (TRAVELPLUS) — Financial results from Travelstack Tech influence the tech sector’s valuation and investor sentiment, potentially impacting the NIFTY IT Index.
-6. **[medium]** General Updates (TRAVELPLUS) — Investor presentation on unaudited results signals future outlook, affecting expectations for the tech sector and market risk appetite.
+1. **[high]** Acquisition (JKCEMENT) — JK Cement's acquisition can boost capacity and earnings, influencing the cement sector and Nifty Infrastructure index.
+2. **[high]** General Updates (AJAXENGG) — Ajax Engineering's acquisition update signals consolidation in the engineering sector, potentially moving the Nifty Auto & Capital Goods indices.
+3. **[medium]** Outcome of Board Meeting (TRAVELPLUS) — Travelstack Tech posted September 2026 results; earnings surprise can affect the tech sector sentiment and Nifty IT index.
+4. **[medium]** Trading Window (PAKKA) — Closure of trading window raises compliance concerns and may dampen investor appetite for the stock, adding to market risk perception.
+5. **[medium]** Updates (FUSIONCX) — Disclosure of insider‑trading related orders flags regulatory risk, influencing risk sentiment for the broader communications services space.
+6. **[low]** Outcome of Board Meeting (VIKRAN) — Board outcome flagged as a risk event, but limited to company‑specific governance issues with minimal sector impact.
 
 ## Deep-dive URLs (after push)
 
