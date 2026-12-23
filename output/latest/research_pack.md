@@ -1,16 +1,16 @@
-# Parkhu research pack — 2026-12-23
+# Parkhu research pack — 2026-12-24
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-23T18:09:30.639413+05:30
+- **generated_at_ist:** 2026-12-24T00:53:14.488908+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Neutral**
-- nifty: Neutral (-0.14%)
-- india_vix: 13.07 (Low)
+- market_regime: **Bearish**
+- nifty: Bearish (-0.65%)
+- india_vix: 13.62 (Low)
 - fii_net: 14.33 | dii_net: 160.5
-- overall_risk: Low | global_risk: Neutral
+- overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
@@ -20,36 +20,35 @@
 - price > EMA50: 589
 - ADX14 > 25: 358
 - RSI14 in 40-80: 344
-- RS > 0 vs NIFTY and sector: 196
-- delivery% >= 40: 100
-- relative_volume >= 1: 17
-- no earnings within 21d: 17
-- event_risk_score <= 1: 17
-- TV rating not Sell: 17
+- RS > 0 vs NIFTY and sector: 187
+- delivery% >= 40: 95
+- relative_volume >= 1: 16
+- no earnings within 21d: 16
+- event_risk_score <= 1: 16
+- TV rating not Sell: 16
 
-## Survivors (top 17 of 17)
+## Survivors (top 16 of 16)
 
-- **KOVAI** [idea] score 93.1 — selected as idea
+- **KOVAI** [idea] score 93.2 — selected as idea
 - **METROPOLIS** [idea] score 84.2 — selected as idea
-- **LUMAXTECH** [idea] score 83.6 — selected as idea
-- **DIVISLAB** [rejected] score 82.4 — unaffordable at this capital
+- **LUMAXTECH** [idea] score 83.7 — selected as idea
+- **DIVISLAB** [rejected] score 82.5 — unaffordable at this capital
 - **CHALET** [idea] score 80.0 — selected as idea
-- **NEULANDLAB** [watchlist] score 79.8 — score in Watch band (70–80)
+- **NEULANDLAB** [watchlist] score 79.9 — score in Watch band (70–80)
 - **PETRONET** [rejected] score 72.7 — T1 needs more than 22 trading days (~1 month)
-- **ANTHEM** [watchlist] score 72.4 — score in Watch band (70–80)
-- **STARHEALTH** [watchlist] score 71.0 — score in Watch band (70–80)
-- **PHOENIXLTD** [rejected] score 68.3 — score below Watch band
-- **TATACONSUM** [rejected] score 68.1 — T1 needs more than 22 trading days (~1 month)
+- **ANTHEM** [watchlist] score 72.5 — score in Watch band (70–80)
+- **STARHEALTH** [watchlist] score 71.2 — score in Watch band (70–80)
+- **TATACONSUM** [rejected] score 68.2 — T1 needs more than 22 trading days (~1 month)
 - **CPPLUS** [rejected] score 61.7 — score below Watch band
-- **MEESHO** [rejected] score 51.8 — score below Watch band
+- **MEESHO** [rejected] score 51.9 — score below Watch band
 - **RADIOCITY** [rejected] score 51.8 — score below Watch band
-- **ABDL** [rejected] score 51.5 — score below Watch band
+- **ABDL** [rejected] score 51.6 — score below Watch band
 - **STYLEBAAZA** [rejected] score 49.1 — score below Watch band
 - **THOMASCOOK** [rejected] score 43.5 — score below Watch band
 
 ## Ideas
 
-### KOVAI — Buy (score 93.1)
+### KOVAI — Buy (score 93.2)
 - Kovai Medical Center & Hospital Ltd. | risk_sector: Health Services
 - entry 7378.0 | stop 6883.31 | t1 8367.39 | t2 8862.08 | t3 9356.78 | R:R 2.0
 - qty 1 | deployed 7378.0 (7.38%) | risk ₹495.0
@@ -59,7 +58,7 @@
 - entry 662.0 | stop 622.5 | t1 741.0 | t2 780.5 | t3 820.0 | R:R 2.0
 - qty 15 | deployed 9930.0 (9.93%) | risk ₹592.0
 
-### LUMAXTECH — Buy (score 83.6)
+### LUMAXTECH — Buy (score 83.7)
 - Lumax Auto Technologies Limited | risk_sector: Producer Manufacturing
 - entry 2580.5 | stop 2377.2 | t1 2987.1 | t2 3190.4 | t3 3393.71 | R:R 2.0
 - qty 3 | deployed 7742.0 (7.74%) | risk ₹610.0
@@ -99,8 +98,8 @@
 - **ACUTAAS** status=open entry=4356.1 last=4525.0 mfe=4.86 mae=-4.83 opened=2026-12-21
 - **HAL** status=open entry=5829.5 last=5727.0 mfe=2.32 mae=-2.85 opened=2026-12-21
 - **HMVL** status=open entry=101.08 last=103.02 mfe=3.24 mae=-3.5 opened=2026-12-21
-- **CHALET** status=open entry=938.3 last=938.3 mfe=0.0 mae=0.0 opened=2026-12-23
-- **LUMAXTECH** status=open entry=2580.5 last=2580.5 mfe=0.0 mae=0.0 opened=2026-12-23
+- **CHALET** status=open entry=938.3 last=938.3 mfe=0.71 mae=-2.22 opened=2026-12-23
+- **LUMAXTECH** status=open entry=2580.5 last=2580.5 mfe=0.68 mae=-6.22 opened=2026-12-23
 
 ## Needs action
 
@@ -109,112 +108,102 @@
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹510.60 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: BANK MORE — T2 REACHED — ₹2,881.30 above T2 ₹2,846.56 — trail the remainder toward T3 ₹3,018.07
 
-## Closed today
-
-- EICHERMOT: {'trade_id': '2026-11-20-EICHERMOT', 'symbol': 'EICHERMOT', 'company': 'Eicher Motors Limited', 'risk_sector': 'Consumer Durables', 'date_opened': '2026-11-20', 'taken': None, 'entry': 8058.5, 'stop': 7634.82, 't1': 8905.86, 't2': 9329.55, 't3': 9753.23, 'structure_invalidation': 7476.16, 'horizon_days_t1': 17, 'horizon_days_t2': 22, 'score_at_open': 86.2, 'qty': 1, 'risk_rupees': 424.0, 'status': 'closed', 'last_price': 8362.5, 'last_checked': '2026-12-23', 'mfe_pct': 5.85, 'mae_pct': -2.08, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 14, 'notes': None, 'date_closed': '2026-12-23', 'exit_price': 8362.5, 'exit_reason': 'time_stop', 'pct_return': 3.77, 'r_multiple': 0.72, 'days_held': 23}
-- POONAWALLA: {'trade_id': '2026-11-20-POONAWALLA', 'symbol': 'POONAWALLA', 'company': 'Poonawalla Fincorp Limited', 'risk_sector': 'NBFC & Capital Markets', 'date_opened': '2026-11-20', 'taken': None, 'entry': 504.75, 'stop': 470.83, 't1': 572.58, 't2': 606.5, 't3': 640.42, 'structure_invalidation': 463.19, 'horizon_days_t1': 17, 'horizon_days_t2': 22, 'score_at_open': 85.1, 'qty': 19, 'risk_rupees': 644.0, 'status': 'closed', 'last_price': 528.15, 'last_checked': '2026-12-23', 'mfe_pct': 7.88, 'mae_pct': -3.25, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 1, 'notes': None, 'date_closed': '2026-12-23', 'exit_price': 528.15, 'exit_reason': 'time_stop', 'pct_return': 4.64, 'r_multiple': 0.69, 'days_held': 23}
-- APOLLOHOSP: {'trade_id': '2026-11-20-APOLLOHOSP', 'symbol': 'APOLLOHOSP', 'company': 'Apollo Hospitals Enterprise Limited', 'risk_sector': 'Health Services', 'date_opened': '2026-11-20', 'taken': None, 'entry': 9226.0, 'stop': 8799.73, 't1': 10078.54, 't2': 10504.81, 't3': 10931.08, 'structure_invalidation': 8449.05, 'horizon_days_t1': 17, 'horizon_days_t2': 22, 'score_at_open': 82.8, 'qty': 1, 'risk_rupees': 426.0, 'status': 'closed', 'last_price': 9611.5, 'last_checked': '2026-12-23', 'mfe_pct': 5.35, 'mae_pct': -4.62, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 0, 'notes': None, 'date_closed': '2026-12-23', 'exit_price': 9611.5, 'exit_reason': 'time_stop', 'pct_return': 4.18, 'r_multiple': 0.9, 'days_held': 23}
-
 ## Swing candidates (top)
 
-- PHOENIXLTD: score=15 rs_nifty=1.5 deliv=54.14
-- BANKBARODA: score=14 rs_nifty=3.07 deliv=41.18
-- PETRONET: score=14 rs_nifty=4.16 deliv=56.51
-- 360ONE: score=14 rs_nifty=4.67 deliv=47.93
-- ABDL: score=14 rs_nifty=6.45 deliv=41.79
-- STYLEBAAZA: score=14 rs_nifty=27.31 deliv=44.62
-- TITAN: score=14 rs_nifty=5.93 deliv=59.49
-- DIVISLAB: score=14 rs_nifty=15.62 deliv=54.55
-- LT: score=14 rs_nifty=2.73 deliv=56.59
-- APOLLOHOSP: score=14 rs_nifty=3.26 deliv=53.45
-- ANGELONE: score=14 rs_nifty=9.04 deliv=42.17
-- CPPLUS: score=14 rs_nifty=10.54 deliv=50.66
-- STARHEALTH: score=14 rs_nifty=16.12 deliv=64.91
-- SYSTMTXC: score=13 rs_nifty=25.38 deliv=89.02
-- DLF: score=13 rs_nifty=1.01 deliv=47.63
+- STYLEBAAZA: score=14 rs_nifty=26.06 deliv=44.62
+- STARHEALTH: score=14 rs_nifty=14.87 deliv=64.91
+- ABDL: score=14 rs_nifty=5.2 deliv=41.79
+- CPPLUS: score=14 rs_nifty=9.29 deliv=50.66
+- JAYNECOIND: score=13 rs_nifty=6.28 deliv=46.88
+- KOVAI: score=13 rs_nifty=11.92 deliv=56.35
+- CORONA: score=13 rs_nifty=14.73 deliv=56.67
+- SUPERHOUSE: score=13 rs_nifty=9.25 deliv=59.33
+- KFINTECH: score=13 rs_nifty=6.3 deliv=41.97
+- SUDEEPPHRM: score=13 rs_nifty=21.92 deliv=54.47
+- SHARDAMOTR: score=13 rs_nifty=17.23 deliv=42.0
+- INDGN: score=13 rs_nifty=8.78 deliv=64.94
+- CLEANMAX: score=13 rs_nifty=4.5 deliv=63.93
+- ACE: score=13 rs_nifty=12.82 deliv=44.98
+- GMMPFAUDLR: score=13 rs_nifty=34.79 deliv=43.45
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -2.02% (bear)
-- Hang Seng: +1.70% (bull)
-- Shanghai: -1.26% (bear)
-- Kospi: -1.26% (bear)
-- Taiwan: -5.69% (bear)
+- Nikkei: +1.58% (bull)
+- Hang Seng: +0.95% (bull)
+- Shanghai: +0.12% (neutral)
+- Kospi: +2.72% (bull)
+- Taiwan: +2.82% (bull)
 - ASX 200: +1.05% (bull)
 
 ### Europe
-- FTSE 100: +1.38% (bull)
-- DAX: +2.14% (bull)
-- Euro Stoxx 50: +1.34% (bull)
+- FTSE 100: +1.43% (bull)
+- DAX: +2.01% (bull)
+- Euro Stoxx 50: +1.32% (bull)
 
 ### US
-- S&P 500: +0.66% (bull)
-- Nasdaq: +0.52% (bull)
-- Dow: +0.45% (bull)
-- US VIX: +1.29% (bear)
+- S&P 500: +0.11% (neutral)
+- Nasdaq: -0.33% (bear)
+- Dow: +0.44% (bull)
+- US VIX: -6.88% (bull)
 
 ### Macro
-- USDINR: +0.51% (bear)
-- Crude WTI: -2.80% (bear)
-- Brent: -5.28% (bear)
-- DXY: +0.17% (neutral)
-- US 10Y: +0.62% (bear)
-- India ETF: -0.53% (bear)
-- EM ETF: +0.86% (bull)
+- USDINR: +0.50% (bear)
+- Crude WTI: -4.14% (bear)
+- Brent: -6.09% (bear)
+- DXY: +0.18% (neutral)
+- US 10Y: +0.32% (neutral)
+- India ETF: -1.02% (bear)
+- EM ETF: -1.56% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** neutral
+- **stance:** defensive
 
-The Indian equity market remains in a neutral regime with low volatility (VIX 13) and modest upside potential. Nifty is flat (-0.14%) and overall risk is low, while regional cues are mixed – bearish in Asia and bullish in Europe. FII inflows are modest and DII buying remains strong, supporting a cautious but opportunistic stance.
+The Nifty remains in a bearish trend with a -0.65% move, while the India VIX is low at 13.6, indicating subdued volatility. Foreign Institutional Investors are net buyers (+14.3bn) and Domestic Institutional Investors are strongly net long (+160.5bn). Asian and European cues are bullish, offering some upside potential in select sectors. Overall risk is assessed as medium.
 
-- **KOVAI** [consider_entry/high] entry=7378.0 stop=6883.31 t1=8367.39 hold=17d — Parkhu score 93.1, Buy band, 2R target at 8367.39, strong health services exposure
-- **METROPOLIS** [consider_entry/high] entry=662.0 stop=622.5 t1=741.0 hold=16d — Parkhu score 84.2, Buy band, 2R target at 741.0, solid health services catalyst
-- **LUMAXTECH** [consider_entry/high] entry=2580.5 stop=2377.2 t1=2987.1 hold=17d — Parkhu score 83.6, Buy band, 2R target at 2987.1, producer manufacturing tailwind
-- **CHALET** [consider_entry/high] entry=938.3 stop=889.59 t1=1035.71 hold=17d — Parkhu score 80.0, Buy band, 2R target at 1035.71, consumer services recovery
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached (₹499.77); trail stop to breakeven ₹459 and bank partial profit
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached (₹1,590.85); trail stop to breakeven ₹1,477.30 and bank partial profit
-- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached (₹1,156.59); trail stop to breakeven ₹1,018.80 and bank partial profit
-- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached (₹2,846.56); trail remaining position toward T3 ₹3,018.07
-- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Position up 14.2% MFE, stop still healthy; monitor for further upside
-- **RACLGEAR** [watch/low] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — 19.9% MFE, stop margin adequate; hold pending next target
-- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — 14.5% MFE but MAE -6.35%; watch for downside risk
-- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Small upside (1.9% MFE) and near stop; stay alert
+- **KOVAI** [consider_entry/high] entry=7378.0 stop=6883.31 t1=8367.39 hold=17d — Buy band, parkhu_score 93.2, 2R reward, health services sector tailwinds
+- **METROPOLIS** [consider_entry/high] entry=662.0 stop=622.5 t1=741.0 hold=16d — Buy band, parkhu_score 84.2, 2R reward, health services exposure
+- **LUMAXTECH** [consider_entry/high] entry=2580.5 stop=2377.2 t1=2987.1 hold=17d — Buy band, parkhu_score 83.7, 2R reward, producer manufacturing momentum
+- **CHALET** [consider_entry/high] entry=938.3 stop=889.59 t1=1035.71 hold=17d — Buy band, parkhu_score 80.0, 2R reward, consumer services demand
+- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — Bank partial at T1 reached; trail remainder and move stop to breakeven
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Bank partial at T1 reached; trail remainder and move stop to breakeven
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — Bank partial at T1 reached; trail remainder and move stop to breakeven
+- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — Bank more as T2 reached; trail remainder toward T3 target
 
 ### AI stock reviews
 
-- **KOVAI** [high] Kovai Medical Center & Hospital Ltd. is in a bullish technical setup with price near its 52‑week high, strong delivery (56.35%) and ADX above 25 indicating a firm uptrend. The stock outperformed Nifty (+13.17% 1‑month) and its health‑services peers, and the neutral market regime with low VIX supports short‑term upside. With a target of 8367.39 (~2R) reachable within the estimated 17‑day horizon, the trade fits a ≤1‑month swing.
-  - catalysts: Quarterly earnings beat, Positive regulatory approvals, Seasonal rise in hospital admissions
-  - risks: Earnings miss, Regulatory scrutiny, Broad market sell‑off
-  - watch: A break below the stop level 6883.31 invalidates the setup; failure to breach the 8367.39 target by day 20 signals weakening momentum.
-- **METROPOLIS** [high] Metropolis Healthcare shows a bullish trend with ADX above 45 and RSI near 73, indicating strong momentum. The stock trades just below its 52‑week high and the target of 741 is reachable within the 16‑day horizon, matching the ≤1‑month swing timeframe.
-  - catalysts: Q4 earnings release in ~44 days, Growing demand for diagnostic services in India, Potential rollout of new high‑margin test panels, Favorable regulatory environment for health services
-  - risks: Earnings miss or guidance downgrade, Unexpected regulatory scrutiny, Broader market volatility if VIX spikes, Currency or input cost pressures
-  - watch: A breach of the 741 target confirms the upside thesis; a drop below the 622.5 stop or a sharp RSI decline below 60 would invalidate the trade.
-- **LUMAXTECH** [high] Lumax Auto Technologies is in a strong bullish trend with a high ADX and solid relative strength, offering a clear upside to the 2987.1 target within the projected 17‑day horizon. The stock’s delivery percentage and outperformance versus Nifty and its sector support a short‑term swing play under the current neutral market regime.
-  - catalysts: Upcoming earnings release in ~57 days, Positive sector momentum in producer manufacturing, Technical breakout above recent highs
-  - risks: Earnings miss could trigger a sharp pullback, Broader market volatility if VIX spikes, Potential slowdown in auto demand
-  - watch: A break below the stop level of 2377.2 invalidates the trade, while a move above the entry price with strong volume confirms the upside bias.
-- **CHALET** [high] Chalet Hotels Ltd. is in a bullish trend with strong momentum (ADX 33.6, RSI 72.9) and low volatility, aligning with a ≤1‑month swing to capture the T1 target of 1035.71.
-  - catalysts: Upcoming earnings report in 35 days, Seasonal travel demand surge, Positive consumer sentiment in hospitality sector
-  - risks: Earnings miss, Rising input costs, Broader market volatility
-  - watch: A break below the stop at 889.59 invalidates the trade, while failure to breach the T1 target of 1035.71 within the 17‑day horizon limits upside potential.
+- **KOVAI** [high] The stock shows a strong bullish technical setup with ADX above 25, RSI in the upper‑mid range, and a delivery percentage over 50%, indicating robust buying interest. It is trading just 3% below its 52‑week high and has outperformed both the Nifty and its health‑services peers over the past month, supporting a short‑term upside target within the next two to three weeks.
+  - catalysts: Q4 earnings release, Announcement of new specialty centre, Favorable health‑policy reforms, Tie‑up with major insurers
+  - risks: Regulatory scrutiny on pricing, Escalating competition in private hospitals, Broader macro slowdown affecting discretionary spend, Potential earnings miss
+  - watch: A break below the stop at 6883.31 or a bearish divergence on the RSI would invalidate the trade, while a move above the T1 target of 8367.39 confirms the upside thesis.
+- **METROPOLIS** [high] Metropolis Healthcare shows a strong bullish technical setup with a high ADX of 45.9, RSI above 70 and a price just 1.8% below its 52‑week high, supporting a short‑term upside to the T1 target within the next 2‑3 weeks. The stock’s delivery percentage of 48.9% and outperformance versus Nifty (+16.7% 1‑month) indicate solid buying interest, while the projected hold period of 16 days aligns with a ≤1‑month swing.
+  - catalysts: Q2 earnings release in ~6 weeks, Increasing demand for diagnostic services in India, Potential government health spending boost, Positive sector momentum in Health Services
+  - risks: Earnings miss or guidance downgrade, Regulatory scrutiny on diagnostics, Broader market pressure in bearish regime, Price falling below stop at 622.5
+  - watch: Watch the upcoming earnings announcement and any breach of the 622.5 stop level; a sustained move below the stop would invalidate the trade.
+- **LUMAXTECH** [high] Lumax Auto Technologies shows strong bullish momentum with an ADX above 30, RSI in the mid‑60s and a delivery ratio near 56%, indicating robust buying interest. The stock trades just 0.7% below its 52‑week high and outperforms both the Nifty and its sector by over 10% on a 1‑month basis, making the 17‑day, 2:1 risk‑reward target realistic for a ≤1‑month swing.
+  - catalysts: Upcoming earnings announcement (~56 days), Potential new vehicle lighting product launch, Positive order intake from OEMs, Favorable sector tailwinds in auto components
+  - risks: Bearish macro environment reflected in high VIX, Sector slowdown or regulatory changes, Earnings miss or guidance downgrade, Breakdown below stop level (2377.2)
+  - watch: A close below the stop at 2377.2 or a sharp RSI decline under 50 would invalidate the trade; conversely, a break above the T1 target of 2987.1 with sustained volume confirms the thesis.
+- **CHALET** [high] Chalet Hotels Ltd. shows a strong short‑term bullish setup with a clear uptrend, ADX above 30 and RSI in the high‑70s indicating momentum that can sustain a 1‑month swing. The stock is trading just 0.7% below its 52‑week high, out‑performing both the Nifty and its consumer‑services peers, and the Parkhu score of 80 plus a "Strong buy" rating suggest upside potential toward the T1 target within the projected 17‑day hold period.
+  - catalysts: Upcoming earnings announcement in ~34 days, Seasonal increase in domestic tourism demand, Potential positive hotel occupancy data from industry reports
+  - risks: Broader bearish market regime could suppress rally, RSI overbought level may trigger short‑term pullback, Earnings miss or weaker guidance could reverse momentum
+  - watch: A break below the stop level of 889.59 or a failure to stay above the entry price would invalidate the trade, while a strong earnings beat could accelerate the move toward the T1 target.
 
 ### Claude feed
 
-Regime: Neutral, Low risk, VIX low. Stance: neutral. Top ideas: KOVAI, METROPOLIS, LUMAXTECH, CHALET – all high conviction buys with 2R targets. Open positions: manage stops on KOTAKBANK, ICICIBANK, APLLTD, LAURUSLABS per T1/T2 alerts. Caveats: Scores provisional (65% coverage), governance data missing, R:R floor only, no win‑rate history.
+Regime: Bearish Nifty, Low VIX, Medium risk. Stance: defensive. Top ideas: KOVAI, METROPOLIS, LUMAXTECH, CHALET (high conviction). Actions: bank partials on KOTAKBANK, ICICIBANK, APLLTD; trail stops to breakeven. LAURUSLABS: trail remainder toward T3. Caveats: score coverage 65%, many score components provisional, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Hitech Corporation Limited receives exit letter for delisting offer (HITECHCORP) — Delisting reduces liquidity and may trigger a sell‑off in the IT sector, affecting index composition and investor sentiment.
-2. **[medium]** Clean Max Enviro Energy Solutions partners with Gujarat Alkalies to expand to ~300 MW (CLEANMAX) — The partnership signals growth in renewable/chemical capacity, potentially boosting the energy sector and attracting sector‑specific investors.
-3. **[medium]** Xtranet Technologies enters strategic alliance with Evolution Cloud Services (XTRANET) — The alliance could enhance Xtranet’s cloud offerings, improving its competitive position and influencing IT services sector sentiment.
-4. **[low]** Shukra Medtech announces bonus at ratio 442522440:442522440 (SHUKRAMED) — Bonus issuance may temporarily affect share price but has limited broader market impact.
-5. **[low]** Hexagon Nutrition sees acquisition of 10,000 shares by promoter (HEXAGON) — Promoter share purchase signals confidence but is unlikely to move the broader sector or indices.
+1. **[high]** Bombay High Court stays proceedings relating to proposed penalty (IIFL) — The court stay removes immediate regulatory risk for IIFL, boosting investor confidence and likely supporting the financials index during a bearish regime.
+2. **[high]** IIFL Finance Limited – Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 – Bombay High Court stays proceedings relating to proposed penalty (IIFL) — Compliance intimation coupled with a court stay signals reduced regulatory pressure, strengthening the financial sector’s risk sentiment and potentially easing market volatility.
+3. **[high]** Max India Limited – Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (MAXIND) — The disclosure of potential listing obligations may influence investor perception of corporate governance in the financials sector, affecting the broader market during a bearish phase.
+4. **[medium]** Samvardhana Motherson International Limited – Update on acquisition by the wholly owned subsidiary (MOTHERSON) — The acquisition signals strategic expansion in the auto components sector, potentially impacting sector rotation and investor allocation in the market.
+5. **[low]** PB Fintech Limited – Outcome of Board Meeting held on December 23, 2026 (POLICYBZR) — The board meeting outcome may indicate minor operational changes; limited effect on overall market sentiment.
 
 ## Deep-dive URLs (after push)
 
@@ -227,6 +216,6 @@ Regime: Neutral, Low risk, VIX low. Stance: neutral. Top ideas: KOVAI, METROPOLI
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-23/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-24/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
