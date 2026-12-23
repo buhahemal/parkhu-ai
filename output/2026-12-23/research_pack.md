@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-23
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-23T01:12:33.208073+05:30
+- **generated_at_ist:** 2026-12-23T06:11:09.831155+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -10,7 +10,7 @@
 - nifty: Bearish (-0.65%)
 - india_vix: 13.62 (Low)
 - fii_net: -2534.31 | dii_net: 3331.44
-- overall_risk: Medium | global_risk: Risk-Off
+- overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
@@ -114,12 +114,9 @@
 ## Needs action
 
 - **APLLTD**: BANK PARTIAL — T1 REACHED — ₹1,167.30 above T1 ₹1,156.59 — bank part, trail the rest, move stop to breakeven ₹1,018.80
-- **APOLLOHOSP**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +4.18% — capital has an opportunity cost
-- **EICHERMOT**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +3.77% — capital has an opportunity cost
 - **ICICIBANK**: BANK PARTIAL — T1 REACHED — ₹1,620.00 above T1 ₹1,590.85 — bank part, trail the rest, move stop to breakeven ₹1,477.30
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹514.25 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: BANK MORE — T2 REACHED — ₹2,860.00 above T2 ₹2,846.56 — trail the remainder toward T3 ₹3,018.07
-- **POONAWALLA**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +4.64% — capital has an opportunity cost
 
 ## Closed today
 
@@ -129,114 +126,112 @@
 
 ## Swing candidates (top)
 
-- TORNTPHARM: score=14 rs_nifty=10.33 deliv=63.42
 - BANKBARODA: score=14 rs_nifty=2.39 deliv=49.11
 - AVALON: score=14 rs_nifty=32.47 deliv=44.32
-- PGIL: score=14 rs_nifty=21.48 deliv=40.24
-- MMFL: score=14 rs_nifty=7.95 deliv=40.4
-- ORCHPHARMA: score=14 rs_nifty=13.61 deliv=54.93
-- STARHEALTH: score=14 rs_nifty=12.29 deliv=63.18
 - SAMBHV: score=14 rs_nifty=14.86 deliv=48.29
-- ASTRAMICRO: score=13 rs_nifty=6.83 deliv=47.59
-- CLEANMAX: score=13 rs_nifty=6.57 deliv=51.6
-- BOSCHLTD: score=13 rs_nifty=10.85 deliv=53.43
-- GROWW: score=13 rs_nifty=7.54 deliv=59.69
-- MANAKSTEEL: score=13 rs_nifty=51.84 deliv=47.2
-- POONAWALLA: score=13 rs_nifty=6.89 deliv=57.49
-- AIROLAM: score=13 rs_nifty=8.26 deliv=77.81
+- PGIL: score=14 rs_nifty=21.48 deliv=40.24
+- STARHEALTH: score=14 rs_nifty=12.29 deliv=63.18
+- ORCHPHARMA: score=14 rs_nifty=13.61 deliv=54.93
+- TORNTPHARM: score=14 rs_nifty=10.33 deliv=63.42
+- MMFL: score=14 rs_nifty=7.95 deliv=40.4
+- PARAGMILK: score=13 rs_nifty=6.0 deliv=43.17
+- MTARTECH: score=13 rs_nifty=26.21 deliv=51.22
+- IGIL: score=13 rs_nifty=9.71 deliv=53.15
+- CHALET: score=13 rs_nifty=12.11 deliv=58.36
+- SUDEEPPHRM: score=13 rs_nifty=24.95 deliv=48.46
+- HONASA: score=13 rs_nifty=8.48 deliv=49.68
+- AETHER: score=13 rs_nifty=18.24 deliv=53.08
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: +1.58% (bull)
+- Nikkei: -1.08% (bear)
 - Hang Seng: +0.95% (bull)
 - Shanghai: +0.12% (neutral)
-- Kospi: +2.72% (bull)
+- Kospi: -0.54% (bear)
 - Taiwan: +2.82% (bull)
-- ASX 200: +0.17% (bull)
+- ASX 200: +1.03% (bull)
 
 ### Europe
-- FTSE 100: +0.45% (bull)
-- DAX: +0.59% (bull)
-- Euro Stoxx 50: +0.21% (bull)
+- FTSE 100: +0.64% (bull)
+- DAX: +1.26% (bull)
+- Euro Stoxx 50: +0.65% (bull)
 
 ### US
-- S&P 500: -0.55% (bear)
-- Nasdaq: -1.16% (bear)
-- Dow: -0.15% (neutral)
-- US VIX: +2.65% (bear)
+- S&P 500: +0.66% (bull)
+- Nasdaq: -1.08% (bear)
+- Dow: +0.45% (bull)
+- US VIX: +2.06% (bear)
 
 ### Macro
-- USDINR: +0.52% (bear)
-- Crude WTI: +3.10% (bull)
-- Brent: +0.85% (bull)
-- DXY: -0.04% (neutral)
+- USDINR: +0.08% (neutral)
+- Crude WTI: +2.84% (bull)
+- Brent: +0.77% (bull)
+- DXY: -0.03% (neutral)
 - US 10Y: +0.02% (neutral)
-- India ETF: -0.68% (bear)
-- EM ETF: -1.61% (bear)
+- India ETF: -0.66% (bear)
+- EM ETF: -1.48% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** selective_aggressive
+- **stance:** defensive
 
-The Indian market remains in a bearish regime with Nifty down 0.65% and a low VIX of 13.6, indicating limited fear. FII net outflows of ~₹2.5bn contrast with DII buying of ~₹3.3bn, providing some domestic support. Asian and European cues are bullish, but overall risk is medium.
+The Nifty remains in a bearish trend with a -0.65% move and a low VIX of 13.6, indicating limited volatility. Overall risk is medium as FII net outflows of ~₹2.5bn contrast with DII buying. Sector exposure leans toward health services and non‑energy minerals, which are showing relative strength. Cautious positioning is warranted pending clearer macro cues.
 
-- **KOVAI** [consider_entry/high] entry=7454.5 stop=6968.29 t1=8426.92 hold=17d — Parkhu score 91.9, health services, 2R target with clear entry/stop/t1 levels
-- **MANAKSTEEL** [consider_entry/medium] entry=179.4 stop=165.05 t1=208.1 hold=10d — Score 87.3, non‑energy minerals, attractive risk‑reward (2R)
-- **HMVL** [consider_entry/medium] entry=103.24 stop=94.98 t1=119.76 hold=9d — Score 86.9, consumer services, solid upside potential
-- **METROPOLIS** [consider_entry/medium] entry=657.65 stop=618.24 t1=736.47 hold=16d — Score 84.8, health services, meets 2R criteria
-- **SAMBHV** [consider_entry/medium] entry=184.6 stop=170.88 t1=212.04 hold=16d — Score 84.4, non‑energy minerals, good upside
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — Price above T1, partial profit taken, move stop to breakeven
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price above T1, partial profit taken, trail stop to breakeven
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — Price above T2, trail remainder toward T3
-- **AUROPHARMA** [manage_open/medium] entry=1843.0 stop=1761.63 t1=2005.75 hold=17d — Modest MFE 7.3%, still above entry, monitor
-- **KOVAI** [manage_open/high] entry=7454.5 stop=6968.29 t1=8426.92 hold=17d — Open position hit entry, MFE 12%, consider adding on pullback
-- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, bank partial, trail rest and move stop to breakeven
-- **ITCHOTELS** [manage_open/medium] entry=197.8 stop=185.97 t1=221.45 hold=17d — Small MFE, price near stop, watch for reversal
-- **MCX** [manage_open/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Price below entry, negative MFE, consider exiting
-- **KRISHNADEF** [manage_open/medium] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Strong MFE 14.2%, keep trailing stop
-- **METROPOLIS** [manage_open/medium] entry=657.65 stop=618.24 t1=736.47 hold=16d — Open position up 9% MFE, hold towards target
-- **RACLGEAR** [manage_open/medium] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — MFE 19.9%, monitor for further upside
-- **SUDEEPPHRM** [manage_open/medium] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — MFE 14.5%, maintain trailing stop
+- **KOVAI** [consider_entry/high] entry=7454.5 stop=6968.29 t1=8426.92 hold=17d — Parkhu score 91.9, 2R target at 8426.9, entry 7454.5 aligns with health‑services upside despite broader bearish backdrop
+- **MANAKSTEEL** [consider_entry/medium] entry=179.4 stop=165.05 t1=208.1 hold=10d — Score 87.3, solid 2R upside in non‑energy minerals with entry 179.4
+- **HMVL** [consider_entry/medium] entry=103.24 stop=94.98 t1=119.76 hold=9d — Score 86.9, consumer services play, entry 103.24 offers 2R target
+- **METROPOLIS** [consider_entry/medium] entry=657.65 stop=618.24 t1=736.47 hold=16d — Score 84.8, health services exposure, entry 657.65 with 2R upside
+- **SAMBHV** [consider_entry/medium] entry=184.6 stop=170.88 t1=212.04 hold=16d — Score 84.4, non‑energy minerals, entry 184.6 and 2R target
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial bank, trail remaining exposure and move stop to breakeven 459
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, partial bank, trail remainder and set stop at breakeven 1477.3
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, trail remainder toward T3 3018.07
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, partial bank, trail stop to breakeven 1018.8
+- **AUROPHARMA** [watch/low] entry=1843.0 stop=1761.63 t1=2005.75 hold=17d — Open position modest upside, no immediate action required
+- **ITCHOTELS** [watch/low] entry=197.8 stop=185.97 t1=221.45 hold=17d — Position near entry, market bias bearish
+- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Small MFE, stay on the sidelines
+- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Healthy MFE but overall bearish regime suggests caution
+- **RACLGEAR** [watch/low] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Position performing, but no further upside in current trend
+- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Negative MAE, keep under observation
 
 ### AI stock reviews
 
-- **KOVAI** [high] Kovai Medical Center shows a strong bullish technical setup with a 27 ADX indicating a solid uptrend and a 70 RSI suggesting momentum, while delivering a 16.7% one‑month return and outperforming both the Nifty and its health services peers. The stock is trading just 0.6% below its 52‑week high, offering limited upside to the T1 target of 8426.92 within an estimated 17‑day hold, making it suitable for a sub‑month swing.
-  - catalysts: Quarterly earnings beat expectations, Launch of new specialty services, Favorable government health spending policies, Positive analyst upgrades
-  - risks: Broad market bearish pressure could suppress gains, Regulatory changes affecting hospital reimbursements, Execution risk on expansion plans, Higher valuation relative to peers
-  - watch: A break below the stop level of 6968.29 or a sharp decline in ADX below 20 would invalidate the trade, while failure to sustain RSI above 60 could signal weakening momentum.
-- **MANAKSTEEL** [high] Manaksia Steels is in a strong bullish momentum with ADX above 45 and RSI above 70, showing robust relative strength versus Nifty (+52%) and its sector (+59%). The stock is trading near a 9.5% discount to its 52‑week high, offering upside to the 208.1 target within a 10‑day horizon. High delivery (47%) and a Parkhu score of 87.3 support a short‑term swing trade despite a broader bearish market.
-  - catalysts: Quarterly earnings beat, Government infrastructure push, Steel demand recovery, Positive import‑export data
-  - risks: Bearish macro environment, Sector slowdown, Overbought RSI leading to pullback, Unexpected policy changes
-  - watch: A break below the 165.05 stop or a sharp decline in ADX below 30 would invalidate the trade; a sustained drop in RSI below 60 or weakening relative strength versus Nifty also signals exit.
-- **HMVL** [high] The stock shows a strong bullish technical setup with ADX above 30, RSI in the 60s and a delivery ratio over 50%, indicating solid buying interest. It is outperforming both the Nifty and its Consumer Services peers by ~14% over the past month and has a 9‑day expected hold to the first target, fitting a sub‑month swing. The upcoming earnings in ~27 days could provide the catalyst to push the price toward the 119.76 target level.
-  - catalysts: Upcoming earnings announcement (~27 days), Positive advertising spend trends in consumer services, Potential sector rotation into consumer discretionary
-  - risks: Earnings miss or guidance downgrade, Continued bearish market regime and elevated VIX, Sector slowdown or macro headwinds
-  - watch: If price breaks below the stop at 94.98 or ADX falls below 25, the trade is invalidated; a move toward the 119.76 target with rising volume confirms the thesis.
-- **METROPOLIS** [high] Metropolis Healthcare Ltd. is trading in a strong bullish micro‑trend with an ADX of 44, RSI above 70 and delivery exceeding 56%, indicating robust buying pressure. It is outperforming both the Nifty and its health‑services peers by double‑digit percentages and sits just 2% below its 52‑week high, making the 16‑day target realistic for a ≤1‑month swing.
-  - catalysts: Q3 earnings release in ~44 days, Potential rollout of new diagnostic services, Favorable regulatory approvals for health‑testing labs, Increasing corporate health‑screening demand
-  - risks: Overall market remains bearish, Possible earnings miss or guidance downgrade, Regulatory tightening in health sector, Higher valuation relative to peers
-  - watch: A break below the stop level (618.24) or failure to sustain above the entry (657.65) would invalidate the upside case; a sharp earnings miss could also trigger a rapid reversal.
-- **SAMBHV** [high] SAMBHV is trading near its 52‑week low but shows a strong bullish trend with a high ADX and moderate RSI, indicating momentum. Relative strength vs Nifty (+15%) and sector (+22%) suggests it is outperforming peers. The 1‑month return of 15% and 3‑month 21% support a short‑term upside. With a 16‑day target and a 2:1 risk‑reward, the trade fits a ≤1‑month swing.
-  - catalysts: Upcoming earnings in 70 days, Potential breakout above 184.6, Sector rally in Non‑Energy Minerals, Positive delivery volume 48%
-  - risks: Bearish market regime, Stop at 170.88 could be hit, RSI approaching overbought, Sector weakness, Earnings miss
-  - watch: If price fails to break above 184.6 within 10 days, consider exiting; if RSI climbs above 70 or ADX drops below 20, signals a reversal.
+- **KOVAI** [high] Kovai Medical Center shows a strong bullish technical setup with a bullish trend label, ADX above 25 indicating a firm uptrend, and RSI near 70 suggesting momentum. The entry is at the current market price (₹7,454.5) with a target of ₹8,426.9 achievable within the projected 17‑day hold, fitting a sub‑month swing. High delivery percentage (≈60%) and outperformance versus Nifty and the health services sector further support the short‑term upside potential.
+  - catalysts: Quarterly earnings release, Government health spending announcements, Positive clinical trial results or new service line launches
+  - risks: Overall market bearish regime could suppress gains, Potential pullback if RSI peaks and reverses, Regulatory changes affecting health services pricing
+  - watch: A break below the stop level (₹6,968.29) or a sharp decline in ADX below 20 would invalidate the trade, while sustained price action above the entry with rising volume confirms the upside thesis.
+- **MANAKSTEEL** [high] Manaksia Steels shows a strong bullish trend with ADX above 45 and RSI above 70, outperforming both the Nifty and its sector over the past month. The entry at 179.4 with a target of 208.1 offers a 2:1 reward‑to‑risk and an expected hold of around 10 days, making it ideal for a sub‑month swing.
+  - catalysts: government infrastructure spending, quarterly earnings beat, steel demand recovery, lower raw material costs
+  - risks: bearish overall market regime, rising input material prices, policy slowdown on construction, margin compression
+  - watch: A break below the stop level of 165.05 or failure to sustain above 190 would invalidate the trade, while a strong rally past 208.1 confirms the upside.
+- **HMVL** [high] Hindustan Media Ventures Ltd shows a strong short‑term upside with a bullish technical setup: ADX above 30 confirms momentum, RSI in the 60s indicates room to rise, and the price is only 4.5% below its 52‑week high. The entry at the current market price (₹103.24) targets a 16% gain at ₹119.76 within the projected 9‑day hold, delivering a 2:1 risk‑reward. The stock’s outperformance versus the Nifty (≈14.5% excess) and its sector further support a ≤1‑month swing trade despite a broader bearish market regime.
+  - catalysts: Upcoming earnings release in ~27 days, Potential uplift from consumer services demand recovery, Positive media sector sentiment
+  - risks: Earnings miss or guidance downgrade, Continued bearish market pressure and high VIX, Sector slowdown or regulatory headwinds
+  - watch: A break below the stop level of ₹94.98 or failure to sustain above ₹110 would invalidate the trade, while a strong earnings beat could accelerate the move toward the target.
+- **METROPOLIS** [high] Metropolis Healthcare exhibits strong bullish momentum with an ADX of 44.4 and RSI of 71.8, indicating a robust short‑term trend. The entry at the current price of 657.65 targets 736.47 within the projected 16‑day horizon, making it suitable for a ≤1‑month swing trade.
+  - catalysts: Upcoming earnings release in ~44 days, Growing demand for diagnostic services, Favorable regulatory environment for health services
+  - risks: RSI overbought may trigger profit‑taking, Bearish overall market regime could pressure the stock, Earnings miss could breach the stop level
+  - watch: A break below the stop level of 618.24 or failure to stay above 650 would invalidate the trade, while a clear move above 736.47 confirms the target.
+- **SAMBHV** [high] Sambhv Steel Tubes is showing a strong bullish technical setup with a 37 ADX indicating a robust uptrend and a 58 RSI confirming momentum. The stock is trading near its 52‑week high, out‑performing both the Nifty and its sector, and the target of 212.04 offers a 2:1 reward‑to‑risk within a 16‑day horizon, making it suitable for a ≤1‑month swing.
+  - catalysts: Quarterly earnings beat expected in ~70 days, Infrastructure spending boost demand for steel tubes, Positive sector sentiment in non‑energy minerals
+  - risks: Broader market bearish regime could pressure equities, Raw material cost escalation, Execution delays on new contracts
+  - watch: A break below the stop at 170.88 or a failure to hold above the entry 184.6 would invalidate the trade; a move past 212.04 confirms the target.
 
 ### Claude feed
 
-Regime: Bearish Nifty, low VIX, medium risk. Stance: selective_aggressive. Top ideas: KOVAI (high), MANAKSTEEL, HMVL, METROPOLIS, SAMBHV (medium). Manage opens: KOTAKBANK, ICICIBANK, LAURUSLABS, APLLTD, etc. Caveats: score coverage 65%, provisional scores, no win‑rate history, R:R based on static 2R floor.
+Regime: Bearish Nifty, Low VIX, Medium risk. Stance: Defensive. Top ideas: KOVAI (score 91.9), MANAKSTEEL (87.3), HMVL (86.9). Caveats: Scores provisional (35% coverage), governance data missing, RR based on static 2R, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Reliance Industries Credit Rating Update (RELIANCE) — Credit rating changes can alter index composition, affect borrowing costs, and influence investor sentiment across the conglomerate sector.
-2. **[high]** Paytm Acquisition Announcement (PAYTM) — Acquisition by One 97 Communications can reshape the fintech landscape, impact valuation multiples, and trigger sector rotation.
-3. **[medium]** Network18 Sale of Web18 Digital Services (NETWORK18) — Divestiture of a digital subsidiary may signal strategic refocus, affecting media sector valuations and investor expectations.
-4. **[medium]** Punjab & Sind Bank Cyber Security Incident (PSB) — Cyber breach in a major bank raises systemic risk concerns, potentially tightening risk appetite in the financial sector.
-5. **[medium]** Craftsman Automation General Updates (CRAFTSMAN) — Regulatory updates may indicate upcoming compliance costs or operational changes, influencing the industrial automation sector.
-6. **[medium]** TECIL Chemicals Trading Window Closure (TECILCHEM) — Insider trading restrictions can affect liquidity and investor confidence in the chemicals sector.
+1. **[high]** Paytm acquisition (PAYTM) — Potential expansion of Paytm's service portfolio and market cap, influencing fintech sector sentiment and index composition.
+2. **[high]** Reliance credit rating (RELIANCE) — Reliance is a major index constituent; a change in credit rating can affect investor perception and index weighting.
+3. **[medium]** Network18 sale of Web18 Digital Services (NETWORK18) — Sale of a media subsidiary may signal strategic shift, impacting media sector valuations and investor sentiment.
+4. **[medium]** PSB cyber security incident (PSB) — Cyber incident at a major bank raises systemic risk concerns, could affect banking sector sentiment and regulatory scrutiny.
+5. **[medium]** WINDMACHIN preferential issue of warrants convertible into equity (WINDMACHIN) — Convertible warrants could dilute existing shares, affecting machinery sector valuations and investor expectations.
+6. **[medium]** TECILCHEM trading window closure (TECILCHEM) — Insider trading window closure indicates potential insider activity, raising risk sentiment and affecting stock price.
 
 ## Deep-dive URLs (after push)
 
