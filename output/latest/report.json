@@ -5,8 +5,8 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-23",
-  "generated_at_ist": "2026-12-23T06:11:09.831155+05:30",
-  "duration_seconds": 381.0,
+  "generated_at_ist": "2026-12-23T12:05:08.100458+05:30",
+  "duration_seconds": 366.6,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
@@ -14,22 +14,22 @@
       "agent": "tradingview",
       "status": "ok",
       "rows": 3260,
-      "seconds": 2.4
+      "seconds": 2.2
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14692,
-      "cache_rows": 8057395,
-      "symbols": 2940,
+      "rows": 14695,
+      "cache_rows": 8059229,
+      "symbols": 2941,
       "failed": 51,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2533,
-      "cold": 458,
-      "new_symbols": 51,
+      "warm": 2532,
+      "cold": 460,
+      "new_symbols": 53,
       "retries": 2,
-      "seconds": 283.9
+      "seconds": 279.1
     },
     {
       "agent": "earnings",
@@ -42,30 +42,30 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 1.1
+      "seconds": 0.8
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.9
+      "seconds": 1.7
     },
     {
       "agent": "smartmoney",
       "status": "ok",
-      "rows": 3,
-      "seconds": 4.3
+      "rows": 5,
+      "seconds": 4.1
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 4.8
+      "seconds": 3.8
     },
     {
       "agent": "derivatives",
       "status": "ok",
-      "rows": 468,
+      "rows": 467,
       "seconds": 5.7
     },
     {
@@ -79,31 +79,31 @@
       "agent": "delivery",
       "status": "ok",
       "rows": 2444,
-      "seconds": 19.7
+      "seconds": 18.1
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 3.9
+      "seconds": 3.4
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 3.5
+      "seconds": 2.9
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 5.2
+      "seconds": 4.7
     },
     {
       "agent": "relative_strength",
       "status": "ok",
       "rows": 3260,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "agent": "event_risk",
@@ -115,7 +115,7 @@
       "agent": "fno_momentum",
       "status": "ok",
       "rows": 216,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "agent": "swing_candidates",
@@ -138,30 +138,24 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2940,
-      "with_structure": 2934,
+      "rows": 2941,
+      "with_structure": 2937,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 16.8
+      "seconds": 16.2
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
       "rows": 3260,
-      "seconds": 2.8
+      "seconds": 2.6
     },
     {
       "agent": "swing_brief",
       "status": "ok",
-      "rows": 5,
-      "ideas": [
-        "KOVAI",
-        "MANAKSTEEL",
-        "HMVL",
-        "METROPOLIS",
-        "SAMBHV"
-      ],
-      "watchlist": 4,
+      "rows": 0,
+      "ideas": [],
+      "watchlist": 2,
       "open_positions": 28,
       "needing_action": [
         "APLLTD",
