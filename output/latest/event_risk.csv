@@ -288,7 +288,7 @@ HUDCO,False,43.0,2027-02-05,False,,0,0
 KARURVYSYA,False,32.0,2027-01-25,False,,0,0
 DATAPATTNS,False,52.0,2027-02-14,False,,0,0
 TATAINVEST,False,,,False,,0,0
-HEXT,False,54.0,2027-02-16,False,,1,1
+HEXT,False,54.0,2027-02-16,False,,0,0
 LICHSGFIN,False,36.0,2027-01-29,False,,0,0
 NEULANDLAB,False,53.0,2027-02-15,False,,0,0
 AIAENG,False,52.0,2027-02-14,False,,0,0
@@ -2329,7 +2329,7 @@ PRAMODINI,False,,,False,,0,0
 RADIOCITY,False,33.0,2027-01-26,False,,0,0
 ANNAPURNA,False,,,False,,0,0
 UNITEDTEA,False,,,False,,0,0
-SMARTLINK,False,,,False,,0,0
+SMARTLINK,False,,,False,,1,1
 DUCOL,False,,,False,,0,0
 SPCON,False,,,False,,0,0
 SAWALIYA,False,,,False,,0,0
