@@ -98,7 +98,7 @@ MANKIND,False,40.0,2027-02-03,False,,0,0
 TATACONSUM,False,39.0,2027-02-02,False,,0,0
 BRITANNIA,False,41.0,2027-02-04,False,,0,0
 HDFCAMC,False,32.0,2027-01-26,False,,0,0
-DRREDDY,False,27.0,2027-01-21,False,,1,1
+DRREDDY,False,27.0,2027-01-21,False,,0,0
 LGEINDIA,False,68.0,2027-03-03,False,,0,0
 CANBK,False,33.0,2027-01-27,False,,0,0
 AUROPHARMA,False,51.0,2027-02-14,False,,0,0
@@ -844,7 +844,7 @@ EMIL,False,48.0,2027-02-11,False,,0,0
 ROLEXRINGS,False,41.0,2027-02-04,False,,0,0
 ELEVATE,False,,,False,,0,0
 LCL,False,,,False,,0,0
-SIS,False,41.0,2027-02-04,False,,1,1
+SIS,False,41.0,2027-02-04,False,,0,0
 SAATVIKGL,False,68.0,2027-03-03,False,,0,0
 KALPATARU,False,,,False,,0,0
 EBGNG,False,68.0,2027-03-03,False,,0,0
@@ -964,7 +964,7 @@ CAPILLARY,False,68.0,2027-03-03,False,,0,0
 SHAREINDIA,False,,,False,,0,0
 ARCIL,False,,,False,,0,0
 JSLL,False,45.0,2027-02-08,False,,0,0
-FUSIONCX,False,,,False,,0,0
+FUSIONCX,False,,,False,,5,3
 DHANUKA,False,41.0,2027-02-04,False,,0,0
 MONOLITH,False,68.0,2027-03-03,False,,0,0
 COCKERILL,False,,,False,,0,0
@@ -1375,7 +1375,7 @@ SHREEPUSHK,False,,,False,,0,0
 EMSLIMITED,False,51.0,2027-02-14,False,,0,0
 SHANTIGOLD,False,68.0,2027-03-03,False,,0,0
 TTKHLTCARE,False,,,False,,0,0
-UDS,False,42.0,2027-02-05,False,,2,2
+UDS,False,42.0,2027-02-05,False,,0,0
 HGS,False,,,False,,0,0
 BLIL,False,,,False,,0,0
 JKSHAH,False,,,False,,0,0
@@ -1633,7 +1633,7 @@ FRESHARA,False,,,False,,0,0
 KRYSTAL,False,33.0,2027-01-27,False,,0,0
 TIRUPATIFL,False,,,False,,0,0
 SCPL,False,,,False,,0,0
-HEALTHX,False,54.0,2027-02-17,False,,0,0
+HEALTHX,False,54.0,2027-02-17,False,,1,1
 PCCL,False,,,False,,0,0
 VIESL,False,,,False,,0,0
 DIGITIDE,False,,,False,,0,0
@@ -1981,13 +1981,13 @@ PRIORITY,False,,,False,,0,0
 PANSARI,False,,,False,,0,0
 NEPTUNE,False,,,False,,0,0
 VALIANTLAB,False,,,False,,0,0
+SHREEKARNI,False,,,False,,0,0
 OLIL,False,,,False,,0,0
 PLASTIBLEN,False,,,False,,0,0
 IRIS,False,,,False,,0,0
 SHERA,False,,,False,,0,0
 AARTISURF,False,,,False,,0,0
 APTECHT,False,,,False,,0,0
-SHREEKARNI,False,,,False,,0,0
 ZEEMEDIA,False,,,False,,0,0
 E2ERAIL,False,,,False,,0,0
 METALIC,False,,,False,,0,0
@@ -2255,7 +2255,7 @@ BIMETAL,False,,,False,,0,0
 APCL,False,,,False,,0,0
 NATIONSTD,False,,,False,,0,0
 A2ZINFRA,False,,,False,,0,0
-AHLEAST,False,,,False,,1,1
+AHLEAST,False,,,False,,0,0
 RPPINFRA,False,,,False,,0,0
 GCHOTELS,False,,,False,,0,0
 EQUIPPP,False,,,False,,0,0

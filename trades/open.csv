@@ -28,4 +28,4 @@ trade_id,symbol,company,risk_sector,date_opened,taken,entry,stop,t1,t2,t3,struct
 2026-12-23-LUMAXTECH,LUMAXTECH,Lumax Auto Technologies Limited,Producer Manufacturing,2026-12-23,,2580.5,2377.2,2987.1,3190.4,3393.71,2271.36,17,22,83.6,3,610.0,open,2594.8,2026-12-25,1.72,-6.22,False,False,False,2,
 2026-12-23-CHALET,CHALET,Chalet Hotels Ltd.,Consumer Services,2026-12-23,,938.3,889.59,1035.71,1084.42,1133.13,865.54,17,22,80.0,10,487.0,open,926.65,2026-12-25,0.71,-2.22,False,False,False,2,
 2026-12-24-NGLFINE,NGLFINE,NGL Fine-Chem Ltd.,Health Technology,2026-12-24,,3083.0,2839.7,3602.0,3845.3,4088.61,2878.13,19,22,86.7,3,730.0,open,3083.0,2026-12-25,1.36,-5.1,False,False,False,0,
-2026-12-24-CARRARO,CARRARO,Carraro India Ltd.,Producer Manufacturing,2026-12-24,,639.8,588.62,742.17,793.35,844.54,556.55,13,22,84.4,15,768.0,open,639.8,2026-12-25,1.91,-4.63,False,False,False,1,
+2026-12-24-CARRARO,CARRARO,Carraro India Ltd.,Producer Manufacturing,2026-12-24,,639.8,588.62,742.17,793.35,844.54,556.55,13,22,84.4,15,768.0,open,639.8,2026-12-25,1.91,-4.63,False,False,False,2,

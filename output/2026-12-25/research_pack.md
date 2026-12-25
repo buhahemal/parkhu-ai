@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-25
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-25T00:45:46.098071+05:30
+- **generated_at_ist:** 2026-12-25T06:10:28.374060+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -106,7 +106,7 @@
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -1.34% (bear)
+- Nikkei: +0.50% (bull)
 - Hang Seng: +1.63% (bull)
 - Shanghai: -0.68% (bear)
 - Kospi: +0.97% (bull)
@@ -114,7 +114,7 @@
 - ASX 200: +0.65% (bull)
 
 ### Europe
-- FTSE 100: +0.28% (bull)
+- FTSE 100: +0.97% (bull)
 - DAX: +1.41% (bull)
 - Euro Stoxx 50: +0.25% (bull)
 
@@ -125,11 +125,11 @@
 - US VIX: -5.48% (bull)
 
 ### Macro
-- USDINR: +0.08% (neutral)
+- USDINR: -0.02% (neutral)
 - Crude WTI: -0.44% (bear)
 - Brent: -2.68% (bear)
 - DXY: -0.29% (neutral)
-- US 10Y: +0.08% (neutral)
+- US 10Y: +0.00% (neutral)
 - India ETF: -0.61% (bear)
 - EM ETF: +0.30% (bull)
 
@@ -139,38 +139,45 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** selective_aggressive
 
-India’s equity market stays bullish with Nifty up 0.24% and VIX at a low 13.07, signalling low volatility. DII buying (₹2,211 mn) offsets modest FII outflows, underpinning the upside. Several bank stocks have breached their T1 targets, prompting partial profit‑taking. The sole new idea, CARRARO, offers a 2R upside in this low‑risk backdrop.
+Nifty remains in a modest bullish trend (+0.24%) with a low VIX at 13.07, signalling a calm risk environment. DII buying (₹2.2k mn) offsets modest FII outflows, supporting equity upside. Macro cues from Asia and Europe stay bullish, keeping market sentiment positive.
 
-- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Buy band with Parkhu score 84.4, entry 639.8, stop 588.62 and 2R target 742.17; aligns with bullish regime and low VIX.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached (₹510>₹499.77); trail stop to breakeven 459.0 and lock profits.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached (₹1,630>₹1,590.85); move stop to breakeven 1,477.30 and trail remainder.
-- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached (₹1,176>₹1,156.59); bank part, trail rest and set stop to breakeven 1,018.8.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached (₹2,916>₹2,846.56); trail remaining position toward T3 3,018.07.
+- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Parkhu score 84.4, buy band, 2R target aligns with bullish regime and low risk profile.
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 hit; partial profit to be booked, trail stop to breakeven ₹1,018.80.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 hit; partial profit to be booked, move stop to breakeven ₹1,477.30.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 hit; partial profit to be booked, move stop to breakeven ₹459.00.
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached; trail remainder toward T3 target ₹3,018.07.
+- **AUROPHARMA** [watch/medium] entry=1843.0 stop=1761.63 t1=2005.75 hold=17d — MFE modest (+7.3%); price above entry but below next target, monitor for upside.
+- **KOVAI** [watch/medium] entry=6691.0 stop=6297.49 t1=7478.03 hold=16d — Strong MFE (+13.96%) but still below next resistance; hold for further upside.
+- **MCX** [watch/medium] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Near stop level, limited upside; keep under observation.
+- **KRISHNADEF** [watch/medium] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Healthy MFE (+14.2%) with manageable drawdown; watch for continuation.
+- **METROPOLIS** [watch/medium] entry=614.95 stop=575.22 t1=694.41 hold=17d — Price marginally above entry; modest MFE suggests waiting for clearer signal.
+- **RACLGEAR** [watch/medium] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — MFE strong (+19.9%) but price near target; monitor for breakout.
+- **SUDEEPPHRM** [watch/medium] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — MFE solid (+14.5%) but recent MAE (-6.35%) warrants caution.
 
 ### AI stock reviews
 
-- **CARRARO** [high] The stock is in a bullish trend with ADX above 30 and RSI near 67, indicating strong momentum. With a target of 742.17 reachable in about 13 trading days and a 2:1 reward‑to‑risk, the setup aligns with a sub‑month swing. Low VIX and a low‑risk regime further support a short‑term upside.
-  - catalysts: Q3 earnings beat expectations, New order wins in agricultural equipment, Favorable government incentives for manufacturing
-  - risks: Broader market pullback, Unexpected policy tightening, Supply‑chain disruptions, Higher input cost pressure
-  - watch: A break below the stop level (588.62) or a sharp decline in ADX below 25 would invalidate the trade; conversely, price approaching the T1 target with sustained volume confirms the thesis.
+- **CARRARO** [high] Carraro India Ltd. is in a strong bullish trend with an ADX of 33.5 and RSI at 66.7, indicating momentum and room for upside. The stock trades near its 52‑week high (only 7.3% below) and the target of 742.17 is reachable within the 13‑day hold horizon, fitting a sub‑month swing. Low overall market risk and a bullish regime further support a short‑term upside play.
+  - catalysts: Quarterly earnings release, Seasonal demand surge for agricultural equipment, Positive sector momentum in producer manufacturing
+  - risks: Broad market pullback despite low VIX, Policy changes affecting farm subsidies, Competitive pressure from larger tractor manufacturers
+  - watch: A break below the stop at 588.62 or a sharp drop in ADX below 25 would invalidate the setup; conversely, price approaching the T1 target with sustained volume confirms the thesis.
 
 ### Claude feed
 
-Regime: Bullish market, low VIX, low overall risk. Stance: selective_aggressive. Top idea: CARRARO (consider_entry, high conviction). Open positions needing action: KOTAKBANK, ICICIBANK, APLLTD, LAURUSLABS (manage_open, high conviction). Caveats: 35% of score points missing, governance data absent, risk‑reward constant 0.67, no historic win‑rate.
+Regime: Bullish market, low volatility, DII net buying, FII net outflow. Stance: selective_aggressive. Top idea: CARRARO (high conviction buy). Open book actions: partial profit taking on APLLTD, ICICIBANK, KOTAKBANK; trail LAURUSLABS toward T3; monitor other holdings. Caveats: score coverage 65%, missing news/institutional data, risk‑reward estimates provisional.
 
 
 ## Market news (AI top impact)
 
-1. **[medium]** Declaration of Commercial Operation of NTPC Renewable Energy Limited (NTPCGREEN) — Marks the start of commercial generation from a new renewable asset, boosting India's clean power capacity and supporting the broader energy sector outlook.
-2. **[medium]** Qualified Institutional Placement by Cholamandalam Investment and Finance Company Limited (CHOLAFIN) — A QIP raises fresh capital for the NBFC, potentially enhancing loan growth and influencing sentiment in the financial services sector amid a bullish market regime.
-3. **[medium]** Joint Venture update with Faurecia Automotive Seating India Private Limited (GABRIEL) — Signals expansion in the automotive components space, a sector benefiting from higher vehicle demand; could lift related supplier stocks.
-4. **[low]** Re‑classification of Edelweiss Financial Services from Promoter to Public Category (EDELWEISS) — Changes promoter shareholding structure, which may affect voting dynamics but has limited immediate market‑wide effect.
-5. **[low]** Successful completion of corporate action by BKM Industries Limited (BKMINDST) — Finalises a scheme of arrangement, removing a corporate action pending item; minimal impact beyond the company itself.
-6. **[low]** Trading Window closure – Bharti Airtel Limited (BHARTIARTL) — Standard insider‑trading compliance notice; does not affect sector or market sentiment.
-7. **[low]** Trading Window closure – Persistent Systems Limited (PERSISTENT) — Routine compliance filing; limited relevance to broader market dynamics.
-8. **[low]** Trading Window closure – Siemens Limited (SIEMENS) — Compliance disclosure with no immediate sector‑wide implications.
-9. **[low]** Credit Rating update – TBO Tek Limited (TBOTEK) — Potentially influences the company's borrowing cost but unlikely to move broader market indices.
-10. **[low]** General Updates – Incorporation of Indirect Subsidiary by Motherson (MOTHERSON) — Corporate structuring activity with negligible impact on market sentiment or sector performance.
+1. **[high]** Declaration Of Commercial Operation Of NTPC Renewable Energy Limited, A Wholly Owned Subsidiary Of NTPC Green Energy Limited (NTPCGREEN) — Marks the start of commercial generation from a major renewable subsidiary, boosting the green energy sector and supporting bullish sentiment in infrastructure and ESG‑focused indices.
+2. **[medium]** Qualified Institutional Placement (CHOLAFIN) — A sizable QIP raises fresh capital for the finance company, potentially diluting existing shareholders but also indicating strong funding demand in the NBFC sector, which can influence the financial services index.
+3. **[medium]** Disclosure of Observation Letters from BSE and National Stock Exchange (HEALTHX) — Regulatory observation letters signal possible compliance issues for a health‑tech firm, raising sector‑wide risk sentiment for biotech and digital health stocks.
+4. **[low]** Trading Window Closure (BHARTIARTL) — Routine insider‑trading restriction for a large‑cap telecom leader; limited direct effect on market breadth but noted by investors monitoring governance.
+5. **[low]** Trading Window Closure (BHARTIHEXA) — Similar routine restriction for Bharti Hexacom; minimal sector impact beyond the telecom group.
+6. **[low]** Trading Window Closure (PERSISTENT) — Standard compliance filing for a mid‑cap IT services firm; unlikely to move broader indices.
+7. **[low]** Trading Window Closure (ONESOURCE) — Routine insider‑trading notice for a specialty pharma company; limited market‑wide relevance.
+8. **[low]** Update on Joint Venture with Faurecia Automotive Seating India Private Limited (GABRIEL) — Joint venture in automotive seating may benefit the niche auto components segment but is unlikely to affect overall market sentiment.
+9. **[low]** Re‑classification from Promoter to Public Category (EDELWEISS) — Corporate restructuring for a financial services firm; modest impact confined to the company’s shareholding pattern.
+10. **[low]** Pendency of Litigation(s) / Dispute(s) Impacting the Company (SRIT) — Legal pendency for a small‑cap firm; generally limited to the stock itself without broader sector implications.
 
 ## Deep-dive URLs (after push)
 

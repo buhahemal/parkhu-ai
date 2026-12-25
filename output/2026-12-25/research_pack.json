@@ -5,7 +5,7 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-25",
-  "generated_at_ist": "2026-12-25T00:45:46.098071+05:30",
+  "generated_at_ist": "2026-12-25T06:10:28.374060+05:30",
   "data_quality": {
     "critical_ok": true,
     "reasons": [],
@@ -43,7 +43,7 @@
     "crude": 80.93,
     "crude_pct_change": -0.44,
     "usdinr": 92.83,
-    "usdinr_pct_change": 0.08,
+    "usdinr_pct_change": -0.02,
     "us_sp500_pct": 0.71,
     "us_dow_pct": 0.86,
     "us_vix": 14.82,
@@ -51,11 +51,11 @@
     "dxy": 106.06,
     "dxy_pct": -0.29,
     "us_10y": 5.03,
-    "asia_cue": "Mixed",
+    "asia_cue": "Bullish",
     "europe_cue": "Bullish",
     "global_risk": "Risk-On",
     "overall_risk": "Low",
-    "generated_at_ist": "2026-12-25T00:45:27.105665+05:30"
+    "generated_at_ist": "2026-12-25T06:10:08.698367+05:30"
   },
   "world_markets": [
     {
@@ -64,10 +64,10 @@
         {
           "label": "Nikkei",
           "metric": "NIKKEI",
-          "value": 60196.63,
-          "pct_change": -1.34,
-          "tone": "bear",
-          "session_date": "2026-12-23"
+          "value": 60495.29,
+          "pct_change": 0.5,
+          "tone": "bull",
+          "session_date": "2026-12-25"
         },
         {
           "label": "Hang Seng",
@@ -117,10 +117,10 @@
         {
           "label": "FTSE 100",
           "metric": "FTSE",
-          "value": 10938.0,
-          "pct_change": 0.28,
+          "value": 10907.4,
+          "pct_change": 0.97,
           "tone": "bull",
-          "session_date": "2026-12-24"
+          "session_date": "2026-12-23"
         },
         {
           "label": "DAX",
@@ -184,9 +184,9 @@
           "label": "USDINR",
           "metric": "USDINR",
           "value": 92.83,
-          "pct_change": 0.08,
+          "pct_change": -0.02,
           "tone": "neutral",
-          "session_date": "2026-12-24"
+          "session_date": "2026-12-25"
         },
         {
           "label": "Crude WTI",
@@ -216,7 +216,7 @@
           "label": "US 10Y",
           "metric": "US_10Y_YIELD",
           "value": 5.03,
-          "pct_change": 0.08,
+          "pct_change": 0.0,
           "tone": "neutral",
           "session_date": "2026-12-24"
         },
@@ -265,8 +265,8 @@
         "ENGINERSIN",
         "NGLFINE",
         "APLLTD",
-        "HMVL",
         "BRAHMINFRA",
+        "HMVL",
         "TALBROAUTO",
         "PRIVISCL",
         "MENNPIS",
@@ -291,10 +291,10 @@
         "FORCEMOT",
         "BANARBEADS",
         "EICHERMOT",
-        "ADVENZYMES",
         "DIVISLAB",
         "EMCURE",
-        "SHRIPISTON"
+        "SHRIPISTON",
+        "ADVENZYMES"
       ],
       "dropped_symbols": [],
       "survivor_symbols_truncated": true,
@@ -325,8 +325,8 @@
         "ENGINERSIN",
         "NGLFINE",
         "APLLTD",
-        "HMVL",
         "BRAHMINFRA",
+        "HMVL",
         "TALBROAUTO",
         "PRIVISCL",
         "MENNPIS",
@@ -351,10 +351,10 @@
         "FORCEMOT",
         "BANARBEADS",
         "EICHERMOT",
-        "ADVENZYMES",
         "DIVISLAB",
         "EMCURE",
-        "SHRIPISTON"
+        "SHRIPISTON",
+        "ADVENZYMES"
       ],
       "dropped_symbols": [
         "BETA",
@@ -462,10 +462,10 @@
         "GLOBAL",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "LUMAXTECH",
         "SUNTECK",
-        "ACE"
+        "ACE",
+        "HINDUNILVR"
       ],
       "dropped_symbols": [
         "DHABRIYA",
@@ -573,10 +573,10 @@
         "GLOBAL",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "LUMAXTECH",
         "SUNTECK",
-        "ACE"
+        "ACE",
+        "HINDUNILVR"
       ],
       "dropped_symbols": [
         "ARROWGREEN",
@@ -647,9 +647,9 @@
         "RACLGEAR",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "LUMAXTECH",
         "ACE",
+        "HINDUNILVR",
         "MEDANTA",
         "KRISHNADEF",
         "HMAAGRO",
@@ -660,8 +660,8 @@
         "UNITEDPOLY",
         "PGIL",
         "CHALET",
-        "HONASA",
-        "ENDURANCE"
+        "ENDURANCE",
+        "HONASA"
       ],
       "dropped_symbols": [
         "ALIVUS",
@@ -757,9 +757,9 @@
         "RACLGEAR",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "LUMAXTECH",
         "ACE",
+        "HINDUNILVR",
         "MEDANTA",
         "KRISHNADEF",
         "HMAAGRO",
@@ -770,8 +770,8 @@
         "UNITEDPOLY",
         "PGIL",
         "CHALET",
-        "HONASA",
         "ENDURANCE",
+        "HONASA",
         "SUDEEPPHRM"
       ],
       "dropped_symbols": [
@@ -822,20 +822,20 @@
         "RACLGEAR",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "LUMAXTECH",
         "ACE",
+        "HINDUNILVR",
         "KRISHNADEF",
         "RUSTOMJEE",
         "PGIL",
         "CHALET",
-        "HONASA",
         "ENDURANCE",
+        "HONASA",
         "SUDEEPPHRM",
         "SOLARA",
         "AVTNPL",
-        "KARNIKA",
         "INOXINDIA",
+        "KARNIKA",
         "HEGAM",
         "PARAS",
         "MINDACORP",
@@ -927,14 +927,14 @@
         "RACLGEAR",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "ACE",
+        "HINDUNILVR",
         "KRISHNADEF",
         "RUSTOMJEE",
         "PGIL",
         "CHALET",
-        "HONASA",
         "ENDURANCE",
+        "HONASA",
         "SUDEEPPHRM",
         "AVTNPL",
         "INOXINDIA",
@@ -978,8 +978,8 @@
         "NINSYS",
         "JSWHL",
         "PULZ",
-        "SACHEEROME",
         "WOL3D",
+        "SACHEEROME",
         "SHARDAMOTR",
         "RBLBANK",
         "CUBEXTUB",
@@ -1047,13 +1047,13 @@
         "RACLGEAR",
         "NEULANDLAB",
         "EMUDHRA",
-        "HINDUNILVR",
         "ACE",
+        "HINDUNILVR",
         "KRISHNADEF",
         "PGIL",
         "CHALET",
-        "HONASA",
         "ENDURANCE",
+        "HONASA",
         "SUDEEPPHRM",
         "AVTNPL",
         "INOXINDIA",
@@ -1337,8 +1337,8 @@
           "ENGINERSIN",
           "NGLFINE",
           "APLLTD",
-          "HMVL",
           "BRAHMINFRA",
+          "HMVL",
           "TALBROAUTO",
           "PRIVISCL",
           "MENNPIS",
@@ -1363,10 +1363,10 @@
           "FORCEMOT",
           "BANARBEADS",
           "EICHERMOT",
-          "ADVENZYMES",
           "DIVISLAB",
           "EMCURE",
-          "SHRIPISTON"
+          "SHRIPISTON",
+          "ADVENZYMES"
         ],
         "dropped_symbols": [],
         "survivor_symbols_truncated": true,
@@ -1400,8 +1400,8 @@
           "ENGINERSIN",
           "NGLFINE",
           "APLLTD",
-          "HMVL",
           "BRAHMINFRA",
+          "HMVL",
           "TALBROAUTO",
           "PRIVISCL",
           "MENNPIS",
@@ -1426,10 +1426,10 @@
           "FORCEMOT",
           "BANARBEADS",
           "EICHERMOT",
-          "ADVENZYMES",
           "DIVISLAB",
           "EMCURE",
-          "SHRIPISTON"
+          "SHRIPISTON",
+          "ADVENZYMES"
         ],
         "dropped_symbols": [
           "BETA",
@@ -1540,10 +1540,10 @@
           "GLOBAL",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "LUMAXTECH",
           "SUNTECK",
-          "ACE"
+          "ACE",
+          "HINDUNILVR"
         ],
         "dropped_symbols": [
           "DHABRIYA",
@@ -1654,10 +1654,10 @@
           "GLOBAL",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "LUMAXTECH",
           "SUNTECK",
-          "ACE"
+          "ACE",
+          "HINDUNILVR"
         ],
         "dropped_symbols": [
           "ARROWGREEN",
@@ -1731,9 +1731,9 @@
           "RACLGEAR",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "LUMAXTECH",
           "ACE",
+          "HINDUNILVR",
           "MEDANTA",
           "KRISHNADEF",
           "HMAAGRO",
@@ -1744,8 +1744,8 @@
           "UNITEDPOLY",
           "PGIL",
           "CHALET",
-          "HONASA",
-          "ENDURANCE"
+          "ENDURANCE",
+          "HONASA"
         ],
         "dropped_symbols": [
           "ALIVUS",
@@ -1844,9 +1844,9 @@
           "RACLGEAR",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "LUMAXTECH",
           "ACE",
+          "HINDUNILVR",
           "MEDANTA",
           "KRISHNADEF",
           "HMAAGRO",
@@ -1857,8 +1857,8 @@
           "UNITEDPOLY",
           "PGIL",
           "CHALET",
-          "HONASA",
           "ENDURANCE",
+          "HONASA",
           "SUDEEPPHRM"
         ],
         "dropped_symbols": [
@@ -1912,20 +1912,20 @@
           "RACLGEAR",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "LUMAXTECH",
           "ACE",
+          "HINDUNILVR",
           "KRISHNADEF",
           "RUSTOMJEE",
           "PGIL",
           "CHALET",
-          "HONASA",
           "ENDURANCE",
+          "HONASA",
           "SUDEEPPHRM",
           "SOLARA",
           "AVTNPL",
-          "KARNIKA",
           "INOXINDIA",
+          "KARNIKA",
           "HEGAM",
           "PARAS",
           "MINDACORP",
@@ -2020,14 +2020,14 @@
           "RACLGEAR",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "ACE",
+          "HINDUNILVR",
           "KRISHNADEF",
           "RUSTOMJEE",
           "PGIL",
           "CHALET",
-          "HONASA",
           "ENDURANCE",
+          "HONASA",
           "SUDEEPPHRM",
           "AVTNPL",
           "INOXINDIA",
@@ -2071,8 +2071,8 @@
           "NINSYS",
           "JSWHL",
           "PULZ",
-          "SACHEEROME",
           "WOL3D",
+          "SACHEEROME",
           "SHARDAMOTR",
           "RBLBANK",
           "CUBEXTUB",
@@ -2143,13 +2143,13 @@
           "RACLGEAR",
           "NEULANDLAB",
           "EMUDHRA",
-          "HINDUNILVR",
           "ACE",
+          "HINDUNILVR",
           "KRISHNADEF",
           "PGIL",
           "CHALET",
-          "HONASA",
           "ENDURANCE",
+          "HONASA",
           "SUDEEPPHRM",
           "AVTNPL",
           "INOXINDIA",
@@ -3153,7 +3153,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 1,
+        "reconfirmed_count": 2,
         "notes": null
       },
       {
@@ -4228,15 +4228,14 @@
       }
     ],
     "fallback_used": false,
-    "generated_at_ist": "2026-12-25T00:45:48.310555+05:30",
-    "market_brief": "India\u2019s equity market stays bullish with Nifty up 0.24% and VIX at a low 13.07, signalling low volatility. DII buying (\u20b92,211\u202fmn) offsets modest FII outflows, underpinning the upside. Several bank stocks have breached their T1 targets, prompting partial profit\u2011taking. The sole new idea, CARRARO, offers a 2R upside in this low\u2011risk backdrop.",
+    "generated_at_ist": "2026-12-25T06:10:31.190166+05:30",
+    "market_brief": "Nifty remains in a modest bullish trend (+0.24%) with a low VIX at 13.07, signalling a calm risk environment. DII buying (\u20b92.2k\u202fmn) offsets modest FII outflows, supporting equity upside. Macro cues from Asia and Europe stay bullish, keeping market sentiment positive.",
     "stance": "selective_aggressive",
     "focus": [
-      "Bullish market regime",
-      "Low volatility",
-      "Bank earnings momentum",
-      "Producer manufacturing upside",
-      "FII outflow risk"
+      "Bullish equity momentum",
+      "Low volatility backdrop",
+      "Bank earnings cycle",
+      "Healthcare upside"
     ],
     "suggestions": [
       {
@@ -4247,29 +4246,7 @@
         "stop": 588.62,
         "t1": 742.17,
         "hold_days": 13,
-        "rationale": "Buy band with Parkhu score 84.4, entry 639.8, stop 588.62 and 2R target 742.17; aligns with bullish regime and low VIX.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "KOTAKBANK",
-        "action": "manage_open",
-        "conviction": "high",
-        "entry": 459.0,
-        "stop": 438.62,
-        "t1": 499.77,
-        "hold_days": 16,
-        "rationale": "T1 reached (\u20b9510>\u20b9499.77); trail stop to breakeven 459.0 and lock profits.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "ICICIBANK",
-        "action": "manage_open",
-        "conviction": "high",
-        "entry": 1477.3,
-        "stop": 1420.52,
-        "t1": 1590.85,
-        "hold_days": 17,
-        "rationale": "T1 reached (\u20b91,630>\u20b91,590.85); move stop to breakeven 1,477.30 and trail remainder.",
+        "rationale": "Parkhu score 84.4, buy band, 2R target aligns with bullish regime and low risk profile.",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4280,7 +4257,29 @@
         "stop": 949.9,
         "t1": 1156.59,
         "hold_days": 16,
-        "rationale": "T1 reached (\u20b91,176>\u20b91,156.59); bank part, trail rest and set stop to breakeven 1,018.8.",
+        "rationale": "T1 hit; partial profit to be booked, trail stop to breakeven \u20b91,018.80.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "ICICIBANK",
+        "action": "manage_open",
+        "conviction": "high",
+        "entry": 1477.3,
+        "stop": 1420.52,
+        "t1": 1590.85,
+        "hold_days": 17,
+        "rationale": "T1 hit; partial profit to be booked, move stop to breakeven \u20b91,477.30.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "action": "manage_open",
+        "conviction": "high",
+        "entry": 459.0,
+        "stop": 438.62,
+        "t1": 499.77,
+        "hold_days": 16,
+        "rationale": "T1 hit; partial profit to be booked, move stop to breakeven \u20b9459.00.",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4291,145 +4290,222 @@
         "stop": 2160.48,
         "t1": 2675.04,
         "hold_days": 17,
-        "rationale": "T2 reached (\u20b92,916>\u20b92,846.56); trail remaining position toward T3 3,018.07.",
+        "rationale": "T2 reached; trail remainder toward T3 target \u20b93,018.07.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "AUROPHARMA",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 1843.0,
+        "stop": 1761.63,
+        "t1": 2005.75,
+        "hold_days": 17,
+        "rationale": "MFE modest (+7.3%); price above entry but below next target, monitor for upside.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "KOVAI",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 6691.0,
+        "stop": 6297.49,
+        "t1": 7478.03,
+        "hold_days": 16,
+        "rationale": "Strong MFE (+13.96%) but still below next resistance; hold for further upside.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "MCX",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 4100.7,
+        "stop": 3815.49,
+        "t1": 4671.13,
+        "hold_days": 16,
+        "rationale": "Near stop level, limited upside; keep under observation.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "KRISHNADEF",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 1426.4,
+        "stop": 1312.29,
+        "t1": 1654.62,
+        "hold_days": 11,
+        "rationale": "Healthy MFE (+14.2%) with manageable drawdown; watch for continuation.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "METROPOLIS",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 614.95,
+        "stop": 575.22,
+        "t1": 694.41,
+        "hold_days": 17,
+        "rationale": "Price marginally above entry; modest MFE suggests waiting for clearer signal.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "RACLGEAR",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 1689.2,
+        "stop": 1554.06,
+        "t1": 1959.47,
+        "hold_days": 14,
+        "rationale": "MFE strong (+19.9%) but price near target; monitor for breakout.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "SUDEEPPHRM",
+        "action": "watch",
+        "conviction": "medium",
+        "entry": 1441.3,
+        "stop": 1326.0,
+        "t1": 1671.91,
+        "hold_days": 13,
+        "rationale": "MFE solid (+14.5%) but recent MAE (-6.35%) warrants caution.",
         "levels_source": "parkhu_deterministic"
       }
     ],
     "open_book_notes": [
-      "KOTAKBANK: trail stop to 459.0 after T1 breach",
-      "ICICIBANK: trail stop to 1,477.30 after T1 breach",
-      "APLLTD: trail stop to 1,018.8 after T1 breach",
-      "LAURUSLABS: trail towards T3 after T2 breach"
+      "APLLTD \u2013 partial profit booked, stop moved to breakeven",
+      "ICICIBANK \u2013 partial profit booked, stop moved to breakeven",
+      "KOTAKBANK \u2013 partial profit booked, stop moved to breakeven",
+      "LAURUSLABS \u2013 trailing remainder toward T3",
+      "RBLBANK \u2013 earnings upcoming, consider reducing exposure"
     ],
-    "claude_feed": "Regime: Bullish market, low VIX, low overall risk. Stance: selective_aggressive. Top idea: CARRARO (consider_entry, high conviction). Open positions needing action: KOTAKBANK, ICICIBANK, APLLTD, LAURUSLABS (manage_open, high conviction). Caveats: 35% of score points missing, governance data absent, risk\u2011reward constant 0.67, no historic win\u2011rate.",
+    "claude_feed": "Regime: Bullish market, low volatility, DII net buying, FII net outflow. Stance: selective_aggressive. Top idea: CARRARO (high conviction buy). Open book actions: partial profit taking on APLLTD, ICICIBANK, KOTAKBANK; trail LAURUSLABS toward T3; monitor other holdings. Caveats: score coverage 65%, missing news/institutional data, risk\u2011reward estimates provisional.",
     "stock_reviews": [
       {
         "symbol": "CARRARO",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "The stock is in a bullish trend with ADX above 30 and RSI near 67, indicating strong momentum. With a target of 742.17 reachable in about 13 trading days and a 2:1 reward\u2011to\u2011risk, the setup aligns with a sub\u2011month swing. Low VIX and a low\u2011risk regime further support a short\u2011term upside.",
+        "thesis": "Carraro India Ltd. is in a strong bullish trend with an ADX of 33.5 and RSI at 66.7, indicating momentum and room for upside. The stock trades near its 52\u2011week high (only 7.3% below) and the target of 742.17 is reachable within the 13\u2011day hold horizon, fitting a sub\u2011month swing. Low overall market risk and a bullish regime further support a short\u2011term upside play.",
         "catalysts": [
-          "Q3 earnings beat expectations",
-          "New order wins in agricultural equipment",
-          "Favorable government incentives for manufacturing"
+          "Quarterly earnings release",
+          "Seasonal demand surge for agricultural equipment",
+          "Positive sector momentum in producer manufacturing"
         ],
         "risks": [
-          "Broader market pullback",
-          "Unexpected policy tightening",
-          "Supply\u2011chain disruptions",
-          "Higher input cost pressure"
+          "Broad market pullback despite low VIX",
+          "Policy changes affecting farm subsidies",
+          "Competitive pressure from larger tractor manufacturers"
         ],
-        "what_to_watch": "A break below the stop level (588.62) or a sharp decline in ADX below 25 would invalidate the trade; conversely, price approaching the T1 target with sustained volume confirms the thesis.",
+        "what_to_watch": "A break below the stop at 588.62 or a sharp drop in ADX below 25 would invalidate the setup; conversely, price approaching the T1 target with sustained volume confirms the thesis.",
         "entry": 639.8,
         "stop": 588.62,
         "t1": 742.17,
         "hold_days": 13,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2026-12-25T00:45:49.357830+05:30"
+        "generated_at_ist": "2026-12-25T06:10:31.917367+05:30"
       }
     ]
   },
   "market_news_top10": [
     {
       "rank": 1,
-      "headline": "Declaration of Commercial Operation of NTPC Renewable Energy Limited",
+      "headline": "Declaration Of Commercial Operation Of NTPC Renewable Energy Limited, A Wholly Owned Subsidiary Of NTPC Green Energy Limited",
       "symbol": "NTPCGREEN",
-      "impact": "medium",
-      "why_it_matters": "Marks the start of commercial generation from a new renewable asset, boosting India's clean power capacity and supporting the broader energy sector outlook.",
-      "source_date": "24-Dec-2026 23:39:10",
+      "impact": "high",
+      "why_it_matters": "Marks the start of commercial generation from a major renewable subsidiary, boosting the green energy sector and supporting bullish sentiment in infrastructure and ESG\u2011focused indices.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.169958+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786315+05:30"
     },
     {
       "rank": 2,
-      "headline": "Qualified Institutional Placement by Cholamandalam Investment and Finance Company Limited",
+      "headline": "Qualified Institutional Placement",
       "symbol": "CHOLAFIN",
       "impact": "medium",
-      "why_it_matters": "A QIP raises fresh capital for the NBFC, potentially enhancing loan growth and influencing sentiment in the financial services sector amid a bullish market regime.",
-      "source_date": "24-Dec-2026 22:20:52",
+      "why_it_matters": "A sizable QIP raises fresh capital for the finance company, potentially diluting existing shareholders but also indicating strong funding demand in the NBFC sector, which can influence the financial services index.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.169990+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786346+05:30"
     },
     {
       "rank": 3,
-      "headline": "Joint Venture update with Faurecia Automotive Seating India Private Limited",
-      "symbol": "GABRIEL",
+      "headline": "Disclosure of Observation Letters from BSE and National Stock Exchange",
+      "symbol": "HEALTHX",
       "impact": "medium",
-      "why_it_matters": "Signals expansion in the automotive components space, a sector benefiting from higher vehicle demand; could lift related supplier stocks.",
-      "source_date": "24-Dec-2026 22:07:29",
+      "why_it_matters": "Regulatory observation letters signal possible compliance issues for a health\u2011tech firm, raising sector\u2011wide risk sentiment for biotech and digital health stocks.",
+      "source_date": "25-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.169995+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786351+05:30"
     },
     {
       "rank": 4,
-      "headline": "Re\u2011classification of Edelweiss Financial Services from Promoter to Public Category",
-      "symbol": "EDELWEISS",
+      "headline": "Trading Window Closure",
+      "symbol": "BHARTIARTL",
       "impact": "low",
-      "why_it_matters": "Changes promoter shareholding structure, which may affect voting dynamics but has limited immediate market\u2011wide effect.",
-      "source_date": "24-Dec-2026 22:12:56",
+      "why_it_matters": "Routine insider\u2011trading restriction for a large\u2011cap telecom leader; limited direct effect on market breadth but noted by investors monitoring governance.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.169998+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786354+05:30"
     },
     {
       "rank": 5,
-      "headline": "Successful completion of corporate action by BKM Industries Limited",
-      "symbol": "BKMINDST",
+      "headline": "Trading Window Closure",
+      "symbol": "BHARTIHEXA",
       "impact": "low",
-      "why_it_matters": "Finalises a scheme of arrangement, removing a corporate action pending item; minimal impact beyond the company itself.",
-      "source_date": "24-Dec-2026 21:47:56",
+      "why_it_matters": "Similar routine restriction for Bharti Hexacom; minimal sector impact beyond the telecom group.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.170000+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786356+05:30"
     },
     {
       "rank": 6,
-      "headline": "Trading Window closure \u2013 Bharti Airtel Limited",
-      "symbol": "BHARTIARTL",
+      "headline": "Trading Window Closure",
+      "symbol": "PERSISTENT",
       "impact": "low",
-      "why_it_matters": "Standard insider\u2011trading compliance notice; does not affect sector or market sentiment.",
-      "source_date": "24-Dec-2026 22:57:39",
+      "why_it_matters": "Standard compliance filing for a mid\u2011cap IT services firm; unlikely to move broader indices.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.170004+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786359+05:30"
     },
     {
       "rank": 7,
-      "headline": "Trading Window closure \u2013 Persistent Systems Limited",
-      "symbol": "PERSISTENT",
+      "headline": "Trading Window Closure",
+      "symbol": "ONESOURCE",
       "impact": "low",
-      "why_it_matters": "Routine compliance filing; limited relevance to broader market dynamics.",
-      "source_date": "24-Dec-2026 22:22:46",
+      "why_it_matters": "Routine insider\u2011trading notice for a specialty pharma company; limited market\u2011wide relevance.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.170006+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786361+05:30"
     },
     {
       "rank": 8,
-      "headline": "Trading Window closure \u2013 Siemens Limited",
-      "symbol": "SIEMENS",
+      "headline": "Update on Joint Venture with Faurecia Automotive Seating India Private Limited",
+      "symbol": "GABRIEL",
       "impact": "low",
-      "why_it_matters": "Compliance disclosure with no immediate sector\u2011wide implications.",
-      "source_date": "24-Dec-2026 22:09:00",
+      "why_it_matters": "Joint venture in automotive seating may benefit the niche auto components segment but is unlikely to affect overall market sentiment.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.170009+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786364+05:30"
     },
     {
       "rank": 9,
-      "headline": "Credit Rating update \u2013 TBO Tek Limited",
-      "symbol": "TBOTEK",
+      "headline": "Re\u2011classification from Promoter to Public Category",
+      "symbol": "EDELWEISS",
       "impact": "low",
-      "why_it_matters": "Potentially influences the company's borrowing cost but unlikely to move broader market indices.",
-      "source_date": "24-Dec-2026 22:12:05",
+      "why_it_matters": "Corporate restructuring for a financial services firm; modest impact confined to the company\u2019s shareholding pattern.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.170012+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786367+05:30"
     },
     {
       "rank": 10,
-      "headline": "General Updates \u2013 Incorporation of Indirect Subsidiary by Motherson",
-      "symbol": "MOTHERSON",
+      "headline": "Pendency of Litigation(s) / Dispute(s) Impacting the Company",
+      "symbol": "SRIT",
       "impact": "low",
-      "why_it_matters": "Corporate structuring activity with negligible impact on market sentiment or sector performance.",
-      "source_date": "24-Dec-2026 23:33:09",
+      "why_it_matters": "Legal pendency for a small\u2011cap firm; generally limited to the stock itself without broader sector implications.",
+      "source_date": "24-Dec-2026",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-25T00:45:52.170015+05:30"
+      "generated_at_ist": "2026-12-25T06:10:35.786369+05:30"
     }
   ]
 }
