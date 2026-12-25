@@ -122,7 +122,7 @@ Producer Manufacturing (Auto Parts: OEM) · CMP ₹640 · score **84.4** (Buy)
 
 **Position:** 15 shares · deploy ₹9,597 (9.6% of capital) · risk ₹768 (0.77%) if stopped · profit ₹1,536 at T1, ₹2,303 at T2 · size set by exposure cap (10%/name)
 
-**Evidence:** ADX 33.5 · RSI 66.7 · delivery 47.4% · RS vs Nifty 42%, vs sector 43% · 1m 39.9%, 3m 16.8% · -7.3% from 52w high · ATR 4.5% of price · factor rank 59 · TV Buy · next earnings date **unknown**
+**Evidence:** ADX 33.5 · RSI 66.7 · delivery 47.4% · RS vs Nifty 42%, vs sector 43% · 1m 39.9%, 3m 16.8% · -7.3% from 52w high · ATR 4.5% of price · factor rank 58 · TV Buy · next earnings date **unknown**
 
 **Invalidation:** a close below ₹589; no earnings date is available for this name, so the KB-05 21-day results blackout could not be verified — check the calendar before entering; the real structural invalidation is lower, at ₹557 — the stop can trigger while the thesis is still intact; T1 needs a break to new highs; the 52-week high is 7.83% above entry.
 

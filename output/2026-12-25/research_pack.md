@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-25
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-25T12:25:32.877296+05:30
+- **generated_at_ist:** 2026-12-25T18:09:29.280957+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -93,28 +93,28 @@
 
 ## Swing candidates (top)
 
-- NGLFINE: score=14 rs_nifty=13.31 deliv=56.85
 - MROTEK: score=14 rs_nifty=6.5 deliv=80.18
-- CPPLUS: score=13 rs_nifty=10.58 deliv=42.38
-- SAMBHV: score=13 rs_nifty=15.24 deliv=55.96
-- KRISHNADEF: score=13 rs_nifty=25.26 deliv=43.52
-- PHOENIXLTD: score=13 rs_nifty=2.39 deliv=62.53
-- GMMPFAUDLR: score=13 rs_nifty=35.4 deliv=45.77
-- POONAWALLA: score=13 rs_nifty=4.24 deliv=46.26
-- STYLEBAAZA: score=13 rs_nifty=30.04 deliv=44.03
-- EIMCOELECO: score=13 rs_nifty=18.23 deliv=53.71
-- HLEGLAS: score=13 rs_nifty=27.93 deliv=59.65
+- NGLFINE: score=14 rs_nifty=13.31 deliv=56.85
 - JYOTICNC: score=13 rs_nifty=12.25 deliv=49.21
-- RUBICON: score=13 rs_nifty=23.3 deliv=46.7
-- NYKAA: score=13 rs_nifty=4.54 deliv=49.5
-- SYSTMTXC: score=13 rs_nifty=26.44 deliv=89.76
+- THELEELA: score=13 rs_nifty=9.23 deliv=50.48
+- PHOENIXLTD: score=13 rs_nifty=2.39 deliv=62.53
+- CHALET: score=13 rs_nifty=13.73 deliv=41.68
+- MTARTECH: score=13 rs_nifty=33.95 deliv=49.78
+- HAL: score=13 rs_nifty=19.89 deliv=44.4
+- SUDEEPPHRM: score=13 rs_nifty=24.27 deliv=47.72
+- AIROLAM: score=13 rs_nifty=13.86 deliv=86.72
+- JAYNECOIND: score=13 rs_nifty=9.83 deliv=49.44
+- HONASA: score=13 rs_nifty=11.26 deliv=43.25
+- CPPLUS: score=13 rs_nifty=10.58 deliv=42.38
+- POONAWALLA: score=13 rs_nifty=4.24 deliv=46.26
+- DIFFNKG: score=13 rs_nifty=18.98 deliv=54.44
 
 ## World markets (India cues)
 
 ### Asia
 - Nikkei: -0.61% (bear)
 - Hang Seng: +0.46% (bull)
-- Shanghai: -0.54% (bear)
+- Shanghai: -0.73% (bear)
 - Kospi: +0.44% (bull)
 - Taiwan: +2.06% (bull)
 - ASX 200: +0.65% (bull)
@@ -145,51 +145,42 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** defensive
 
-The market remains bearish with Nifty down 0.96% and a low VIX of 12.66, indicating limited volatility. FII net outflows of ₹1.86bn contrast with DII inflows of ₹2.21bn, keeping overall risk at medium. Asian cues are mixed while Europe shows bullish sentiment.
+The Indian equity market stays bearish with Nifty down 0.96% and VIX low at 12.66, suggesting limited volatility. FI net selling and DI net buying keep overall risk at medium. Health‑tech and producer‑manufacturing sectors show upside, while banks face earnings pressure. Caution is advised with a defensive tilt, adding only high‑conviction longs.
 
-- **NGLFINE** [consider_entry/high] entry=3083.0 stop=2839.7 t1=3602.0 hold=19d — Parkhu score 86.7, buy band, 2.13 R:R and health‑tech exposure fits defensive tilt
-- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Parkhu score 84.4, buy band, 2.0 R:R and producer‑manufacturing upside in a bearish backdrop
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial profit taken, trail remainder and move stop to breakeven ₹459
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, partial profit taken, trail remainder and move stop to breakeven ₹1,477.30
-- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, bank part, trail rest and set stop at breakeven ₹1,018.80
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, add to profit, trail remainder toward T3 ₹3,018.07
-- **AUROPHARMA** [watch/medium] entry=1843.0 stop=1761.63 t1=2005.75 hold=17d — Open position with modest MFE 7.3% and still above entry
-- **KOVAI** [watch/medium] entry=6691.0 stop=6297.49 t1=7478.03 hold=16d — Open position showing 13.9% upside, no immediate action required
-- **ITCHOTELS** [watch/low] entry=197.8 stop=185.97 t1=221.45 hold=17d — Small MFE 4.8% and near‑stop proximity
-- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Minimal upside (1.9% MFE) and close to stop
-- **KRISHNADEF** [watch/medium] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — 14.2% MFE, still room for upside
-- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — 9.6% MFE, stable but no trigger
-- **RACLGEAR** [watch/medium] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — 19.9% MFE, near target but no exit signal
-- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — 14.5% MFE but higher downside risk
+- **NGLFINE** [consider_entry/high] entry=3083.0 stop=2839.7 t1=3602.0 hold=19d — Parkhu score 86.7, Buy band and RR 2.13 fit defensive bias
+- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Parkhu score 84.4, Buy band with RR 2.0 offers strong upside
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached (₹510>₹499.77); bank partial, move stop to breakeven ₹459
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached (₹1,630>₹1,590.85); bank partial, move stop to breakeven ₹1,477.30
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached (₹2,916>₹2,846.56); trail remainder toward T3
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached (₹1,176>₹1,156.59); bank partial, trail rest, set stop breakeven ₹1,018.80
+- **KOVAI** [watch/medium] entry=6691.0 stop=6297.49 t1=7478.03 hold=16d — MFE 13.96% and price well above entry, still room for upside
+- **ITCHOTELS** [watch/low] entry=197.8 stop=185.97 t1=221.45 hold=17d — Modest MFE 4.83% and price near stop, limited upside
+- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — MFE 1.91% only, price approaching stop
+- **KRISHNADEF** [watch/medium] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Strong MFE 14.2% with manageable drawdown
+- **METROPOLIS** [watch/medium] entry=614.95 stop=575.22 t1=694.41 hold=17d — MFE 9.59% and price above entry, monitor for pull‑back
+- **RACLGEAR** [watch/medium] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Highest MFE 19.91% but still early in trade
+- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — MFE 14.49% offset by MAE ‑6.35%, risk of reversal
 
 ### AI stock reviews
 
-- **NGLFINE** [high] NGL Fine-Chem shows a strong bullish trend with a 11% one‑month rally, outpacing both the Nifty and its health‑technology peers, making it well‑suited for a short‑term swing. The stock’s ADX above 25 and RSI in the mid‑60s indicate momentum is intact, while the entry at the current market price (₹3083) offers a clear upside to the first target of ₹3602 within roughly three weeks.
-  - catalysts: Quarterly earnings beat expectations, Launch of new specialty chemicals line, Positive regulatory news in health‑tech sector
-  - risks: Broader market weakness in a bearish regime, Potential slowdown in pharma demand, Higher input cost pressures
-  - watch: A break below the stop level of ₹2839.7 would invalidate the trade, while a decisive move above ₹3602 would confirm the upside bias.
-- **CARRARO** [high] Carraro India Ltd. is in a bullish technical phase with ADX above 30 and RSI near 67, indicating strong momentum. It outperforms both the Nifty and its sector, and is only ~7% below its 52‑week high, making the target of 742.17 reachable within a typical 13‑day swing horizon. The entry at the current price aligns with a risk‑reward of 2:1, fitting a ≤1‑month swing trade.
-  - catalysts: Q3 earnings release, Rising demand for agricultural machinery, Government infrastructure spending, Improved export orders
-  - risks: Bearish overall market regime, Elevated India VIX, Potential slowdown in manufacturing sector, Policy or regulatory changes affecting imports
-  - watch: A break below the stop level of 588.62 or a sharp drop in ADX below 25 would invalidate the setup; similarly, RSI falling under 50 or sector weakness could signal a premature exit.
+- **NGLFINE** [high] NGL Fine-Chem shows a strong bullish technical setup with a 19‑day horizon to its first target, a risk‑reward of over 2:1 and a relative strength outperformance of +13% versus the Nifty in the past month. The ADX above 25 signals a firming trend while RSI at 63 indicates room for upside without being overbought. High delivery (56.85%) and a "Strong buy" tech rating further support a short‑term swing in a bearish broader market where the stock can act as a defensive play.
+  - catalysts: Quarterly earnings beat expectations, Launch of new health‑tech product line, Favorable regulatory clearance for key formulations
+  - risks: Broad market sell‑off in a bearish regime, Potential slowdown in health‑tech demand, Execution risk on new product rollout
+  - watch: A break below the stop level of 2839.7 would invalidate the trade, while failure to sustain momentum above the entry price or a sharp drop in ADX could signal weakening trend.
+- **CARRARO** [high] Carraro India shows strong bullish momentum with ADX above 30, RSI in the upper‑mid range and a 40% one‑month price gain, out‑performing both Nifty and its sector. The stock is trading near its 52‑week high with a clear entry at 639.8 and a 2:1 reward‑to‑risk to 742.2, making it a tight‑rope swing for the next two weeks.
+  - catalysts: Q3 earnings release, New order wins in agricultural equipment, Positive government infrastructure spending, Seasonal demand uptick in farming season
+  - risks: Broad market sell‑off in bearish regime, Earnings miss or guidance downgrade, Rising raw‑material costs, Regulatory or policy shifts affecting manufacturing
+  - watch: A break below the stop at 588.62 or failure to hold above 650 on volume would invalidate the trade; failure to breach the 730 resistance within 13 days suggests weaker upside.
 
 ### Claude feed
 
-Regime: Bearish market, Nifty -0.96%, VIX low. Stance: Defensive. Top ideas: NGLFINE (score 86.7, buy band), CARRARO (score 84.4, buy band). Caveats: 35% of score points missing, governance data absent, risk‑reward constant 0.67 not filtered, R:R based on flat assumptions, no win‑rate history.
+Regime: Bearish market, low VIX, medium risk. Stance: Defensive. Top ideas: NGLFINE, CARRARO (high conviction long entries). Open positions: banks (KOTAKBANK, ICICIBANK) have hit T1 – partial bank and tighten stops; LAURUSLABS at T2 – trail to T3; APLLTD also at T1 – partial bank. Caveats: Scores provisional (35% missing), governance data absent, risk‑reward estimates generic, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[medium]** Resignation of Director/KMP/SMP (DRREDDY) — A senior resignation at Dr. Reddy's may signal strategic shifts or governance concerns, affecting investor sentiment in the pharma sector and broader market risk perception.
-2. **[medium]** Issue of Securities (GRASIM) — Grasim's securities issuance could dilute existing shareholders and indicates capital raising activity in a major conglomerate, influencing the financials and commodities space.
-3. **[medium]** General Updates (TATAPOWER) — Any material update from Tata Power can affect the energy sector outlook and may impact index weightings given its large market cap.
-4. **[low]** Trading Window (HAVELLS) — Trading window closures are routine compliance disclosures; however, Havells is a sizable consumer‑durables player, so the notice is noted for market monitoring.
-5. **[low]** Trading Window (GLOBE) — Routine insider‑trading restriction notice for Globe Enterprises; limited direct impact on broader market sentiment.
-6. **[low]** Trading Window (BMWVENTLTD) — Standard compliance filing; minimal effect on sector or index movements.
-7. **[low]** Trading Window (PRSMJOHNSN) — Routine insider‑trading notice; low market relevance.
-8. **[low]** Trading Window (DCMNVL) — Compliance disclosure with negligible market impact.
-9. **[low]** Trading Window (ZIMLAB) — Standard regulatory filing; limited sector effect.
-10. **[low]** Trading Window (GSFC) — Routine insider‑trading restriction notice for a fertilizer major; low direct market impact.
+1. **[medium]** Outcome of Board Meeting (MEHTAHITEC) — Financial results for the quarter could affect the IT hardware sector and influence investor sentiment in a bearish market.
+2. **[low]** Updates (AKSHAR) — Resumption of factory operations after a fire may improve earnings for the textile sector but has limited market-wide effect.
 
 ## Deep-dive URLs (after push)
 

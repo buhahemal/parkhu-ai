@@ -42,7 +42,7 @@
     "europe_cue": "Bullish",
     "global_risk": "Risk-On",
     "overall_risk": "Medium",
-    "generated_at_ist": "2026-12-25T12:25:22.351400+05:30"
+    "generated_at_ist": "2026-12-25T18:09:14.811881+05:30"
   },
   "funnel": [
     {
@@ -1086,7 +1086,7 @@
         "debt_equity": 0.33515083088821906,
         "revenue_growth": 22.58152026477131,
         "profit_growth": 37.28895154912142,
-        "composite_factor_rank": 59.0,
+        "composite_factor_rank": 58.0,
         "risk_score": 70,
         "in_oi_spurt": null,
         "oi_change_pct": null,
