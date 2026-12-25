@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-25",
+  "data_date": "2026-12-26",
   "capital": 100000.0,
   "kb_version": "KB v1.0 (2026-06-21)",
   "limits": {
@@ -38,11 +38,11 @@
     "dxy": 106.06,
     "dxy_pct": -0.29,
     "us_10y": 5.03,
-    "asia_cue": "Mixed",
+    "asia_cue": "Bullish",
     "europe_cue": "Bullish",
     "global_risk": "Risk-On",
     "overall_risk": "Medium",
-    "generated_at_ist": "2026-12-25T18:09:14.811881+05:30"
+    "generated_at_ist": "2026-12-26T00:33:25.970169+05:30"
   },
   "funnel": [
     {
@@ -1287,6 +1287,26 @@
         "score_now": null
       },
       {
+        "symbol": "AXISBANK",
+        "date_opened": "2026-12-04",
+        "status": "open",
+        "entry": 1443.0,
+        "stop": 1372.89,
+        "t1": 1583.23,
+        "price": 1393.3,
+        "pct": -3.44,
+        "r_multiple": -0.71,
+        "days_held": 15,
+        "horizon_t1": 16,
+        "mfe_pct": 2.63,
+        "mae_pct": -4.71,
+        "gap_flag": false,
+        "action": "EARNINGS AHEAD",
+        "detail": "results inside 21 days \u2014 KB-05 says reduce or stand aside rather than hold through the print",
+        "score_at_open": 81.8,
+        "score_now": null
+      },
+      {
         "symbol": "ICICIBANK",
         "date_opened": "2026-11-05",
         "status": "partial",
@@ -1464,26 +1484,6 @@
         "action": "HOLD",
         "detail": "-1.21% (-0.15R), 15d held, ~0d left to the T1 horizon",
         "score_at_open": 83.3,
-        "score_now": null
-      },
-      {
-        "symbol": "AXISBANK",
-        "date_opened": "2026-12-04",
-        "status": "open",
-        "entry": 1443.0,
-        "stop": 1372.89,
-        "t1": 1583.23,
-        "price": 1393.3,
-        "pct": -3.44,
-        "r_multiple": -0.71,
-        "days_held": 15,
-        "horizon_t1": 16,
-        "mfe_pct": 2.63,
-        "mae_pct": -4.71,
-        "gap_flag": false,
-        "action": "HOLD",
-        "detail": "-3.44% (-0.71R), 15d held, ~1d left to the T1 horizon",
-        "score_at_open": 81.8,
         "score_now": null
       },
       {
@@ -1893,5 +1893,5 @@
   },
   "run_mode": "post_close",
   "session_date": "2026-07-24",
-  "source_brief_date": "2026-12-25"
+  "source_brief_date": "2026-12-26"
 }
