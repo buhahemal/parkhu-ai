@@ -5,7 +5,7 @@
   "is_trading_day": false,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-26",
-  "generated_at_ist": "2026-12-26T00:33:40.473519+05:30",
+  "generated_at_ist": "2026-12-26T06:09:12.695397+05:30",
   "data_quality": {
     "critical_ok": true,
     "reasons": [],
@@ -42,8 +42,8 @@
     "dii_net": 2211.2,
     "crude": 80.93,
     "crude_pct_change": -0.44,
-    "usdinr": 92.93,
-    "usdinr_pct_change": 0.09,
+    "usdinr": 92.85,
+    "usdinr_pct_change": 0.11,
     "us_sp500_pct": 0.71,
     "us_dow_pct": 0.86,
     "us_vix": 14.82,
@@ -55,7 +55,7 @@
     "europe_cue": "Bullish",
     "global_risk": "Risk-On",
     "overall_risk": "Medium",
-    "generated_at_ist": "2026-12-26T00:33:25.970169+05:30"
+    "generated_at_ist": "2026-12-26T06:09:01.505491+05:30"
   },
   "world_markets": [
     {
@@ -183,10 +183,10 @@
         {
           "label": "USDINR",
           "metric": "USDINR",
-          "value": 92.93,
-          "pct_change": 0.09,
+          "value": 92.85,
+          "pct_change": 0.11,
           "tone": "neutral",
-          "session_date": "2026-12-25"
+          "session_date": "2026-12-24"
         },
         {
           "label": "Crude WTI",
@@ -3247,7 +3247,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 5,
+        "reconfirmed_count": 6,
         "notes": null
       },
       {
@@ -3276,7 +3276,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 3,
+        "reconfirmed_count": 4,
         "notes": null
       }
     ],
@@ -4342,14 +4342,15 @@
       }
     ],
     "fallback_used": false,
-    "generated_at_ist": "2026-12-26T00:33:42.791352+05:30",
-    "market_brief": "The Indian market stays in a bearish regime with Nifty down 0.96% and VIX low. FII outflows persist while DII buying offers modest support. Asian and European cues are bullish, tempering downside risk.",
+    "generated_at_ist": "2026-12-26T06:09:14.864398+05:30",
+    "market_brief": "The Indian equity market remains in a bearish regime with Nifty down 0.96% and VIX low at 12.66, indicating limited volatility. Overall risk is medium, FII net outflows contrast with DII buying. Asian and European cues are bullish but have not translated locally. Trade levels are provisional due to data gaps.",
     "stance": "defensive",
     "focus": [
       "Bearish Nifty trend",
-      "FII net outflows",
-      "Sector exposure in health tech and manufacturing",
-      "Low VIX volatility"
+      "Low volatility environment",
+      "FII net outflow",
+      "Health\u2011tech upside",
+      "Producer manufacturing demand"
     ],
     "suggestions": [
       {
@@ -4360,7 +4361,7 @@
         "stop": 2839.7,
         "t1": 3602.0,
         "hold_days": 19,
-        "rationale": "Parkhu score 86.7, entry 3083, RR 2.13 in health\u2011technology sector.",
+        "rationale": "Parkhu score 86.7, Buy band, 2.13R target in 19 days",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4371,7 +4372,7 @@
         "stop": 588.62,
         "t1": 742.17,
         "hold_days": 13,
-        "rationale": "Score 84.4, entry 639.8, RR 2.0, producer\u2011manufacturing exposure.",
+        "rationale": "Score 84.4, Buy band, 2R target in 13 days",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4382,7 +4383,7 @@
         "stop": 438.62,
         "t1": 499.77,
         "hold_days": 16,
-        "rationale": "T1 reached, trail stop to breakeven 459 and lock partial profits.",
+        "rationale": "T1 reached, trail stop to breakeven 459",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4393,18 +4394,7 @@
         "stop": 1420.52,
         "t1": 1590.85,
         "hold_days": 17,
-        "rationale": "T1 reached, trail stop to breakeven 1477.3 and bank partial.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "LAURUSLABS",
-        "action": "manage_open",
-        "conviction": "medium",
-        "entry": 2332.0,
-        "stop": 2160.48,
-        "t1": 2675.04,
-        "hold_days": 17,
-        "rationale": "T2 reached, trail remainder toward T3 3018 and add profit.",
+        "rationale": "T1 reached, trail stop to breakeven 1477.3",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4415,132 +4405,82 @@
         "stop": 949.9,
         "t1": 1156.59,
         "hold_days": 16,
-        "rationale": "T1 reached, bank partial, move stop to breakeven 1018.8.",
+        "rationale": "T1 reached, bank part, trail remaining position",
         "levels_source": "parkhu_deterministic"
       },
       {
-        "symbol": "KRISHNADEF",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1426.4,
-        "stop": 1312.29,
-        "t1": 1654.62,
-        "hold_days": 11,
-        "rationale": "Strong MFE but still below target; monitor for upside.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "METROPOLIS",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 614.95,
-        "stop": 575.22,
-        "t1": 694.41,
+        "symbol": "LAURUSLABS",
+        "action": "manage_open",
+        "conviction": "medium",
+        "entry": 2332.0,
+        "stop": 2160.48,
+        "t1": 2675.04,
         "hold_days": 17,
-        "rationale": "Modest gain, keep under observation.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "RACLGEAR",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1689.2,
-        "stop": 1554.06,
-        "t1": 1959.47,
-        "hold_days": 14,
-        "rationale": "Near target, watch for breakout.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "SUDEEPPHRM",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1441.3,
-        "stop": 1326.0,
-        "t1": 1671.91,
-        "hold_days": 13,
-        "rationale": "Recent rally, but risk of pullback.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "MCX",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 4100.7,
-        "stop": 3815.49,
-        "t1": 4671.13,
-        "hold_days": 16,
-        "rationale": "Limited upside, stay alert.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "ITCHOTELS",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 197.8,
-        "stop": 185.97,
-        "t1": 221.45,
-        "hold_days": 17,
-        "rationale": "Close to stop, monitor volatility.",
+        "rationale": "T2 reached, trail remainder toward T3 3018",
         "levels_source": "parkhu_deterministic"
       }
     ],
     "open_book_notes": [
-      "KOTAKBANK: bank partial, trail stop to breakeven 459",
-      "ICICIBANK: bank partial, trail stop to breakeven 1477.3",
-      "LAURUSLABS: bank more, trail toward T3 3018",
-      "APLLTD: bank partial, move stop to breakeven 1018.8",
-      "AXISBANK & RBLBANK: earnings upcoming \u2013 consider reducing or standing aside"
+      "KOTAKBANK: move stop to breakeven after T1 breach",
+      "ICICIBANK: move stop to breakeven after T1 breach",
+      "APLLTD: partial profit taken, trail rest",
+      "LAURUSLABS: trail remainder toward T3",
+      "AXISBANK: earnings in 21 days \u2013 consider reducing",
+      "RBLBANK: earnings in 21 days \u2013 consider reducing"
     ],
-    "claude_feed": "Regime: Bearish (Nifty -0.96%, VIX low). Stance: Defensive. Top ideas: NGLFINE (score 86.7, RR 2.13), CARRARO (score 84.4, RR 2.0). Open positions need partial profit booking and stop trailing as per needs_action. Caveats: 35% of score points missing, governance data absent, RR filters limited, hold periods are estimates, no win\u2011rate history.",
+    "claude_feed": "Regime: Bearish Nifty, Low VIX, Medium risk. Stance: defensive. Top ideas: NGLFINE (score 86.7, Buy, 2.13R), CARRARO (score 84.4, Buy, 2R). Caveats: 35% of score points missing, governance data absent, risk\u2011reward assumptions provisional.",
     "stock_reviews": [
       {
         "symbol": "NGLFINE",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "NGL Fine-Chem shows a bullish short\u2011term trend with ADX ~25 indicating a strengthening move, RSI in the 60s and strong delivery (\u224857%) supporting buying pressure. The stock is trading ~14% below its 52\u2011week high, offering upside to the target of 3602 within ~19 days, fitting a \u22641\u2011month swing.",
+        "thesis": "NGL Fine\u2011Chem shows a bullish short\u2011term trend with a strong ADX (~25) and RSI in the upper\u2011mid range, indicating momentum is intact. The entry at the current price of 3083 and a target of 3602 gives a risk\u2011reward of over 2:1 within an expected 19\u2011day hold, fitting a \u22641\u2011month swing. High delivery (56.85%) and a \u201cStrong buy\u201d tech rating further support a quick upside in a bearish market where relative strength outperforms Nifty and its sector.",
         "catalysts": [
-          "Quarterly earnings release",
+          "Quarterly earnings beat",
           "Launch of new health\u2011tech product line",
-          "Favorable regulatory update for health\u2011technology sector"
+          "Favorable regulatory update in health sector",
+          "Positive foreign institutional inflow"
         ],
         "risks": [
-          "Overall bearish market regime",
-          "Potential slowdown in health\u2011technology demand",
-          "Higher volatility reflected by ATR ~4%"
+          "Overall market remains bearish",
+          "India VIX at 12.66 could spike",
+          "Sector rotation away from health technology",
+          "Potential profit\u2011taking after short\u2011term rally"
         ],
-        "what_to_watch": "A break below the stop level 2839.7 or failure to hold above the entry price would invalidate the trade; reaching the t1 target of 3602 within 19 days confirms the thesis.",
+        "what_to_watch": "A break below the stop at 2839.7 or a drop in ADX below 20 would invalidate the setup; conversely, price approaching the 3602 target with sustained volume confirms the thesis.",
         "entry": 3083.0,
         "stop": 2839.7,
         "t1": 3602.0,
         "hold_days": 19,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2026-12-26T00:33:43.764630+05:30"
+        "generated_at_ist": "2026-12-26T06:09:16.076921+05:30"
       },
       {
         "symbol": "CARRARO",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "Carraro India shows a strong bullish trend with ADX above 30 and RSI in the upper\u2011mid range, indicating momentum that can sustain a short\u2011term upside. The stock is trading near its 52\u2011week high with a modest pull\u2011back, offering a clear entry at 639.8 and a target of 742.17 within the typical 13\u2011day hold period, fitting a \u22641\u2011month swing.",
+        "thesis": "Carraro India shows strong bullish momentum with ADX above 30 and RSI in the upper\u2011mid range, delivering a ~40% gain in the past month while trading ~7% below its 52\u2011week high. The target of 742.17 is reachable within the projected 13\u2011day hold, offering a 2:1 reward\u2011to\u2011risk on the defined entry and stop. High delivery percentage and outperformance versus Nifty and its sector indicate solid buying interest despite a broader bearish market regime, making it suitable for a \u22641\u2011month swing.",
         "catalysts": [
-          "Quarterly earnings beat expectations",
-          "Announcement of new manufacturing capacity expansion",
-          "Improved order inflow in the producer manufacturing sector"
+          "Q3 earnings beat",
+          "New order wins in agricultural equipment",
+          "Favourable government policy for manufacturing",
+          "Seasonal demand uptick"
         ],
         "risks": [
-          "Persisting bearish market regime could pressure the stock",
-          "Higher input cost pressures eroding margins",
-          "Unexpected slowdown in domestic demand"
+          "Bearish macro pressure",
+          "Missed earnings expectations",
+          "Supply chain disruptions",
+          "Higher valuation relative to peers"
         ],
-        "what_to_watch": "A break below the stop level of 588.62 or a failure to hold above the 639.8 entry would invalidate the trade; sustained weakness in the broader market could also truncate the rally.",
+        "what_to_watch": "If price falls to the stop at 588.62 or fails to break above 700, the trade is invalidated; a sustained break below 620 would also signal weakness.",
         "entry": 639.8,
         "stop": 588.62,
         "t1": 742.17,
         "hold_days": 13,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2026-12-26T00:33:45.790742+05:30"
+        "generated_at_ist": "2026-12-26T06:09:18.244506+05:30"
       }
     ]
   },
@@ -4550,40 +4490,40 @@
       "headline": "Action(s) initiated or orders passed",
       "symbol": "NETWORK18",
       "impact": "high",
-      "why_it_matters": "Regulatory action on a major media conglomerate can trigger broader market sentiment shifts and affect the media/entertainment sector, influencing index weightings and risk perception.",
-      "source_date": "25-Dec-2026 21:50:44",
+      "why_it_matters": "Regulatory action on a major media conglomerate can trigger sector\u2011wide sentiment shifts and affect investor risk appetite, especially in a bearish regime.",
+      "source_date": "2026-12-25",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-26T00:33:50.391618+05:30"
+      "generated_at_ist": "2026-12-26T06:09:20.511881+05:30"
     },
     {
       "rank": 2,
       "headline": "Trading Window",
       "symbol": "RELINFRA",
       "impact": "high",
-      "why_it_matters": "Reliance Infrastructure is a large-cap infrastructure player; a SEBI\u2011mandated trading window signals insider\u2011trading concerns and can lead to heightened volatility in the infrastructure and broader market indices.",
-      "source_date": "25-Dec-2026 19:21:13",
+      "why_it_matters": "Reliance Infrastructure is a large\u2011cap player; a SEBI\u2011mandated trading window signals heightened insider\u2011trading scrutiny and can weigh on infrastructure stocks and broader market confidence.",
+      "source_date": "2026-12-25",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-26T00:33:50.391650+05:30"
+      "generated_at_ist": "2026-12-26T06:09:20.511913+05:30"
     },
     {
       "rank": 3,
-      "headline": "Trading Window",
-      "symbol": "HIMATSEIDE",
-      "impact": "medium",
-      "why_it_matters": "The closure of the trading window for Himatsingka Seide, a smaller textile firm, may affect its stock price and the textile sector but has limited spill\u2011over to the broader market.",
-      "source_date": "25-Dec-2026 19:38:21",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-26T00:33:50.391653+05:30"
-    },
-    {
-      "rank": 4,
       "headline": "Corporate Insolvency Resolution Process",
       "symbol": "SHRENIK",
       "impact": "medium",
-      "why_it_matters": "The outcome of Shrenik Ltd.'s CIRP impacts creditor recoveries and could set precedent for similar small\u2011cap insolvencies, influencing risk sentiment in the distressed\u2011asset space.",
-      "source_date": "25-Dec-2026 19:56:37",
+      "why_it_matters": "The outcome of Shrenik's CIRP highlights credit stress in the small\u2011cap space, potentially influencing lenders and risk\u2011averse investors during a medium\u2011risk environment.",
+      "source_date": "2026-12-25",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2026-12-26T00:33:50.391655+05:30"
+      "generated_at_ist": "2026-12-26T06:09:20.511916+05:30"
+    },
+    {
+      "rank": 4,
+      "headline": "Trading Window",
+      "symbol": "HIMATSEIDE",
+      "impact": "medium",
+      "why_it_matters": "A trading\u2011window restriction for Himatsingka Seide reflects regulatory focus on insider activity; while the firm is smaller, it adds to sector\u2011specific caution in textiles and related stocks.",
+      "source_date": "2026-12-25",
+      "model": "openai/gpt-oss-120b",
+      "generated_at_ist": "2026-12-26T06:09:20.511918+05:30"
     }
   ]
 }

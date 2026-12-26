@@ -1206,7 +1206,7 @@ GEOJITFSL,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-3.3468959
 MOLDTKPAC,Producer Manufacturing,Miscellaneous Manufacturing,NIFTY_INFRA,sector,2.2584899439498733,-11.220838700443693,-1.48,-2.09,-4.91,3.74,-9.13,-6.31
 ARKADE,Consumer Durables,Homebuilding,NIFTY_REALTY,industry,-9.993521218011017,-0.590339892665471,-1.48,-2.09,-2.79,-8.51,1.5,2.2
 GLOBUSSPR,Consumer Non-Durables,Beverages: Alcoholic,NIFTY_FMCG,industry,-5.326560232220616,-16.048906048906055,-1.48,-2.09,-5.12,-3.85,-13.96,-10.93
-SILLVERTON,Process Industries,Containers/Packaging,,unmapped,2.8450704225352057,2.8450704225352057,-1.48,-2.09,,4.33,4.94,
+SILLVERTON,Process Industries,Pulp & Paper,,unmapped,2.8450704225352057,2.8450704225352057,-1.48,-2.09,,4.33,4.94,
 SHRINGARMS,Consumer Durables,Other Consumer Specialties,NIFTY_AUTO,sector,-22.011769032732612,-10.678180286436392,-1.48,-2.09,-3.12,-20.53,-8.59,-7.56
 MARSONS,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,-38.35937500000001,-22.220031545741325,-1.48,-2.09,-4.91,-36.88,-20.13,-17.31
 SUNCLAY,Producer Manufacturing,Auto Parts: OEM,NIFTY_AUTO,industry,-2.0844355094699023,-15.557988867597418,-1.48,-2.09,-3.12,-0.6,-13.47,-12.44

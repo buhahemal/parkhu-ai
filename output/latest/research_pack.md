@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-26
 
 - **session_date:** 2026-07-24 (trading day: False)
-- **generated_at_ist:** 2026-12-26T00:33:40.473519+05:30
+- **generated_at_ist:** 2026-12-26T06:09:12.695397+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -132,7 +132,7 @@
 - US VIX: -5.48% (bull)
 
 ### Macro
-- USDINR: +0.09% (neutral)
+- USDINR: +0.11% (neutral)
 - Crude WTI: -0.44% (bear)
 - Brent: +0.17% (bull)
 - DXY: -0.29% (neutral)
@@ -146,43 +146,37 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** defensive
 
-The Indian market stays in a bearish regime with Nifty down 0.96% and VIX low. FII outflows persist while DII buying offers modest support. Asian and European cues are bullish, tempering downside risk.
+The Indian equity market remains in a bearish regime with Nifty down 0.96% and VIX low at 12.66, indicating limited volatility. Overall risk is medium, FII net outflows contrast with DII buying. Asian and European cues are bullish but have not translated locally. Trade levels are provisional due to data gaps.
 
-- **NGLFINE** [consider_entry/high] entry=3083.0 stop=2839.7 t1=3602.0 hold=19d — Parkhu score 86.7, entry 3083, RR 2.13 in health‑technology sector.
-- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Score 84.4, entry 639.8, RR 2.0, producer‑manufacturing exposure.
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven 459 and lock partial profits.
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven 1477.3 and bank partial.
-- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, trail remainder toward T3 3018 and add profit.
-- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, bank partial, move stop to breakeven 1018.8.
-- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Strong MFE but still below target; monitor for upside.
-- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — Modest gain, keep under observation.
-- **RACLGEAR** [watch/low] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Near target, watch for breakout.
-- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Recent rally, but risk of pullback.
-- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Limited upside, stay alert.
-- **ITCHOTELS** [watch/low] entry=197.8 stop=185.97 t1=221.45 hold=17d — Close to stop, monitor volatility.
+- **NGLFINE** [consider_entry/high] entry=3083.0 stop=2839.7 t1=3602.0 hold=19d — Parkhu score 86.7, Buy band, 2.13R target in 19 days
+- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Score 84.4, Buy band, 2R target in 13 days
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven 459
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven 1477.3
+- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, bank part, trail remaining position
+- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, trail remainder toward T3 3018
 
 ### AI stock reviews
 
-- **NGLFINE** [high] NGL Fine-Chem shows a bullish short‑term trend with ADX ~25 indicating a strengthening move, RSI in the 60s and strong delivery (≈57%) supporting buying pressure. The stock is trading ~14% below its 52‑week high, offering upside to the target of 3602 within ~19 days, fitting a ≤1‑month swing.
-  - catalysts: Quarterly earnings release, Launch of new health‑tech product line, Favorable regulatory update for health‑technology sector
-  - risks: Overall bearish market regime, Potential slowdown in health‑technology demand, Higher volatility reflected by ATR ~4%
-  - watch: A break below the stop level 2839.7 or failure to hold above the entry price would invalidate the trade; reaching the t1 target of 3602 within 19 days confirms the thesis.
-- **CARRARO** [high] Carraro India shows a strong bullish trend with ADX above 30 and RSI in the upper‑mid range, indicating momentum that can sustain a short‑term upside. The stock is trading near its 52‑week high with a modest pull‑back, offering a clear entry at 639.8 and a target of 742.17 within the typical 13‑day hold period, fitting a ≤1‑month swing.
-  - catalysts: Quarterly earnings beat expectations, Announcement of new manufacturing capacity expansion, Improved order inflow in the producer manufacturing sector
-  - risks: Persisting bearish market regime could pressure the stock, Higher input cost pressures eroding margins, Unexpected slowdown in domestic demand
-  - watch: A break below the stop level of 588.62 or a failure to hold above the 639.8 entry would invalidate the trade; sustained weakness in the broader market could also truncate the rally.
+- **NGLFINE** [high] NGL Fine‑Chem shows a bullish short‑term trend with a strong ADX (~25) and RSI in the upper‑mid range, indicating momentum is intact. The entry at the current price of 3083 and a target of 3602 gives a risk‑reward of over 2:1 within an expected 19‑day hold, fitting a ≤1‑month swing. High delivery (56.85%) and a “Strong buy” tech rating further support a quick upside in a bearish market where relative strength outperforms Nifty and its sector.
+  - catalysts: Quarterly earnings beat, Launch of new health‑tech product line, Favorable regulatory update in health sector, Positive foreign institutional inflow
+  - risks: Overall market remains bearish, India VIX at 12.66 could spike, Sector rotation away from health technology, Potential profit‑taking after short‑term rally
+  - watch: A break below the stop at 2839.7 or a drop in ADX below 20 would invalidate the setup; conversely, price approaching the 3602 target with sustained volume confirms the thesis.
+- **CARRARO** [high] Carraro India shows strong bullish momentum with ADX above 30 and RSI in the upper‑mid range, delivering a ~40% gain in the past month while trading ~7% below its 52‑week high. The target of 742.17 is reachable within the projected 13‑day hold, offering a 2:1 reward‑to‑risk on the defined entry and stop. High delivery percentage and outperformance versus Nifty and its sector indicate solid buying interest despite a broader bearish market regime, making it suitable for a ≤1‑month swing.
+  - catalysts: Q3 earnings beat, New order wins in agricultural equipment, Favourable government policy for manufacturing, Seasonal demand uptick
+  - risks: Bearish macro pressure, Missed earnings expectations, Supply chain disruptions, Higher valuation relative to peers
+  - watch: If price falls to the stop at 588.62 or fails to break above 700, the trade is invalidated; a sustained break below 620 would also signal weakness.
 
 ### Claude feed
 
-Regime: Bearish (Nifty -0.96%, VIX low). Stance: Defensive. Top ideas: NGLFINE (score 86.7, RR 2.13), CARRARO (score 84.4, RR 2.0). Open positions need partial profit booking and stop trailing as per needs_action. Caveats: 35% of score points missing, governance data absent, RR filters limited, hold periods are estimates, no win‑rate history.
+Regime: Bearish Nifty, Low VIX, Medium risk. Stance: defensive. Top ideas: NGLFINE (score 86.7, Buy, 2.13R), CARRARO (score 84.4, Buy, 2R). Caveats: 35% of score points missing, governance data absent, risk‑reward assumptions provisional.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Action(s) initiated or orders passed (NETWORK18) — Regulatory action on a major media conglomerate can trigger broader market sentiment shifts and affect the media/entertainment sector, influencing index weightings and risk perception.
-2. **[high]** Trading Window (RELINFRA) — Reliance Infrastructure is a large-cap infrastructure player; a SEBI‑mandated trading window signals insider‑trading concerns and can lead to heightened volatility in the infrastructure and broader market indices.
-3. **[medium]** Trading Window (HIMATSEIDE) — The closure of the trading window for Himatsingka Seide, a smaller textile firm, may affect its stock price and the textile sector but has limited spill‑over to the broader market.
-4. **[medium]** Corporate Insolvency Resolution Process (SHRENIK) — The outcome of Shrenik Ltd.'s CIRP impacts creditor recoveries and could set precedent for similar small‑cap insolvencies, influencing risk sentiment in the distressed‑asset space.
+1. **[high]** Action(s) initiated or orders passed (NETWORK18) — Regulatory action on a major media conglomerate can trigger sector‑wide sentiment shifts and affect investor risk appetite, especially in a bearish regime.
+2. **[high]** Trading Window (RELINFRA) — Reliance Infrastructure is a large‑cap player; a SEBI‑mandated trading window signals heightened insider‑trading scrutiny and can weigh on infrastructure stocks and broader market confidence.
+3. **[medium]** Corporate Insolvency Resolution Process (SHRENIK) — The outcome of Shrenik's CIRP highlights credit stress in the small‑cap space, potentially influencing lenders and risk‑averse investors during a medium‑risk environment.
+4. **[medium]** Trading Window (HIMATSEIDE) — A trading‑window restriction for Himatsingka Seide reflects regulatory focus on insider activity; while the firm is smaller, it adds to sector‑specific caution in textiles and related stocks.
 
 ## Deep-dive URLs (after push)
 
