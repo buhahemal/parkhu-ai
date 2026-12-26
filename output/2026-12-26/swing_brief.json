@@ -29,8 +29,8 @@
     "dii_net": 2211.2,
     "crude": 80.93,
     "crude_pct_change": -0.44,
-    "usdinr": 92.85,
-    "usdinr_pct_change": 0.11,
+    "usdinr": 92.93,
+    "usdinr_pct_change": 0.09,
     "us_sp500_pct": 0.71,
     "us_dow_pct": 0.86,
     "us_vix": 14.82,
@@ -38,11 +38,11 @@
     "dxy": 106.06,
     "dxy_pct": -0.29,
     "us_10y": 5.03,
-    "asia_cue": "Bullish",
+    "asia_cue": "Mixed",
     "europe_cue": "Bullish",
     "global_risk": "Risk-On",
     "overall_risk": "Medium",
-    "generated_at_ist": "2026-12-26T06:09:01.505491+05:30"
+    "generated_at_ist": "2026-12-26T18:08:51.989855+05:30"
   },
   "funnel": [
     {

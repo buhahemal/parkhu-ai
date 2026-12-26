@@ -1731,6 +1731,7 @@ HEXAGON,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-2.559322
 AMANTA,Health Technology,Pharmaceuticals: Major,NIFTY_PHARMA,industry,-10.845965770171153,-17.277676950998192,-1.48,-2.09,8.68,-9.37,-15.19,-25.96
 TVSELECT,Electronic Technology,Electronic Equipment/Instruments,NIFTY_IT,sector,4.992393859770436,1.0111761575306044,-1.48,-2.09,-1.94,6.47,3.1,2.95
 MVGJL,Retail Trade,Specialty Stores,NIFTY_FMCG,sector,-4.549087518316228,-14.899049881235156,-1.48,-2.09,-5.12,-3.07,-12.81,-9.78
+MANBA,Finance,Finance/Rental/Leasing,NIFTY_FIN_SERVICE,industry,-2.7337260232593086,-8.936651583710399,-1.48,-2.09,-1.71,-1.25,-6.85,-7.23
 UDAYJEW,Consumer Durables,Other Consumer Specialties,NIFTY_AUTO,sector,3.2010178117048307,1.142144638403986,-1.48,-2.09,-3.12,4.68,3.23,4.26
 VEEGALAND,Finance,Real Estate Development,NIFTY_REALTY,industry,0.5524475524475468,0.9123447259456684,-1.48,-2.09,-2.79,2.03,3.0,3.7
 ISTLTD,Producer Manufacturing,Auto Parts: OEM,NIFTY_AUTO,industry,3.075601374570443,-0.016666666666670455,-1.48,-2.09,-3.12,4.56,2.07,3.1
@@ -1777,7 +1778,6 @@ SRIT,Technology Services,Information Technology Services,NIFTY_IT,industry,-1.78
 ZFSTEERING,Producer Manufacturing,Auto Parts: OEM,NIFTY_AUTO,industry,-4.871311144050664,-8.69762027935851,-1.48,-2.09,-3.12,-3.39,-6.61,-5.58
 STANLEY,Consumer Durables,Home Furnishings,NIFTY_AUTO,sector,-1.2188796680498017,-6.9007658465048065,-1.48,-2.09,-3.12,0.26,-4.81,-3.78
 ASAL,Producer Manufacturing,Auto Parts: OEM,NIFTY_AUTO,industry,-0.9079903147699758,-7.618510158013544,-1.48,-2.09,-3.12,0.57,-5.53,-4.5
-MANBA,Finance,Finance/Rental/Leasing,NIFTY_FIN_SERVICE,industry,-2.7337260232593086,-8.936651583710399,-1.48,-2.09,-1.71,-1.25,-6.85,-7.23
 VLSFINANCE,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,0.5217139268634426,-2.3051643192488247,-1.48,-2.09,-1.71,2.0,-0.22,-0.6
 ZUARIIND,Process Industries,Agricultural Commodities/Milling,,unmapped,-3.6274030990542947,-4.798245614035086,-1.48,-2.09,,-2.15,-2.71,
 BLAL,Finance,Investment Managers,NIFTY_FIN_SERVICE,industry,-5.072598084646282,-6.884848484848493,-1.48,-2.09,-1.71,-3.59,-4.79,-5.17
@@ -2012,7 +2012,6 @@ CYBERTECH,Technology Services,Information Technology Services,NIFTY_IT,industry,
 ELIN,Electronic Technology,Electronic Production Equipment,NIFTY_IT,sector,-7.024096385542166,-3.4771732332707956,-1.48,-2.09,-1.94,-5.54,-1.39,-1.54
 SIGMA,Technology Services,Packaged Software,NIFTY_IT,industry,-8.456607495069033,-12.635294117647053,-1.48,-2.09,-1.94,-6.98,-10.55,-10.7
 MARKOLINES,Industrial Services,Engineering & Construction,NIFTY_INFRA,industry,4.764813683567509,6.3565891472868215,-1.48,-2.09,-4.91,6.24,8.45,11.27
-SHARDUL,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-5.284015852047553,-11.988543371522095,-1.48,-2.09,-1.71,-3.8,-9.9,-10.28
 MINDTECK,Technology Services,Information Technology Services,NIFTY_IT,industry,-6.396403501853458,-8.693645176180938,-1.48,-2.09,-1.94,-4.92,-6.6,-6.75
 SINCLAIR,Consumer Services,Hotels/Resorts/Cruise lines,NIFTY_FMCG,sector,-1.4531395813891526,1.260273972602742,-1.48,-2.09,-5.12,0.03,3.35,6.38
 KATARIA,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,0.034482758620697496,12.441860465116289,-1.48,-2.09,-4.91,1.51,14.53,17.35
@@ -2141,6 +2140,7 @@ YASHOPTICS,Health Technology,Medical Specialties,NIFTY_PHARMA,industry,5.1082251
 ABMKNO,Technology Services,Packaged Software,NIFTY_IT,industry,-2.6346528228423116,-2.5714285714285765,-1.48,-2.09,-1.94,-1.15,-0.48,-0.63
 SILKFLEX,Distribution Services,Wholesale Distributors,,unmapped,-8.8,-21.379310344827587,-1.48,-2.09,,-7.32,-19.29,
 ESSARSHPNG,Transportation,Other Transportation,,unmapped,-3.33555703802535,-10.000000000000005,-1.48,-2.09,,-1.86,-7.91,
+SHARDUL,Finance,Investment Banks/Brokers,NIFTY_FIN_SERVICE,industry,-5.284015852047553,-11.988543371522095,-1.48,-2.09,-1.71,-3.8,-9.9,-10.28
 UCAL,Producer Manufacturing,Auto Parts: OEM,NIFTY_AUTO,industry,-0.10385756676558959,-6.401612566900679,-1.48,-2.09,-3.12,1.38,-4.31,-3.28
 BALAJIPHOS,Process Industries,Chemicals: Agricultural,,unmapped,0.4,-11.619718309859154,-1.48,-2.09,,1.88,-9.53,
 CLAYCRAFT,Consumer Durables,Home Furnishings,NIFTY_AUTO,sector,-7.643312101910828,-14.705882352941176,-1.48,-2.09,-3.12,-6.16,-12.62,-11.59
