@@ -1,7 +1,7 @@
-# Parkhu research pack — 2026-12-26
+# Parkhu research pack — 2026-12-27
 
 - **session_date:** 2026-07-24 (trading day: False)
-- **generated_at_ist:** 2026-12-26T18:09:07.629665+05:30
+- **generated_at_ist:** 2026-12-27T06:09:05.117422+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -144,53 +144,41 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** selective_aggressive
 
-India’s equity market remains in a bearish regime with Nifty down 0.96% and VIX low at 12.66, indicating limited fear. FII outflows contrast with DII buying, keeping overall risk medium. Asian cues are mixed while Europe shows bullish sentiment, suggesting selective opportunities. The low volatility environment supports defensive positioning.
+The Indian market remains in a bearish regime with Nifty down 0.96% and a low VIX at 12.66, indicating limited volatility. FII outflows contrast with DII buying, keeping overall risk at medium. Asia cues are mixed while Europe shows bullish momentum, adding to the uncertainty. Investors should stay cautious but can target high‑conviction ideas.
 
-- **NGLFINE** [consider_entry/high] entry=3083.0 stop=2839.7 t1=3602.0 hold=19d — Parkhu score 86.7, entry 3083, RR 2.13 in health tech despite bearish market
-- **CARRARO** [consider_entry/medium] entry=639.8 stop=588.62 t1=742.17 hold=13d — Score 84.4, entry 639.8, RR 2.0 in producer manufacturing
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, partial profit, trail stop to breakeven
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, partial profit, trail stop to breakeven
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, add more, trail remainder toward T3
-- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, bank part, trail rest
-- **AUROPHARMA** [watch/low] entry=1843.0 stop=1761.63 t1=2005.75 hold=17d — Positive MFE but no specific action
-- **KOVAI** [watch/low] entry=6691.0 stop=6297.49 t1=7478.03 hold=16d — Moderate gains, hold
-- **ITCHOTELS** [watch/low] entry=197.8 stop=185.97 t1=221.45 hold=17d — Small upside, monitor
-- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — Near stop, limited upside
-- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Positive MFE, monitor
-- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — Slight gain, watch
-- **RACLGEAR** [watch/low] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Near target, monitor
-- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — MFE decent, watch
+- **NGLFINE** [consider_entry/high] entry=3083.0 stop=2839.7 t1=3602.0 hold=19d — Parkhu score 86.7, 2.13R target in health‑technology sector aligns with selective aggressive stance
+- **CARRARO** [consider_entry/high] entry=639.8 stop=588.62 t1=742.17 hold=13d — Parkhu score 84.4, 2.0R target in producer manufacturing, strong risk‑reward
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached (₹499.77); trail stop to breakeven ₹459 and take partial profit
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached (₹1,590.85); trail stop to breakeven ₹1,477.30 and lock partial gains
+- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached (₹1,156.59); move stop to breakeven ₹1,018.80 and trail remainder
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached (₹2,846.56); trail remaining position toward T3 ₹3,018.07
+- **KRISHNADEF** [watch/medium] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Strong MFE 14% in pharma, no immediate action required
 
 ### AI stock reviews
 
-- **NGLFINE** [high] NGL Fine‑Chem shows a strong bullish momentum in a short‑term window, with a 11% one‑month price gain, RSI at 63 and ADX above 25 indicating a firm uptrend. Its relative strength outperforms both the Nifty (13% vs) and its health‑technology sector, and the target of 3602 is reachable within the estimated 19‑day horizon, offering a >2:1 reward‑to‑risk. The high delivery percentage (56.85%) reflects genuine buying interest, making it a suitable ≤1‑month swing despite a broader bearish market.
-  - catalysts: Quarterly earnings beat, Launch of new specialty chemicals line, Favorable regulatory clearance for health‑tech products, Sector tailwinds from increased pharma demand
-  - risks: Continued bearish sentiment in Indian markets, Potential slowdown in health‑technology spending, Execution risk on new product rollout, Higher than expected input cost inflation
-  - watch: A break below the stop level (2839.7) or a sharp drop in ADX below 20 would invalidate the trade; failure to hold above the entry price by mid‑term may also signal weakening momentum.
-- **CARRARO** [high] Carraro India shows a strong bullish trend with ADX above 30 and RSI in the mid‑60s, indicating momentum. The target of 742.17 is reachable within the projected 13‑day hold, fitting a sub‑month swing. Relative strength outperforms both Nifty and its sector, supporting upside potential. The entry at the current market price aligns with the technical band, making the setup suitable for a short‑term trade.
-  - catalysts: Quarterly earnings beat expectations, New large order bookings in agricultural equipment, Positive sector rotation into producer manufacturing
-  - risks: Broad market sell‑off in a bearish regime, Supply‑chain disruptions affecting input costs, Regulatory changes impacting manufacturing sector, Missing earnings or guidance expectations
-  - watch: A break below the stop level of 588.62 or a sharp decline in ADX below 25 would invalidate the trade, while a move above the T1 target of 742.17 would confirm the thesis.
+- **NGLFINE** [high] NGL Fine-Chem shows a strong short‑term bullish bias with a 13% 1‑month relative strength over Nifty, a solid ADX above 25 and RSI in the 60s, indicating momentum without being overbought. The stock’s delivery percentage of 56.85% and a Parkhu score of 86.7 suggest strong buying interest, making a ≤1‑month swing to the first target (₹3,602) realistic given the 19‑day hold estimate.
+  - catalysts: Q3 earnings release, Launch of new health‑tech product line, Favorable regulatory approval for key chemicals, Sector‑wide demand recovery in health technology
+  - risks: Overall bearish market regime could suppress upside, Profit‑taking after rapid price move, Potential slowdown in health‑tech sector, Execution risk on new product launches
+  - watch: A break below the stop level of ₹2,839.7 or failure to stay above the entry price would invalidate the trade, while a strong earnings beat could accelerate the move toward the target.
+- **CARRARO** [high] Carraro India Ltd. shows a strong bullish trend on a short‑term basis, with ADX above 30 and RSI near 67 indicating momentum without being overbought. The stock trades near its 52‑week high and offers a clear risk‑reward profile (entry 639.8, stop 588.62, target 742.17) that fits a ≤1‑month swing.
+  - catalysts: Quarterly earnings beat expectations, Announcement of new export contracts in the agricultural equipment segment, Improved demand outlook for Indian farm mechanisation
+  - risks: Escalating raw‑material costs could squeeze margins, Broader bearish market regime could pressure all equities, Execution delays on new product launches
+  - watch: A sustained break below the stop level (588.62) or a sharp reversal in ADX/RSI would invalidate the setup, while a move above the target (742.17) confirms the thesis.
 
 ### Claude feed
 
-Regime: Bearish, Stance: Defensive. Top ideas: NGLFINE (high), CARRARO (medium). Open positions: manage KOTAKBANK, ICICIBANK, LAURUSLABS, APLLTD. Caveats: scores provisional, limited data, R:R not fully filtered.
+Regime: Bearish market, Nifty -0.96%, VIX low. Stance: selective_aggressive. Top ideas: NGLFINE (Health Tech, 86.7 score, 2.13R), CARRARO (Producer Manufacturing, 84.4 score, 2.0R). Caveats: 35% of KB‑14 score points missing, governance data absent, risk‑reward constant 0.67 may veto universe, R:R not independently filtered, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[low]** Trading Window (ARHAM) — Trading window closure may affect trading volume and price volatility for the stock.
-2. **[low]** Trading Window (JKIPL) — Trading window closure may affect trading volume and price volatility for the stock.
-3. **[low]** Trading Window (VIRINCHI) — Trading window closure may affect trading volume and price volatility for the stock.
-4. **[low]** Trading Window (SAMPANN) — Trading window closure may affect trading volume and price volatility for the stock.
-5. **[low]** Trading Window (UNITEDTEA) — Trading window closure may affect trading volume and price volatility for the stock.
-6. **[low]** Trading Window (GEEKAYWIRE) — Trading window closure may affect trading volume and price volatility for the stock.
-7. **[low]** Trading Window (UTTAMSUGAR) — Trading window closure may affect trading volume and price volatility for the stock.
-8. **[low]** Trading Window (OLIL) — Trading window closure may affect trading volume and price volatility for the stock.
-9. **[low]** Trading Window (LGHL) — Trading window closure may affect trading volume and price volatility for the stock.
-10. **[low]** Updates (MAHESHWARI) — Reclassification request may impact shareholder structure and governance perception.
+1. **[high]** Trading Window closure (SUNPHARMA) — Sun Pharma is a large-cap pharma leader; a SEBI-mandated trading window closure signals heightened regulatory scrutiny and can dampen sector sentiment, affecting broader market risk perception.
+2. **[high]** Trading Window closure (GOODLUCK) — Multiple trading‑window closures on the same day highlight a tightening regulatory environment, raising risk sentiment across small‑cap and broader market participants.
+3. **[high]** Trading Window closure (SECMARK) — SECMark's insider‑trading window shutdown adds to the narrative of increased compliance actions, reinforcing bearish sentiment in the market.
+4. **[high]** Copy of Newspaper Publication – Un‑Audited Financial Results (SITINET) — Release of un‑audited results for Siti Networks can trigger volatility in the telecom infrastructure space and influence investor risk appetite.
+5. **[medium]** Incorporation of two wholly owned subsidiaries (MAXESTATES) — Corporate restructuring in the real‑estate sector may signal strategic expansion, affecting sector sentiment and potentially influencing related REITs and construction stocks.
 
 ## Deep-dive URLs (after push)
 
@@ -203,6 +191,6 @@ Regime: Bearish, Stance: Defensive. Top ideas: NGLFINE (high), CARRARO (medium).
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-26/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-27/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
