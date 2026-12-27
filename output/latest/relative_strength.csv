@@ -2451,7 +2451,6 @@ SECMARK,Technology Services,Information Technology Services,NIFTY_IT,industry,1.
 ARABIAN,Process Industries,Industrial Specialties,,unmapped,-3.365544818393876,31.578947368421048,-1.48,-2.09,,-1.89,33.67,
 SMARTEN,Producer Manufacturing,Electrical Products,NIFTY_INFRA,industry,-8.741066520065973,3.814884302689177,-1.48,-2.09,-4.91,-7.26,5.9,8.72
 GOYALSALT,Consumer Non-Durables,Food: Specialty/Candy,NIFTY_FMCG,industry,-7.684210526315787,0.11415525114156225,-1.48,-2.09,-5.12,-6.2,2.2,5.23
-SINGLON,Non-Energy Minerals,Steel,NIFTY_METAL,industry,-8.771929824561404,-13.333333333333334,-1.48,-2.09,-1.45,-7.29,-11.24,-11.88
 TIKONA,Non-Energy Minerals,Steel,NIFTY_METAL,industry,-5.905302358574212,98.35514018691589,-1.48,-2.09,-1.45,-4.43,100.45,99.81
 SUMIT,Finance,Real Estate Development,NIFTY_REALTY,industry,-13.556778389194584,-22.788203753351198,-1.48,-2.09,-2.79,-12.08,-20.7,-20.0
 AIRAN,Technology Services,Information Technology Services,NIFTY_IT,industry,-7.511045655375549,-14.32469304229195,-1.48,-2.09,-1.94,-6.03,-12.23,-12.38
@@ -2536,6 +2535,7 @@ AVIANSH,Process Industries,Textiles,,unmapped,-0.5154639175257731,-2.62361251261
 VIPCLOTHNG,Consumer Non-Durables,Apparel/Footwear,NIFTY_FMCG,sector,-5.6603773584905674,-19.78609625668449,-1.48,-2.09,-5.12,-4.18,-17.7,-14.67
 SCML,Producer Manufacturing,Industrial Machinery,NIFTY_INFRA,industry,-5.043746783324761,-0.2702702702702703,-1.48,-2.09,-4.91,-3.56,1.82,4.64
 HPIL,Process Industries,Chemicals: Specialty,,unmapped,-0.9427312775330337,1.6546112115732483,-1.48,-2.09,,0.54,3.74,
+SINGLON,Non-Energy Minerals,Steel,NIFTY_METAL,industry,-8.771929824561404,-13.333333333333334,-1.48,-2.09,-1.45,-7.29,-11.24,-11.88
 RAJINDLTD,Non-Energy Minerals,Other Metals/Minerals,NIFTY_METAL,industry,5.170902716914992,1.694915254237288,-1.48,-2.09,-1.45,6.65,3.78,3.14
 EMMBI,Process Industries,Containers/Packaging,,unmapped,-4.786564030790765,-7.062841530054648,-1.48,-2.09,,-3.31,-4.97,
 INCREDIBLE,Non-Energy Minerals,Steel,NIFTY_METAL,industry,-12.844880441446959,-5.704809286898835,-1.48,-2.09,-1.45,-11.36,-3.61,-4.25

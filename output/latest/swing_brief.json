@@ -27,8 +27,8 @@
     "worst_sector_perf_1m": -7.23,
     "fii_net": -1855.15,
     "dii_net": 2211.2,
-    "crude": 80.93,
-    "crude_pct_change": -0.44,
+    "crude": 80.63,
+    "crude_pct_change": -0.81,
     "usdinr": 92.93,
     "usdinr_pct_change": 0.09,
     "us_sp500_pct": 0.71,
@@ -42,7 +42,7 @@
     "europe_cue": "Bullish",
     "global_risk": "Risk-On",
     "overall_risk": "Medium",
-    "generated_at_ist": "2026-12-27T06:08:49.423600+05:30"
+    "generated_at_ist": "2026-12-27T18:09:31.303110+05:30"
   },
   "funnel": [
     {
