@@ -1,7 +1,7 @@
 {
   "dataset": "Parkhu Data Collector \u2014 daily output",
   "date": "2026-12-28",
-  "generated_at_ist": "2026-12-28T12:53:19.588526+05:30",
+  "generated_at_ist": "2026-12-28T18:10:19.281198+05:30",
   "description": "Data dictionary for this day's collection. Read this first: each entry says what a file is, what it's for, its source and key columns. Check report.json for per-feed status before trusting a file.",
   "files": {
     "tradingview.csv": {
@@ -277,7 +277,7 @@
         "close"
       ],
       "present": true,
-      "rows": 2438
+      "rows": 2455
     },
     "relative_strength.csv": {
       "agent": "relative_strength (derived)",
