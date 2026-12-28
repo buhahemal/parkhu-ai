@@ -1,16 +1,16 @@
-# Parkhu research pack — 2026-12-28
+# Parkhu research pack — 2026-12-29
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-28T18:10:19.284880+05:30
+- **generated_at_ist:** 2026-12-29T04:31:17.107695+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Bullish**
-- nifty: Bullish (0.44%)
-- india_vix: 12.94 (Low)
+- market_regime: **Bearish**
+- nifty: Bearish (-0.96%)
+- india_vix: 12.66 (Low)
 - fii_net: 1297.94 | dii_net: -441.85
-- overall_risk: Low | global_risk: Neutral
+- overall_risk: Medium | global_risk: Neutral
 
 ## Funnel
 
@@ -20,8 +20,8 @@
 - price > EMA50: 553
 - ADX14 > 25: 320
 - RSI14 in 40-80: 309
-- RS > 0 vs NIFTY and sector: 197
-- delivery% >= 40: 108
+- RS > 0 vs NIFTY and sector: 199
+- delivery% >= 40: 109
 - relative_volume >= 1: 20
 - no earnings within 21d: 20
 - event_risk_score <= 1: 20
@@ -29,40 +29,40 @@
 
 ## Survivors (top 20 of 20)
 
-- **NDRAUTO** [rejected] score 87.9 — T1 needs more than 22 trading days (~1 month)
-- **CARRARO** [idea] score 85.7 — selected as idea
+- **NDRAUTO** [rejected] score 89.4 — T1 needs more than 22 trading days (~1 month)
+- **CARRARO** [idea] score 87.2 — selected as idea
 - **CORDSCABLE** [rejected] score 84.7 — T1 needs more than 22 trading days (~1 month)
-- **AVALON** [idea] score 82.6 — selected as idea
-- **SHARDAMOTR** [idea] score 80.1 — selected as idea
+- **AVALON** [idea] score 84.0 — selected as idea
+- **SHARDAMOTR** [idea] score 81.5 — selected as idea
 - **DIFFNKG** [watchlist] score 77.7 — score in Watch band (70–80)
-- **KRISHNADEF** [watchlist] score 75.1 — score in Watch band (70–80)
-- **EXIDEIND** [rejected] score 73.5 — T1 needs more than 22 trading days (~1 month)
-- **SONACOMS** [watchlist] score 73.4 — score in Watch band (70–80)
-- **PHOENIXLTD** [watchlist] score 71.3 — score in Watch band (70–80)
-- **CAMPUS** [rejected] score 71.2 — T1 needs more than 22 trading days (~1 month)
-- **INDHOTEL** [rejected] score 69.4 — score below Watch band
+- **KRISHNADEF** [watchlist] score 76.4 — score in Watch band (70–80)
+- **EXIDEIND** [rejected] score 75.0 — T1 needs more than 22 trading days (~1 month)
+- **SONACOMS** [watchlist] score 74.9 — score in Watch band (70–80)
+- **CAMPUS** [rejected] score 72.7 — T1 needs more than 22 trading days (~1 month)
+- **PHOENIXLTD** [watchlist] score 71.2 — score in Watch band (70–80)
+- **INDHOTEL** [watchlist] score 71.0 — score in Watch band (70–80)
+- **UNOMINDA** [rejected] score 69.3 — score below Watch band
 - **STARHEALTH** [rejected] score 68.6 — score below Watch band
-- **UNOMINDA** [rejected] score 67.8 — score below Watch band
-- **MMFL** [rejected] score 65.8 — score below Watch band
-- **MROTEK** [rejected] score 61.3 — score below Watch band
-- **SKFINDUS** [rejected] score 51.3 — T1 needs more than 22 trading days (~1 month)
+- **MMFL** [rejected] score 65.9 — score below Watch band
+- **MROTEK** [rejected] score 62.6 — score below Watch band
+- **SKFINDUS** [rejected] score 52.7 — T1 needs more than 22 trading days (~1 month)
 - **GMMPFAUDLR** [rejected] score 50.9 — score below Watch band
-- **IDEAFORGE** [rejected] score 45.5 — score below Watch band
-- **STYLEBAAZA** [rejected] score 45.0 — score below Watch band
+- **IDEAFORGE** [rejected] score 46.8 — score below Watch band
+- **STYLEBAAZA** [rejected] score 46.4 — score below Watch band
 
 ## Ideas
 
-### CARRARO — Buy (score 85.7)
+### CARRARO — Buy (score 87.2)
 - Carraro India Ltd. | risk_sector: Producer Manufacturing
 - entry 650.95 | stop 598.87 | t1 755.1 | t2 807.18 | t3 859.25 | R:R 2.0
 - qty 15 | deployed 9764.0 (9.76%) | risk ₹781.0
 
-### AVALON — Buy (score 82.6)
+### AVALON — Buy (score 84.0)
 - Avalon Technologies Limited | risk_sector: Electronic Technology
 - entry 2210.6 | stop 2038.52 | t1 2618.0 | t2 2790.08 | t3 2962.16 | R:R 2.37
 - qty 4 | deployed 8842.0 (8.84%) | risk ₹688.0
 
-### SHARDAMOTR — Buy (score 80.1)
+### SHARDAMOTR — Buy (score 81.5)
 - Sharda Motor Industries Ltd. | risk_sector: Producer Manufacturing
 - entry 1173.0 | stop 1084.79 | t1 1349.42 | t2 1437.63 | t3 1525.84 | R:R 2.0
 - qty 8 | deployed 9384.0 (9.38%) | risk ₹706.0
@@ -97,120 +97,114 @@
 - **LUMAXTECH** status=open entry=2580.5 last=2719.0 mfe=7.53 mae=-6.22 opened=2026-12-23
 - **CARRARO** status=open entry=639.8 last=650.95 mfe=2.63 mae=-4.63 opened=2026-12-24
 - **NGLFINE** status=open entry=3083.0 last=3033.7 mfe=1.85 mae=-5.1 opened=2026-12-24
-- **AVALON** status=open entry=2210.6 last=2210.6 mfe=0.0 mae=0.0 opened=2026-12-28
-- **SHARDAMOTR** status=open entry=1173.0 last=1173.0 mfe=0.0 mae=0.0 opened=2026-12-28
+- **AVALON** status=open entry=2210.6 last=2210.6 mfe=7.84 mae=-0.48 opened=2026-12-28
+- **SHARDAMOTR** status=open entry=1173.0 last=1173.0 mfe=0.43 mae=-5.29 opened=2026-12-28
 
 ## Needs action
 
 - **APLLTD**: BANK PARTIAL — T1 REACHED — ₹1,176.00 above T1 ₹1,156.59 — bank part, trail the rest, move stop to breakeven ₹1,018.80
 - **AXISBANK**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
+- **HMVL**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
 - **ICICIBANK**: BANK PARTIAL — T1 REACHED — ₹1,646.00 above T1 ₹1,590.85 — bank part, trail the rest, move stop to breakeven ₹1,477.30
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹516.75 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **LAURUSLABS**: BANK PARTIAL — T1 REACHED — ₹2,840.00 above T1 ₹2,675.04 — bank part, trail the rest, move stop to breakeven ₹2,332.00
 - **RBLBANK**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
 
-## Closed today
-
-- KOVAI: {'trade_id': '2026-11-25-KOVAI', 'symbol': 'KOVAI', 'company': 'Kovai Medical Center & Hospital Ltd.', 'risk_sector': 'Health Services', 'date_opened': '2026-11-25', 'taken': None, 'entry': 6691.0, 'stop': 6297.49, 't1': 7478.03, 't2': 7871.54, 't3': 8265.05, 'structure_invalidation': 6126.5, 'horizon_days_t1': 16, 'horizon_days_t2': 22, 'score_at_open': 93.6, 'qty': 1, 'risk_rupees': 394.0, 'status': 'closed', 'last_price': 7393.0, 'last_checked': '2026-12-28', 'mfe_pct': 13.96, 'mae_pct': -2.79, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 28, 'notes': None, 'date_closed': '2026-12-28', 'exit_price': 7393.0, 'exit_reason': 'time_stop', 'pct_return': 10.49, 'r_multiple': 1.78, 'days_held': 23}
-- AUROPHARMA: {'trade_id': '2026-11-25-AUROPHARMA', 'symbol': 'AUROPHARMA', 'company': 'Aurobindo Pharma Ltd', 'risk_sector': 'Health Technology', 'date_opened': '2026-11-25', 'taken': None, 'entry': 1843.0, 'stop': 1761.63, 't1': 2005.75, 't2': 2087.12, 't3': 2168.5, 'structure_invalidation': 1719.1, 'horizon_days_t1': 17, 'horizon_days_t2': 22, 'score_at_open': 87.7, 'qty': 5, 'risk_rupees': 407.0, 'status': 'closed', 'last_price': 1928.5, 'last_checked': '2026-12-28', 'mfe_pct': 7.33, 'mae_pct': -2.99, 'gap_flag': False, 'hit_t1': False, 'hit_t2': False, 'reconfirmed_count': 4, 'notes': None, 'date_closed': '2026-12-28', 'exit_price': 1928.5, 'exit_reason': 'time_stop', 'pct_return': 4.64, 'r_multiple': 1.05, 'days_held': 23}
-
 ## Swing candidates (top)
 
-- PHOENIXLTD: score=15 rs_nifty=6.48 deliv=59.26
-- UNOMINDA: score=15 rs_nifty=2.01 deliv=44.85
-- LT: score=14 rs_nifty=3.91 deliv=59.32
-- CARRARO: score=14 rs_nifty=34.74 deliv=58.25
-- SHARDAMOTR: score=14 rs_nifty=21.0 deliv=40.4
-- STYLEBAAZA: score=14 rs_nifty=24.08 deliv=41.3
-- CORDSCABLE: score=14 rs_nifty=11.33 deliv=47.58
-- AVALON: score=14 rs_nifty=23.54 deliv=45.68
-- MROTEK: score=14 rs_nifty=7.04 deliv=82.37
-- SKFINDUS: score=14 rs_nifty=11.8 deliv=57.76
-- INDHOTEL: score=14 rs_nifty=3.29 deliv=54.27
-- BANKBARODA: score=14 rs_nifty=9.57 deliv=45.74
-- ARCOTECH: score=13 rs_nifty=210.09 deliv=100.0
-- MANAKSTEEL: score=13 rs_nifty=41.61 deliv=56.35
-- JINDALPHOT: score=13 rs_nifty=2.37 deliv=97.39
+- SHARDAMOTR: score=14 rs_nifty=21.18 deliv=40.4
+- CORDSCABLE: score=14 rs_nifty=11.51 deliv=47.58
+- MROTEK: score=14 rs_nifty=7.22 deliv=82.37
+- PHOENIXLTD: score=14 rs_nifty=6.66 deliv=59.26
+- CARRARO: score=14 rs_nifty=34.92 deliv=58.25
+- SKFINDUS: score=14 rs_nifty=11.98 deliv=57.76
+- STYLEBAAZA: score=14 rs_nifty=24.26 deliv=41.3
+- AVALON: score=14 rs_nifty=23.72 deliv=45.68
+- UNOMINDA: score=14 rs_nifty=2.19 deliv=44.85
+- NEULANDLAB: score=13 rs_nifty=12.39 deliv=51.82
+- BANKBARODA: score=13 rs_nifty=9.75 deliv=45.74
+- MANAKSTEEL: score=13 rs_nifty=41.79 deliv=56.35
+- JAYNECOIND: score=13 rs_nifty=9.49 deliv=50.94
+- BLSE: score=13 rs_nifty=23.92 deliv=45.43
+- ITCHOTELS: score=13 rs_nifty=7.81 deliv=53.32
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -0.49% (bear)
-- Hang Seng: -1.38% (bear)
-- Shanghai: -0.11% (neutral)
-- Kospi: -2.05% (bear)
-- Taiwan: -0.45% (bear)
+- Nikkei: -0.61% (bear)
+- Hang Seng: +0.46% (bull)
+- Shanghai: -0.73% (bear)
+- Kospi: +0.44% (bull)
+- Taiwan: +2.06% (bull)
 - ASX 200: +0.65% (bull)
 
 ### Europe
 - FTSE 100: +0.28% (bull)
-- DAX: +0.13% (neutral)
-- Euro Stoxx 50: +0.22% (bull)
+- DAX: +1.41% (bull)
+- Euro Stoxx 50: +0.79% (bull)
 
 ### US
-- S&P 500: +0.71% (bull)
-- Nasdaq: +0.63% (bull)
-- Dow: +0.86% (bull)
-- US VIX: +16.06% (bear)
+- S&P 500: -0.16% (bear)
+- Nasdaq: -0.38% (bear)
+- Dow: -0.11% (neutral)
+- US VIX: +4.12% (bear)
 
 ### Macro
-- USDINR: +0.70% (bear)
-- Crude WTI: +0.16% (bull)
-- Brent: -2.60% (bear)
-- DXY: +0.34% (neutral)
-- US 10Y: +0.00% (neutral)
-- India ETF: -0.61% (bear)
-- EM ETF: +0.30% (bull)
+- USDINR: +0.68% (bear)
+- Crude WTI: -1.00% (bear)
+- Brent: -3.01% (bear)
+- DXY: +0.33% (neutral)
+- US 10Y: +0.16% (neutral)
+- India ETF: -0.39% (bear)
+- EM ETF: -0.60% (bear)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** selective_aggressive
+- **stance:** defensive
 
-India’s equity market stays bullish with Nifty up 0.44% and VIX at a low 12.94, indicating subdued volatility. FII net buying of ~₹1.3bn supports risk‑on sentiment while DII remains net sellers. The bullish trend is tempered by bearish cues from Asia and upcoming earnings for several banks.
+The market remains in a bearish regime with Nifty down 0.96% and a low VIX at 12.66, indicating limited panic but cautious sentiment. FII inflows are strong while DII are net sellers, adding to the downside bias. Asian cues are mixed while Europe shows bullish momentum, creating a fragmented backdrop. Overall risk is medium.
 
-- **CARRARO** [consider_entry/high] entry=650.95 stop=598.87 t1=755.1 hold=14d — Buy band with parkhu score 85.7; aligns with bullish regime and low risk; sector manufacturing shows strength.
-- **AVALON** [consider_entry/high] entry=2210.6 stop=2038.52 t1=2618.0 hold=13d — Score 82.6 and 2.37 R:R; electronic tech poised for upside in bullish market.
-- **SHARDAMOTR** [consider_entry/high] entry=1173.0 stop=1084.79 t1=1349.42 hold=16d — Score 80.1; manufacturing exposure fits regime; attractive entry/stop.
-- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached; partial profit booking recommended, move stop to breakeven.
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached; trail remaining exposure, adjust stop to breakeven.
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached; partial exit and tighten stop.
-- **LAURUSLABS** [manage_open/medium] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached; lock profits and set stop at entry.
-- **AXISBANK** [manage_open/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings upcoming; consider reducing or standing aside per KB‑05.
+- **CARRARO** [consider_entry/high] entry=650.95 stop=598.87 t1=755.1 hold=14d — Parkhu score 87.2, 2R target at 755.1, strong manufacturing exposure in a down market.
+- **AVALON** [consider_entry/high] entry=2210.6 stop=2038.52 t1=2618.0 hold=13d — Parkhu score 84.0, 2.37R target at 2618, electronic technology upside aligns with selective buying.
+- **SHARDAMOTR** [consider_entry/medium] entry=1173.0 stop=1084.79 t1=1349.42 hold=16d — Parkhu score 81.5, 2R target at 1349.42, decent risk‑reward despite lower score.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven 459 and lock gains.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven 1477.3 and protect upside.
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, trail stop to breakeven 1018.8, continue ride.
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, trail stop to breakeven 2332, maintain position.
+- **AXISBANK** [stand_aside/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings within 21 days; reduce exposure per KB‑05 guidance.
 
 ### AI stock reviews
 
-- **CARRARO** [high] Carraro India is in a strong bullish trend with ADX above 30 and RSI near 70, indicating momentum. The stock is trading near its 52‑week high with low volatility and a favorable 2:1 risk‑reward for a 2‑week target, fitting a ≤1‑month swing.
-  - catalysts: Strong demand in agricultural equipment, Quarterly earnings beat expectations, Favourable government manufacturing policy, Seasonal order inflow
-  - risks: Slower domestic demand, Rising input costs, Regulatory changes, Technical overbought condition
-  - watch: A break below the stop at 598.87 or a fall in ADX below 25 would invalidate the setup; a move above 755.1 confirms the target.
-- **AVALON** [high] The stock is in a strong bullish trend with ADX ~28 and a neutral RSI, and it outperforms both the Nifty and its sector by over 20% in the past month. With a clear entry at 2210.6 and a target of 2618 offering a 2.37 R:R within an expected 13‑day hold, the setup aligns with a sub‑month swing. Low market volatility (VIX 12.94) and high delivery (45.7%) further support a short‑term upside.
-  - catalysts: Technical breakout above 2250, Positive earnings outlook in 48 days, Sector tailwinds in electronic technology, Favourable macro sentiment in bullish regime
-  - risks: Earnings miss or guidance downgrade, Unexpected market correction, Sector rotation away from electronics, Rising volatility beyond current low VIX
-  - watch: A break below the stop level of 2038.52 or failure to sustain above 2250 within the next week would invalidate the thesis; a sharp pullback could trigger an early exit.
-- **SHARDAMOTR** [high] The stock is in a strong bullish trend with ADX above 45 and RSI in the upper‑mid range, indicating momentum that can sustain a short‑term upside. With a 16‑day expected hold to the first target and a risk‑reward of 2:1, the setup aligns with a ≤1‑month swing. Low overall market risk and a bullish Indian market regime further support the trade.
-  - catalysts: Upcoming earnings release in ~44 days, Favorable policy support for producer manufacturing, Positive sector relative strength vs Nifty and sector
-  - risks: Earnings miss or guidance downgrade, Sudden rise in India VIX or market sentiment shift, Breakdown below stop level 1084.79
-  - watch: A break below the stop at 1084.79 or a sharp drop in ADX below 30 would invalidate the trade; a strong earnings beat could accelerate the move toward T1.
+- **CARRARO** [high] Carraro India Ltd. shows a strong bullish technical setup with a 33 ADX indicating a solid uptrend and an RSI near 69 suggesting momentum without being overbought. The stock trades near its 52‑week high with a modest 5.6% pullback, offering upside potential within a two‑week horizon. Delivery at 58% and outperformance versus both Nifty and its sector further support a short‑term swing trade.
+  - catalysts: Quarterly earnings beat, Positive order book expansion, Favorable commodity price outlook
+  - risks: Broader market weakness in a bearish regime, Unexpected slowdown in manufacturing demand, Adverse foreign exchange movements
+  - watch: A break below the stop level of 598.87 or a sharp decline in ADX below 25 would invalidate the trade; a move above the T1 target of 755.1 would confirm the upside thesis.
+- **AVALON** [high] Avalon Technologies shows a bullish trend with ADX above 25 and RSI near 54, indicating strength while still having room to rise from the entry of 2210.6 toward the near‑term target of 2618.0 within the typical 13‑day hold period, fitting a sub‑month swing in a bearish market regime.
+  - catalysts: Upcoming earnings in ~47 days, Sector tailwinds in Electronic Technology, Improving delivery percentage indicating strong buying interest
+  - risks: Broader market weakness could pressure the stock, Potential earnings miss, Technical pullback below stop 2038.52
+  - watch: A break below the stop at 2038.52 invalidates the trade, while a move past 2618.0 confirms the upside thesis.
+- **SHARDAMOTR** [high] Sharda Motor Industries shows a strong bullish technical setup with a 48.7 ADX indicating a robust trend, RSI at 65 and a delivery percentage of 40.4%, supporting a buy at the current 1173 level and a target of 1349 within the projected 16‑day horizon, fitting a sub‑month swing. The stock outperforms both the Nifty and its sector over the past month, offering a 2:1 risk‑reward ratio in a generally bearish market, making it a tactical short‑term play.
+  - catalysts: Upcoming earnings announcement in ~43 days, Positive sector demand for producer manufacturing, Potential upside from low 52‑week high distance
+  - risks: Bearish broader market pressure, Earnings miss could trigger sell‑off, Higher volatility reflected by ATR 3.76%
+  - watch: A break below the stop at 1084.79 or failure to sustain above 1173 invalidates the thesis; a clear move past 1349 confirms the target.
 
 ### Claude feed
 
-Regime: Bullish (Nifty up 0.44%, VIX low). Stance: selective_aggressive. Top ideas: CARRARO, AVALON, SHARDAMOTR – high conviction entries. Caveats: score coverage 65%, missing news/governance data, R:R based on flat assumptions, no win‑rate history.
+Regime: Bearish, Stance: defensive. Top ideas: CARRARO, AVALON, SHARDAMOTR. Caveats: scores provisional (65% coverage), governance data missing, R:R floor not independently filtered, hold periods are estimates, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[low]** Trading Window (AHLEAST) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-2. **[low]** Trading Window (IITL) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-3. **[low]** Trading Window (ADFFOODS) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-4. **[low]** Trading Window (OIL) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-5. **[low]** Trading Window (INNOVANA) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-6. **[low]** Trading Window (VIJAYA) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-7. **[low]** Trading Window (URAVIDEF) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-8. **[low]** Trading Window (GRWRHITECH) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-9. **[low]** Trading Window (SNOWMAN) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
-10. **[low]** Trading Window (MAXHEALTH) — Trading window closure limits trading for the day, but unlikely to move indices or sentiment.
+1. **[high]** United Spirits Trading Window Closure (UNITDSPR) — United Spirits is a top FMCG player; a trading window closure signals potential insider activity, likely to trigger volatility in the FMCG sector and the broader index.
+2. **[high]** Lenskart Trading Window Closure (LENSKART) — Lenskart is a leading consumer electronics retailer; its trading window closure may indicate forthcoming insider trades, affecting the consumer discretionary sector and overall market sentiment.
+3. **[medium]** HFCL Acquisition Disclosure (HFCL) — HFCL disclosed a substantial acquisition by MNV Alliances, potentially reshaping the construction & engineering sector and influencing investor valuations.
+4. **[medium]** UNO Minda Action(s) Initiated (UNOMINDA) — Regulatory action against UNO Minda could affect the pharma sector and erode investor confidence in similar mid‑cap companies.
+5. **[low]** KARURVYSYA Board Meeting Outcome (KARURVYSYA) — Board meeting results for a mid‑cap textile firm are unlikely to move the market significantly.
+6. **[low]** Onida Trading Window Closure (ONIDA) — Onida is a small electronics player; its trading window closure has limited impact on sector or index movements.
+7. **[low]** Juniper Green Energy Trading Window Closure (JNPR) — Juniper Green Energy is a niche green‑energy firm; its trading window closure is unlikely to influence broader market trends.
+8. **[low]** Euro Pratik Sales Trading Window Closure (EUROPRATIK) — Euro Pratik Sales is a small company; its trading window closure has minimal market relevance.
 
 ## Deep-dive URLs (after push)
 
@@ -223,6 +217,6 @@ Regime: Bullish (Nifty up 0.44%, VIX low). Stance: selective_aggressive. Top ide
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-28/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2026-12-29/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
