@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-29
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-29T04:31:17.107695+05:30
+- **generated_at_ist:** 2026-12-29T06:10:46.432732+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -14,7 +14,7 @@
 
 ## Funnel
 
-- universe: 3259
+- universe: 3262
 - trend = Bullish: 735
 - price > SMA200: 568
 - price > EMA50: 553
@@ -112,31 +112,31 @@
 
 ## Swing candidates (top)
 
-- SHARDAMOTR: score=14 rs_nifty=21.18 deliv=40.4
-- CORDSCABLE: score=14 rs_nifty=11.51 deliv=47.58
-- MROTEK: score=14 rs_nifty=7.22 deliv=82.37
-- PHOENIXLTD: score=14 rs_nifty=6.66 deliv=59.26
-- CARRARO: score=14 rs_nifty=34.92 deliv=58.25
+- AVALON: score=14 rs_nifty=23.72 deliv=45.68
 - SKFINDUS: score=14 rs_nifty=11.98 deliv=57.76
 - STYLEBAAZA: score=14 rs_nifty=24.26 deliv=41.3
-- AVALON: score=14 rs_nifty=23.72 deliv=45.68
+- SHARDAMOTR: score=14 rs_nifty=21.18 deliv=40.4
+- CORDSCABLE: score=14 rs_nifty=11.51 deliv=47.58
+- CARRARO: score=14 rs_nifty=34.92 deliv=58.25
 - UNOMINDA: score=14 rs_nifty=2.19 deliv=44.85
-- NEULANDLAB: score=13 rs_nifty=12.39 deliv=51.82
+- PHOENIXLTD: score=14 rs_nifty=6.66 deliv=59.26
+- MROTEK: score=14 rs_nifty=7.22 deliv=82.37
+- INDHOTEL: score=13 rs_nifty=3.47 deliv=54.27
+- CYIENT: score=13 rs_nifty=23.84 deliv=28.02
 - BANKBARODA: score=13 rs_nifty=9.75 deliv=45.74
-- MANAKSTEEL: score=13 rs_nifty=41.79 deliv=56.35
-- JAYNECOIND: score=13 rs_nifty=9.49 deliv=50.94
-- BLSE: score=13 rs_nifty=23.92 deliv=45.43
-- ITCHOTELS: score=13 rs_nifty=7.81 deliv=53.32
+- ACE: score=13 rs_nifty=4.37 deliv=45.01
+- CORONA: score=13 rs_nifty=14.88 deliv=57.23
+- NYKAA: score=13 rs_nifty=8.32 deliv=51.6
 
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -0.61% (bear)
+- Nikkei: +0.35% (bull)
 - Hang Seng: +0.46% (bull)
 - Shanghai: -0.73% (bear)
-- Kospi: +0.44% (bull)
+- Kospi: -0.83% (bear)
 - Taiwan: +2.06% (bull)
-- ASX 200: +0.65% (bull)
+- ASX 200: +0.66% (bull)
 
 ### Europe
 - FTSE 100: +0.28% (bull)
@@ -150,10 +150,10 @@
 - US VIX: +4.12% (bear)
 
 ### Macro
-- USDINR: +0.68% (bear)
-- Crude WTI: -1.00% (bear)
-- Brent: -3.01% (bear)
-- DXY: +0.33% (neutral)
+- USDINR: -0.01% (neutral)
+- Crude WTI: -1.08% (bear)
+- Brent: -3.09% (bear)
+- DXY: +0.34% (neutral)
 - US 10Y: +0.16% (neutral)
 - India ETF: -0.39% (bear)
 - EM ETF: -0.60% (bear)
@@ -162,49 +162,53 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** defensive
+- **stance:** selective_aggressive
 
-The market remains in a bearish regime with Nifty down 0.96% and a low VIX at 12.66, indicating limited panic but cautious sentiment. FII inflows are strong while DII are net sellers, adding to the downside bias. Asian cues are mixed while Europe shows bullish momentum, creating a fragmented backdrop. Overall risk is medium.
+The Nifty remains in a bearish trend with a -0.96% move, while the India VIX is low at 12.66, suggesting limited volatility. FII inflows are strong (+₹1.3bn) but DII are net sellers, keeping overall risk at medium. Earnings season is approaching for several banks, adding a near‑term catalyst. Despite the bearish backdrop, Parkhu’s model flags three high‑conviction long ideas with attractive risk‑reward profiles.
 
-- **CARRARO** [consider_entry/high] entry=650.95 stop=598.87 t1=755.1 hold=14d — Parkhu score 87.2, 2R target at 755.1, strong manufacturing exposure in a down market.
-- **AVALON** [consider_entry/high] entry=2210.6 stop=2038.52 t1=2618.0 hold=13d — Parkhu score 84.0, 2.37R target at 2618, electronic technology upside aligns with selective buying.
-- **SHARDAMOTR** [consider_entry/medium] entry=1173.0 stop=1084.79 t1=1349.42 hold=16d — Parkhu score 81.5, 2R target at 1349.42, decent risk‑reward despite lower score.
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven 459 and lock gains.
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven 1477.3 and protect upside.
-- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, trail stop to breakeven 1018.8, continue ride.
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, trail stop to breakeven 2332, maintain position.
-- **AXISBANK** [stand_aside/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings within 21 days; reduce exposure per KB‑05 guidance.
+- **CARRARO** [consider_entry/high] entry=650.95 stop=598.87 t1=755.1 hold=14d — Parkhu score 87.2, 2R target, solid manufacturing exposure; fits selective aggressive tilt despite bearish market
+- **AVALON** [consider_entry/high] entry=2210.6 stop=2038.52 t1=2618.0 hold=13d — Score 84.0, 2.4R upside, electronic tech sector likely to benefit from capital spending rebound
+- **SHARDAMOTR** [consider_entry/high] entry=1173.0 stop=1084.79 t1=1349.42 hold=16d — Score 81.5, 2R target, strong manufacturing fundamentals and good liquidity
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven and lock partial profits
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven and lock partial profits
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, trail stop to breakeven and lock partial profits
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T1 reached, trail stop to breakeven and lock partial profits
+- **AXISBANK** [stand_aside/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings due within 21 days; volatility risk outweighs current upside
+- **MCX** [watch/low] entry=4100.7 stop=3815.49 t1=4671.13 hold=16d — MFE modest (1.9%) and MAE high (-6.9%); monitor for reversal
+- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Positive MFE but limited upside; hold for trend confirmation
+- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — MFE 9.6% but still below target; watch for breakout
+- **RACLGEAR** [watch/low] entry=1689.2 stop=1554.06 t1=1959.47 hold=14d — Strong MFE (19.9%) but near‑term pull‑back risk; keep under observation
+- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — MFE 14.5% but MAE -6.3%; watch for further upside
+- **AVTNPL** [watch/low] entry=106.6 stop=98.07 t1=123.66 hold=11d — Small MFE and negative MAE; limited upside potential
 
 ### AI stock reviews
 
-- **CARRARO** [high] Carraro India Ltd. shows a strong bullish technical setup with a 33 ADX indicating a solid uptrend and an RSI near 69 suggesting momentum without being overbought. The stock trades near its 52‑week high with a modest 5.6% pullback, offering upside potential within a two‑week horizon. Delivery at 58% and outperformance versus both Nifty and its sector further support a short‑term swing trade.
-  - catalysts: Quarterly earnings beat, Positive order book expansion, Favorable commodity price outlook
-  - risks: Broader market weakness in a bearish regime, Unexpected slowdown in manufacturing demand, Adverse foreign exchange movements
-  - watch: A break below the stop level of 598.87 or a sharp decline in ADX below 25 would invalidate the trade; a move above the T1 target of 755.1 would confirm the upside thesis.
-- **AVALON** [high] Avalon Technologies shows a bullish trend with ADX above 25 and RSI near 54, indicating strength while still having room to rise from the entry of 2210.6 toward the near‑term target of 2618.0 within the typical 13‑day hold period, fitting a sub‑month swing in a bearish market regime.
-  - catalysts: Upcoming earnings in ~47 days, Sector tailwinds in Electronic Technology, Improving delivery percentage indicating strong buying interest
-  - risks: Broader market weakness could pressure the stock, Potential earnings miss, Technical pullback below stop 2038.52
-  - watch: A break below the stop at 2038.52 invalidates the trade, while a move past 2618.0 confirms the upside thesis.
-- **SHARDAMOTR** [high] Sharda Motor Industries shows a strong bullish technical setup with a 48.7 ADX indicating a robust trend, RSI at 65 and a delivery percentage of 40.4%, supporting a buy at the current 1173 level and a target of 1349 within the projected 16‑day horizon, fitting a sub‑month swing. The stock outperforms both the Nifty and its sector over the past month, offering a 2:1 risk‑reward ratio in a generally bearish market, making it a tactical short‑term play.
-  - catalysts: Upcoming earnings announcement in ~43 days, Positive sector demand for producer manufacturing, Potential upside from low 52‑week high distance
-  - risks: Bearish broader market pressure, Earnings miss could trigger sell‑off, Higher volatility reflected by ATR 3.76%
-  - watch: A break below the stop at 1084.79 or failure to sustain above 1173 invalidates the thesis; a clear move past 1349 confirms the target.
+- **CARRARO** [high] Carraro India shows strong short‑term momentum with a bullish trend, ADX above 30 and RSI near 70, indicating upward thrust. It outperforms both the Nifty and its sector, has a high delivery percentage and is only 5.6% below its 52‑week high, making a ≤1‑month swing to the 755.1 target realistic.
+  - catalysts: Q3 earnings release, New large order announcements, Favorable policy for manufacturing sector, Improved export demand
+  - risks: Broad market bearishness persists, Profit‑taking after rapid run‑up, Potential slowdown in key end‑markets, Higher input cost pressures
+  - watch: A break below the stop level of 598.87 or a failure to hold above 680 would invalidate the trade; a sharp drop in RSI below 50 could also signal weakening momentum.
+- **AVALON** [high] Avalon Technologies shows a strong bullish micro‑trend with a 21.6% one‑month price gain, ADX above 25 indicating a solid uptrend and RSI near neutral, suggesting room for further upside. The entry at 2210.6 and target 2618 offer a 2.37 R:R within a typical 13‑day hold, fitting a sub‑month swing despite a broader bearish regime.
+  - catalysts: Upcoming earnings release in ~5 weeks, Potential new product launch in the electronic technology segment, Positive sector momentum as the stock outperforms the sector by ~23% YTD
+  - risks: Overall market bearishness could suppress rally, Earnings miss or weaker guidance, Execution risk on new product rollout
+  - watch: A break below the stop at 2038.52 or a sharp drop in ADX below 20 would invalidate the trade, while a strong earnings beat could accelerate the move toward T1.
+- **SHARDAMOTR** [high] Sharda Motor Industries shows a strong bullish technical setup with an ADX of 48.7 indicating a robust uptrend, RSI at 65 and delivery at 40.4% supporting buying pressure. Relative strength outperforms Nifty (+21%) and its sector (+22%) and the 1‑month return of 19% suggests momentum can sustain a short‑term rally to the T1 target of 1349.42 within roughly 16 days, fitting a ≤1‑month swing despite a bearish broader market.
+  - catalysts: Upcoming earnings announcement in ~6 weeks, Potential new product launch in the two‑wheel segment, Favorable government policy for producer manufacturing, Seasonal demand pickup in Q1
+  - risks: Broader market weakness in a bearish regime, Earnings miss or guidance downgrade, Supply‑chain disruptions affecting production, Higher valuation relative to peers
+  - watch: A break below the stop level of 1084.79 would invalidate the trade, while a decisive move above the T1 target or a surge in volume could accelerate the upside.
 
 ### Claude feed
 
-Regime: Bearish, Stance: defensive. Top ideas: CARRARO, AVALON, SHARDAMOTR. Caveats: scores provisional (65% coverage), governance data missing, R:R floor not independently filtered, hold periods are estimates, no win‑rate history.
+Regime: Bearish market, Nifty down 0.96%, VIX low. Stance: selective_aggressive. Top ideas: CARRARO, AVALON, SHARDAMOTR (high Parkhu scores, 2R targets). Open positions needing action: KOTAKBANK, ICICIBANK, APLLTD, LAURUSLABS (partial profit, move stops to breakeven); AXISBANK, HMVL, RBLBANK (earnings ahead, reduce exposure). Caveats: scores provisional (35% missing), governance data absent, risk‑reward constant 0.67, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** United Spirits Trading Window Closure (UNITDSPR) — United Spirits is a top FMCG player; a trading window closure signals potential insider activity, likely to trigger volatility in the FMCG sector and the broader index.
-2. **[high]** Lenskart Trading Window Closure (LENSKART) — Lenskart is a leading consumer electronics retailer; its trading window closure may indicate forthcoming insider trades, affecting the consumer discretionary sector and overall market sentiment.
-3. **[medium]** HFCL Acquisition Disclosure (HFCL) — HFCL disclosed a substantial acquisition by MNV Alliances, potentially reshaping the construction & engineering sector and influencing investor valuations.
-4. **[medium]** UNO Minda Action(s) Initiated (UNOMINDA) — Regulatory action against UNO Minda could affect the pharma sector and erode investor confidence in similar mid‑cap companies.
-5. **[low]** KARURVYSYA Board Meeting Outcome (KARURVYSYA) — Board meeting results for a mid‑cap textile firm are unlikely to move the market significantly.
-6. **[low]** Onida Trading Window Closure (ONIDA) — Onida is a small electronics player; its trading window closure has limited impact on sector or index movements.
-7. **[low]** Juniper Green Energy Trading Window Closure (JNPR) — Juniper Green Energy is a niche green‑energy firm; its trading window closure is unlikely to influence broader market trends.
-8. **[low]** Euro Pratik Sales Trading Window Closure (EUROPRATIK) — Euro Pratik Sales is a small company; its trading window closure has minimal market relevance.
+1. **[high]** HFCL substantial acquisition disclosure (HFCL) — Potential change in ownership structure could alter valuation and influence telecom infrastructure sector sentiment
+2. **[medium]** KARURVYSYA board meeting outcome – re‑appointment of senior management (KARURVYSYA) — Signals strategic direction for a key regional bank, affecting investor confidence and bank sector indices
+3. **[medium]** UNOMINDA action under Regulation 30 (UNOMINDA) — Regulatory action may indicate compliance issues or governance changes, impacting investor sentiment
+4. **[medium]** SCI vessel charter – 1,800 TEU container vessel (SCI) — Expansion of shipping capacity boosts revenue prospects for the shipping sector, influencing sector indices
+5. **[medium]** BANDHANBNK general updates – Regulation 30 disclosure (BANDHANBNK) — Could signal changes in ownership or regulatory compliance, affecting bank risk profile and market sentiment
+6. **[medium]** NAUKRI cyber security incident (NAUKRI) — Cyber incident raises operational risk and investor confidence, potentially increasing market risk sentiment
 
 ## Deep-dive URLs (after push)
 
