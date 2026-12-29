@@ -5,36 +5,36 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2026-12-29",
-  "generated_at_ist": "2026-12-29T13:13:21.283790+05:30",
-  "duration_seconds": 299.7,
+  "generated_at_ist": "2026-12-29T18:10:39.419500+05:30",
+  "duration_seconds": 323.6,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
     {
       "agent": "tradingview",
       "status": "ok",
-      "rows": 3261,
-      "seconds": 1.9
+      "rows": 3264,
+      "seconds": 1.8
     },
     {
       "agent": "ohlc_history",
       "status": "partial",
-      "rows": 14682,
-      "cache_rows": 8056538,
-      "symbols": 2939,
+      "rows": 14697,
+      "cache_rows": 8062567,
+      "symbols": 2942,
       "failed": 53,
       "lookback": 0,
       "pack_sessions": 5,
-      "warm": 2525,
+      "warm": 2528,
       "cold": 467,
       "new_symbols": 53,
       "retries": 2,
-      "seconds": 227.6
+      "seconds": 262.4
     },
     {
       "agent": "earnings",
       "status": "ok",
-      "rows": 3261,
+      "rows": 3264,
       "seconds": 0.1
     },
     {
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.6
+      "seconds": 0.9
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.2
+      "seconds": 2.0
     },
     {
       "agent": "smartmoney",
       "status": "partial",
       "rows": 2,
-      "seconds": 4.6
+      "seconds": 4.4
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 4.9
+      "seconds": 4.7
     },
     {
       "agent": "derivatives",
       "status": "ok",
-      "rows": 467,
-      "seconds": 5.4
+      "rows": 468,
+      "seconds": 5.6
     },
     {
       "agent": "stock_options",
@@ -78,44 +78,44 @@
     {
       "agent": "delivery",
       "status": "ok",
-      "rows": 2456,
-      "seconds": 17.1
+      "rows": 2455,
+      "seconds": 4.1
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 3.5
+      "seconds": 3.4
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 2.9
+      "seconds": 2.8
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 3.3
+      "seconds": 5.0
     },
     {
       "agent": "relative_strength",
       "status": "ok",
-      "rows": 3261,
+      "rows": 3264,
       "seconds": 0.2
     },
     {
       "agent": "event_risk",
       "status": "ok",
-      "rows": 3261,
+      "rows": 3264,
       "seconds": 0.6
     },
     {
       "agent": "fno_momentum",
       "status": "ok",
       "rows": 216,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "agent": "swing_candidates",
@@ -138,45 +138,39 @@
     {
       "agent": "ohlc_features",
       "status": "ok",
-      "rows": 2939,
-      "with_structure": 2932,
+      "rows": 2942,
+      "with_structure": 2935,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 13.0
+      "seconds": 13.1
     },
     {
       "agent": "stock_analysis",
       "status": "ok",
-      "rows": 3261,
+      "rows": 3264,
       "seconds": 2.2
     },
     {
       "agent": "swing_brief",
       "status": "ok",
-      "rows": 2,
+      "rows": 3,
       "ideas": [
         "KOVAI",
-        "SHARDAMOTR"
+        "CARRARO",
+        "METROPOLIS"
       ],
-      "watchlist": 4,
-      "open_positions": 30,
+      "watchlist": 9,
+      "open_positions": 28,
       "needing_action": [
         "APLLTD",
         "AXISBANK",
-        "HAL",
         "HMVL",
         "ICICIBANK",
         "KOTAKBANK",
         "LAURUSLABS",
-        "MCX",
-        "RBLBANK",
-        "SAMBHV"
+        "RBLBANK"
       ],
-      "closed_today": [
-        "MCX",
-        "SAMBHV",
-        "HAL"
-      ],
+      "closed_today": [],
       "seconds": 0.3
     }
   ],
