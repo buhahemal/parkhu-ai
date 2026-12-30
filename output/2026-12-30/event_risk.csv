@@ -139,7 +139,7 @@ ICICIGI,True,14.0,2027-01-13,False,,0,3
 AMBUJACEM,False,35.0,2027-02-03,False,,0,0
 ASHOKLEY,False,43.0,2027-02-11,False,,0,0
 SHREECEM,False,36.0,2027-02-04,False,,0,0
-UNOMINDA,False,46.0,2027-02-14,False,,1,1
+UNOMINDA,False,46.0,2027-02-14,False,,0,0
 OFSS,True,21.0,2027-01-20,False,,0,3
 INDUSINDBK,False,24.0,2027-01-23,False,,0,0
 AUBANK,False,29.0,2027-01-28,False,,0,0
@@ -165,7 +165,7 @@ OIL,False,37.0,2027-02-05,False,,0,0
 DABUR,False,30.0,2027-01-29,False,,0,0
 MAHABANK,False,46.0,2027-02-14,False,,0,0
 LTF,True,9.0,2027-01-08,False,,0,3
-YESBANK,True,19.0,2027-01-18,False,,1,4
+YESBANK,True,19.0,2027-01-18,False,,0,3
 NTPCGREEN,False,26.0,2027-01-25,False,,0,0
 ICICILIFE,True,14.0,2027-01-13,False,,0,3
 BAJAJHFL,False,33.0,2027-02-01,False,,0,0
@@ -335,7 +335,7 @@ REDINGTON,False,41.0,2027-02-09,False,,0,0
 MANAPPURAM,False,49.0,2027-02-17,False,,0,0
 TIMKEN,False,42.0,2027-02-10,False,,0,0
 DIACABS,False,47.0,2027-02-15,False,,0,0
-GILLETTE,False,63.0,2027-03-03,False,,1,1
+GILLETTE,False,63.0,2027-03-03,False,,0,0
 GODIGIT,False,29.0,2027-01-28,False,,0,0
 IKS,False,42.0,2027-02-10,False,,0,0
 MILKYMIST,False,63.0,2027-03-03,False,,0,0
@@ -487,7 +487,7 @@ GMDCLTD,False,43.0,2027-02-11,False,,0,0
 ATUL,False,23.0,2027-01-22,False,,0,0
 OLAELEC,False,37.0,2027-02-05,False,,0,0
 OLAPP.E1,False,37.0,2027-02-05,False,,0,0
-JNPR,False,63.0,2027-03-03,False,,1,1
+JNPR,False,63.0,2027-03-03,False,,0,0
 FRACTAL,False,63.0,2027-03-03,False,,0,0
 CEATLTD,True,15.0,2027-01-14,False,,0,3
 ANJALILAB,False,,,False,,0,0
@@ -937,7 +937,7 @@ KPL,False,,,False,,0,0
 RAMRAT,False,,,False,,0,0
 ABFRL,False,42.0,2027-02-10,False,,0,0
 SEITINVIT,False,,,False,,0,0
-FUSIONCX,False,,,False,,2,2
+FUSIONCX,False,,,False,,1,1
 PTC,False,47.0,2027-02-15,False,,0,0
 JSFB,False,57.0,2027-02-25,False,,0,0
 ORIENTELEC,False,35.0,2027-02-03,False,,0,0
@@ -1602,7 +1602,7 @@ UNIECOM,False,30.0,2027-01-29,False,,0,0
 ORICONENT,False,,,False,,0,0
 PROZONER,False,,,False,,0,0
 ZIMLAB,False,,,False,,0,0
-SOLARWORLD,False,,,False,,1,1
+SOLARWORLD,False,,,False,,0,0
 SRM,False,,,False,,0,0
 RSWM,False,,,False,,0,0
 PERMAGN,False,,,False,,0,0
@@ -2028,7 +2028,7 @@ ELIN,False,37.0,2027-02-05,False,,0,0
 MINDTECK,False,,,False,,0,0
 MAJESAUT,False,,,False,,0,0
 ADISOFT,False,,,False,,0,0
-NDLVENTURE,False,,,False,,2,2
+NDLVENTURE,False,,,False,,9,3
 BATLIBOI,False,,,False,,0,0
 RKSWAMY,False,,,False,,0,0
 SHIVACEM,False,,,False,,0,0
@@ -2062,7 +2062,7 @@ MBLINFRA,False,,,False,,0,0
 USHAFIN,False,,,False,,0,0
 VISHAL,False,,,False,,0,0
 AGARWALTUF,False,,,False,,0,0
-DANGEE,False,,,False,,1,1
+DANGEE,False,,,False,,0,0
 SRD,False,,,False,,0,0
 SURAJLTD,False,,,False,,0,0
 HLVLTD,False,,,False,,0,0

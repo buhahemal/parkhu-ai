@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-30
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-30T01:57:26.814131+05:30
+- **generated_at_ist:** 2026-12-30T06:10:11.250566+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -130,31 +130,31 @@
 ## World markets (India cues)
 
 ### Asia
-- Nikkei: -0.49% (bear)
+- Nikkei: +0.96% (bull)
 - Hang Seng: -1.38% (bear)
 - Shanghai: -0.11% (neutral)
-- Kospi: -2.05% (bear)
+- Kospi: +0.21% (bull)
 - Taiwan: -0.45% (bear)
-- ASX 200: +0.57% (bull)
+- ASX 200: +0.27% (bull)
 
 ### Europe
-- FTSE 100: +0.07% (neutral)
-- DAX: +0.15% (neutral)
-- Euro Stoxx 50: +0.10% (neutral)
+- FTSE 100: +0.28% (bull)
+- DAX: +0.57% (bull)
+- Euro Stoxx 50: +0.79% (bull)
 
 ### US
 - S&P 500: -0.34% (bear)
-- Nasdaq: -0.63% (bear)
-- Dow: +0.01% (neutral)
-- US VIX: +0.91% (bear)
+- Nasdaq: -0.61% (bear)
+- Dow: -0.05% (neutral)
+- US VIX: +0.78% (bear)
 
 ### Macro
-- USDINR: +0.78% (bear)
-- Crude WTI: -1.39% (bear)
-- Brent: -3.53% (bear)
-- DXY: +0.38% (bear)
+- USDINR: +0.71% (bear)
+- Crude WTI: -1.49% (bear)
+- Brent: -3.58% (bear)
+- DXY: +0.35% (neutral)
 - US 10Y: +0.56% (bear)
-- India ETF: -0.44% (bear)
+- India ETF: -0.39% (bear)
 - EM ETF: -0.07% (neutral)
 
 
@@ -163,51 +163,46 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** selective_aggressive
 
-The Indian market remains bullish with Nifty up 0.44% and VIX at a low 12.95, supported by strong FII inflows and a low overall risk outlook. However, Asian cues are bearish and upcoming earnings for several banks add a near‑term volatility element. Health services and producer manufacturing continue to show strong relative strength.
+The Indian equity market remains in a bullish regime with Nifty up 0.44% and VIX at a low 12.95, indicating subdued volatility. FII inflows are strong (+₹4.7bn) while DII remain net sellers, supporting the upside. Macro cues are mixed in Asia but bullish in Europe, keeping overall risk perception low. The bullish trend and low risk environment favor selective aggressive positioning.
 
-- **KOVAI** [consider_entry/high] entry=7449.0 stop=6964.61 t1=8417.78 hold=17d — Parkhu score 91, 2R target, health services sector aligns with bullish regime
-- **CARRARO** [consider_entry/high] entry=628.55 stop=578.27 t1=729.12 hold=13d — Score 86, solid 2R upside, producer manufacturing benefits from macro tailwinds
-- **METROPOLIS** [manage_open/medium] entry=667.1 stop=622.52 t1=756.26 hold=17d — Existing position at entry, T1 reached; trail stop to breakeven and let run
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 hit, bank partial advised; move stop to breakeven and trail remaining
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 hit, partial profit advised; shift stop to breakeven and trail upside
-- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, trail remainder toward T3 as per KB guidance
-- **APLLTD** [manage_open/medium] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, partial bank recommended; secure gains and tighten stop
-- **AXISBANK** [stand_aside/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings within 21 days; KB suggests reducing exposure
-- **RBLBANK** [stand_aside/medium] entry=412.45 stop=384.11 t1=469.13 hold=22d — Earnings upcoming; reduce or stand aside per KB
-- **ITCHOTELS** [watch/low] entry=197.8 stop=185.97 t1=221.45 hold=17d — Modest MFE, limited upside; monitor for breakout
-- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Stable performance but no clear catalyst
-- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Health sector exposure; wait for further price action
-- **AVTNPL** [watch/low] entry=106.6 stop=98.07 t1=123.66 hold=11d — Small MFE, bearish MAE; keep on radar
-- **HONASA** [watch/low] entry=554.7 stop=518.03 t1=628.04 hold=16d — Limited upside, recent pullback
+- **KOVAI** [consider_entry/high] entry=7449.0 stop=6964.61 t1=8417.78 hold=17d — Parkhu score 91, strong health services exposure and entry at 7449 aligns with bullish trend
+- **CARRARO** [consider_entry/high] entry=628.55 stop=578.27 t1=729.12 hold=13d — Parkhu score 86, solid manufacturing demand and entry at 628.55 offers 2R target
+- **METROPOLIS** [consider_entry/high] entry=667.1 stop=622.52 t1=756.26 hold=17d — Parkhu score 83, health services theme and entry at 667.1 matches market bias
+- **APLLTD** [manage_open/high] entry=1018.8 stop=949.9 t1=1156.59 hold=16d — T1 reached, trail stop to breakeven and lock partial profits
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, trail stop to breakeven and lock partial profits
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — T1 reached, trail stop to breakeven and lock partial profits
+- **LAURUSLABS** [manage_open/high] entry=2332.0 stop=2160.48 t1=2675.04 hold=17d — T2 reached, trail remainder toward T3 target
+- **AXISBANK** [manage_open/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings upcoming, consider reducing exposure
 
 ### AI stock reviews
 
-- **KOVAI** [high] The stock is in a bullish trend with a strong ADX (27) and RSI (66), and the market regime is bullish with low VIX, making a short‑term upside plausible. The entry at the current market price (7449) offers a 2:1 reward‑to‑risk to the target (8418) within 17 days, fitting a ≤1‑month swing.
-  - catalysts: Q4 earnings beat, Opening of new specialty unit, Favorable health‑policy reforms, Sector outperformance relative to Nifty
-  - risks: Earnings miss or guidance cut, Regulatory or compliance issues, Sudden market pull‑back, Liquidity pressure if volume drops
-  - watch: A break below the stop level (6964.61) or a sharp RSI decline below 50 would invalidate the trade; a sustained ADX drop below 20 could also signal weakening momentum.
-- **CARRARO** [high] Carraro India Ltd. is in a strong bullish trend (ADX ≈ 32, RSI ≈ 61) with a low delivery ratio and a 28% one‑month return, offering a clear upside to the T1 target of 729.12 for roughly a 2:1 reward‑to‑risk within a 13‑day horizon.
-  - catalysts: Q4 earnings beat, Rising demand for agricultural equipment, Favourable manufacturing policy
-  - risks: Slower agricultural demand, Input‑cost inflation, Broad market pullback
-  - watch: Earnings release on the upcoming date; a miss could invalidate the upside bias. A break below the stop at 578.27 would trigger an exit.
-- **METROPOLIS** [high] Metropolis Healthcare shows a strong bullish trend with an ADX of 42.9 and RSI at 66, indicating momentum and limited downside. The entry at 667.1 offers a clear risk‑reward of 2:1 to the target of 756.26 within the expected 17‑day hold, fitting a sub‑month swing. Low market volatility (VIX 12.95) and sector outperformance further support the short‑term upside.
-  - catalysts: Q4 earnings release in ~37 days, Increasing demand for diagnostic services in India, Favorable regulatory environment for health services
-  - risks: Earnings miss or guidance downgrade, Regulatory changes affecting healthcare pricing, Broader market pullback if sentiment shifts
-  - watch: A break below the stop level of 622.52 or failure to approach the 756.26 target within 17 days would invalidate the thesis.
+- **KOVAI** [high] Kovai Medical Center is trading near its 52‑week high with strong bullish momentum, ADX above 25 and RSI in the upper‑mid range, indicating a healthy uptrend that can comfortably play out over the next 2‑3 weeks. The stock’s delivery percentage of 55% and outperformance versus Nifty and its sector further support a short‑term upside to the T1 target of 8417.78.
+  - catalysts: Q3 earnings beat expectations, Launch of new specialty clinic, Favorable government health policy rollout
+  - risks: Earnings miss or guidance cut, Adverse regulatory action, Broader health‑sector slowdown
+  - watch: A break below the stop at 6964.61 or a drop in ADX below 20 would invalidate the trade, while a sustained move above 8500 would accelerate the target.
+- **CARRARO** [high] Carraro India shows a strong bullish trend with ADX above 30 and RSI in the 60s, indicating momentum is intact. Relative strength against both the Nifty and its sector exceeds 30%, and recent 1‑month returns of over 28% suggest continued upside. The price target of 729.12 is reachable within the projected 13‑day hold, fitting a sub‑month swing trade.
+  - catalysts: Quarterly earnings beat expectations, New order book growth in the agricultural equipment segment, Positive macro backdrop from a bullish Indian market
+  - risks: Unexpected slowdown in domestic demand, Rising raw material costs affecting margins, Regulatory changes impacting manufacturing sector
+  - watch: A break below the stop level of 578.27 or a sharp reversal in ADX below 20 would invalidate the trade; sustained price action above 730 would confirm the thesis.
+- **METROPOLIS** [high] Metropolis Healthcare Ltd. is trading at its current market price of 667.1 with a bullish trend confirmed by an ADX of 43 and RSI of 66, indicating strong momentum. The stock’s relative strength outperforms both the Nifty (17.23%) and its health services sector (6.93%) over the past month, and the upcoming earnings announcement in 37 days provides a clear catalyst for a short‑term move toward the T1 target of 756.26, a 2:1 risk‑reward within a 17‑day horizon.
+  - catalysts: Upcoming earnings release (~37 days), Strong demand for diagnostic services in India, Potential new product/technology rollout, Favorable regulatory environment for health services
+  - risks: Earnings miss or guidance downgrade, Regulatory scrutiny or policy change, Rising competition in diagnostics, Broader market correction despite low VIX
+  - watch: A break below the stop level of 622.52 or a failure to hold above the entry price would invalidate the thesis; a decisive move above 720 would reinforce the swing target.
 
 ### Claude feed
 
-Regime: Bullish Nifty, Low VIX, FII net inflow. Stance: selective_aggressive. Top ideas: KOVAI (high conviction), CARRARO (high), METROPOLIS (manage open). Caveats: score coverage 65%, several KB modules missing, R:R floor not independently filtered, hold periods are estimates.
+Regime: Bullish, low VIX, strong FII net inflow. Stance: selective_aggressive. Top ideas: KOVAI, CARRARO, METROPOLIS (high Parkhu scores, health services & manufacturing themes). Caveats: 35% of score points missing, governance data absent, risk‑reward estimates provisional, no historic win‑rate.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Shareholders meeting (YESBANK) — Banking‑sector vote on key resolutions can move Nifty Bank and broader sentiment; flagged as a major catalyst and risk event.
-2. **[medium]** Action(s) initiated or orders passed (UNOMINDA) — Regulatory actions on a major auto‑components player may affect the Auto sector index and investor confidence in corporate governance.
-3. **[medium]** Allotment of Securities (NDTV) — Private placement of perpetual debentures adds to corporate debt supply and could influence fixed‑income market yields and risk appetite.
-4. **[medium]** Updates (EDELWEISS) — Re‑classification from promoter to public changes shareholding pattern, potentially affecting liquidity and perception of the financial services sector.
-5. **[medium]** General Updates (IIFL) — Disclosure of a tax department show‑cause notice raises regulatory risk for a major non‑bank lender, impacting the NBFC segment sentiment.
-6. **[low]** Change in Director(s) (BHARATCOAL) — Board‑level change at a large coal producer may have limited but sector‑specific relevance for energy stocks.
+1. **[high]** Updates – Disclosure under Regulation 7(2)(b) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 (FUSIONCX) — Regulatory disclosure flags possible insider‑trading concerns, can trigger investigations and affect investor confidence in the tech‑services sector.
+2. **[high]** Trading Window – Closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 (TRUALT) — Trading window closure signals heightened regulatory scrutiny for the bio‑energy firm, raising sector‑wide risk perception for renewable‑energy stocks.
+3. **[high]** Trading Window – Closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 (AZAD) — Similar insider‑trading restriction for an engineering company; may affect sentiment in the mid‑cap industrial segment.
+4. **[medium]** Updates – Disclosure under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015 (TRUALT) — Further regulatory filing reinforces the risk flag on TruAlt Bioenergy, keeping the stock under watch for potential price volatility.
+5. **[medium]** Outcome of Board Meeting (NDLVENTURE) — Board outcomes often include strategic decisions; flagged as a risk event, could influence the venture‑capital focused niche sector.
+6. **[medium]** Application to Stock Exchanges for Re‑classification from "Promoter" to "Public" Category (EDELWEISS) — Re‑classification may affect shareholding structure and liquidity of a major financial services player, impacting the broader financial sector sentiment.
+7. **[low]** Change in Director(s) (BHARATCOAL) — Director changes in a coal miner have limited immediate market impact but are noted for governance monitoring in the energy sector.
 
 ## Deep-dive URLs (after push)
 
