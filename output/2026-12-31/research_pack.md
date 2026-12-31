@@ -1,7 +1,7 @@
 # Parkhu research pack — 2026-12-31
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2026-12-31T01:30:24.676474+05:30
+- **generated_at_ist:** 2026-12-31T06:10:49.168567+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -122,7 +122,6 @@
 - **AXISBANK**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
 - **HMVL**: TIGHTEN / REVIEW — ADX 23 — trend no longer tradeable — one condition gone, thesis thinning
 - **ICICIBANK**: BANK PARTIAL — T1 REACHED — ₹1,612.00 above T1 ₹1,590.85 — bank part, trail the rest, move stop to breakeven ₹1,477.30
-- **ITCHOTELS**: EXIT — TIME STOP — 23 trading days held, past the 22-day horizon and still at +1.03% — capital has an opportunity cost
 - **KOTAKBANK**: BANK PARTIAL — T1 REACHED — ₹506.30 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00
 - **MANKIND**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
 - **RBLBANK**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
@@ -157,27 +156,27 @@
 - Shanghai: +0.25% (bull)
 - Kospi: +1.93% (bull)
 - Taiwan: +2.39% (bull)
-- ASX 200: -0.02% (neutral)
+- ASX 200: -0.80% (bear)
 
 ### Europe
-- FTSE 100: +0.03% (neutral)
-- DAX: +0.35% (bull)
-- Euro Stoxx 50: +0.23% (bull)
+- FTSE 100: +0.07% (neutral)
+- DAX: +0.15% (neutral)
+- Euro Stoxx 50: +0.10% (neutral)
 
 ### US
-- S&P 500: -1.06% (bear)
-- Nasdaq: -1.18% (bear)
-- Dow: -1.07% (bear)
-- US VIX: +10.74% (bear)
+- S&P 500: -0.84% (bear)
+- Nasdaq: -0.83% (bear)
+- Dow: -0.98% (bear)
+- US VIX: +8.17% (bear)
 
 ### Macro
-- USDINR: +0.19% (neutral)
-- Crude WTI: -2.91% (bear)
-- Brent: -5.33% (bear)
-- DXY: +0.14% (neutral)
-- US 10Y: -0.08% (neutral)
-- India ETF: -0.73% (bear)
-- EM ETF: -0.69% (bear)
+- USDINR: +0.08% (neutral)
+- Crude WTI: -2.14% (bear)
+- Brent: -4.55% (bear)
+- DXY: +0.16% (neutral)
+- US 10Y: -0.16% (neutral)
+- India ETF: -0.80% (bear)
+- EM ETF: -0.63% (bear)
 
 
 ## Groq desk note
@@ -185,38 +184,55 @@
 - **model:** openai/gpt-oss-120b
 - **stance:** defensive
 
-The Indian equity market remains in a bearish Nifty trend with a modest decline of 0.46% and low VIX at 13.1, indicating limited volatility. Foreign Institutional Investors are net sellers while Domestic Institutional Investors are net buyers, keeping overall risk at medium. Despite the bearish backdrop, select sectors such as non‑energy minerals and producer manufacturing show strong buy signals from Parkhu. Upcoming earnings for several banks add short‑term risk.
+The Indian equity market remains in a bearish regime with Nifty down 0.46% and low VIX indicating limited volatility. FII outflows of ₹369 mn contrast with strong DII buying of ₹2.48 bn, keeping overall risk at medium. Asian cues are bullish while Europe is mixed, suggesting selective opportunities.
 
-- **VSSL** [consider_entry/high] entry=405.55 stop=378.48 t1=459.7 hold=11d — Buy band, Parkhu score 84, entry 405.55, stop 378.48, T1 459.7 (2R)
-- **SONACOMS** [consider_entry/high] entry=1034.0 stop=982.26 t1=1137.48 hold=16d — Buy band, Parkhu score 81.4, entry 1034.0, stop 982.26, T1 1137.48 (2R)
-- **KALYANKJIL** [consider_entry/high] entry=715.0 stop=664.67 t1=815.67 hold=16d — Buy band, Parkhu score 81.2, entry 715.0, stop 664.67, T1 815.67 (2R)
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price 1612 > T1 1590.85, partial exit, move stop to breakeven 1477.3
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — Price 506.3 > T1 499.77, partial exit, move stop to breakeven 459
-- **AXISBANK** [stand_aside/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings upcoming, reduce exposure per KB‑05
-- **MANKIND** [stand_aside/medium] entry=2805.0 stop=2693.06 t1=3028.89 hold=16d — Earnings upcoming, reduce exposure
-- **RBLBANK** [stand_aside/medium] entry=412.45 stop=384.11 t1=469.13 hold=22d — Earnings upcoming, reduce exposure
-- **MANAKSTEEL** [watch/medium] entry=157.26 stop=144.68 t1=182.42 hold=11d — MFE 26% suggests upside, monitor position
-- **METROPOLIS** [watch/medium] entry=614.95 stop=575.22 t1=694.41 hold=17d — MFE 10.6% indicates modest upside, monitor
+- **VSSL** [consider_entry/high] entry=405.55 stop=378.48 t1=459.7 hold=11d — Buy band with parkhu score 84, 2R target at 459.7 aligns with defensive tilt on non‑energy minerals.
+- **SONACOMS** [consider_entry/high] entry=1034.0 stop=982.26 t1=1137.48 hold=16d — Buy band, parkhu score 81.4, strong risk‑reward and sector exposure to producer manufacturing.
+- **KALYANKJIL** [consider_entry/high] entry=715.0 stop=664.67 t1=815.67 hold=16d — Buy band, parkhu score 81.2, 2R target in retail trade fits defensive positioning.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — Price 506.3 above T1 499.77; partial profit take advised, move stop to breakeven 459.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price 1612 above T1 1590.85; partial exit recommended, trail stop to breakeven 1477.3.
+- **AXISBANK** [manage_open/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings due in 21 days; reduce exposure per KB‑05 guidance.
+- **RBLBANK** [manage_open/medium] entry=412.45 stop=384.11 t1=469.13 hold=22d — Earnings upcoming; consider scaling back position.
+- **MANKIND** [manage_open/medium] entry=2805.0 stop=2693.06 t1=3028.89 hold=16d — Earnings ahead; reduce or stand aside as per KB‑05.
+- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — In‑trade with modest MFE; monitor for further upside.
+- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Strong MFE but limited upside; keep under observation.
+- **HONASA** [watch/low] entry=554.7 stop=518.03 t1=628.04 hold=16d — Small gain; watch for trend confirmation.
+- **AARTIDRUGS** [watch/low] entry=541.8 stop=500.72 t1=623.96 hold=16d — Minor upside, stay alert.
+- **MANAKSTEEL** [watch/low] entry=157.26 stop=144.68 t1=182.42 hold=11d — High MFE but sector volatility; monitor.
+- **ACE** [watch/low] entry=1321.8 stop=1244.4 t1=1476.61 hold=16d — Near breakeven; watch for reversal.
 
 ### AI stock reviews
 
-- **VSSL** [high] Vardhman Special Steels Limited is in a clear bullish trend (ADX ≈ 35) with a neutral RSI and strong delivery (≈ 66%), out‑performing both the Nifty and its sector over the past month. The current price matches the entry level and the target of 459.7 is reachable within the projected 11‑day horizon, making it a tight ≤1‑month swing setup.
-  - catalysts: Q4 earnings release in ~34 days, Improving steel demand from infrastructure projects, Potential raw‑material cost easing
-  - risks: Overall bearish market regime, Sector slowdown in non‑energy minerals, Earnings miss or guidance downgrade
-  - watch: A positive earnings surprise could accelerate the move toward the 459.7 target, while a break below the stop level of 378.48 or a sharp drop in ADX below 25 would invalidate the trade.
-- **SONACOMS** [high] The stock is in a bullish technical trend with strong momentum indicators (ADX ~28, RSI ~69) and is trading at its 52‑week high, offering a clear short‑term upside. Its relative strength outperforms both the Nifty and its sector by ~18% over the past month, supporting a near‑term rally. With earnings due in 26 days and a solid order‑book backdrop, the setup aligns with a ≤1‑month swing targeting the T1 level. The risk‑reward profile (RR≈2) and a tight stop below recent support make the trade attractive.
-  - catalysts: Upcoming earnings announcement, Positive automotive order intake, Favorable manufacturing policy cues, Improving global demand for forged components
-  - risks: Earnings miss or guidance downgrade, Broader market bearish pressure, Weakening auto sector demand, Rising raw material costs
-  - watch: A break below the stop at 982.26 or a failure to breach the T1 target of 1137.48 within the 16‑day horizon would invalidate the thesis; earnings surprise and Nifty movement will also be key triggers.
-- **KALYANKJIL** [high] The stock shows a bullish short‑term trend with a 2‑month return of 8.3% and a technical setup that targets a 2:1 reward‑to‑risk within roughly 16 trading days, fitting a ≤1‑month swing. ADX above 25 indicates a strengthening trend while RSI near 58 suggests room for upside without being overbought. The entry at the current market price aligns with the defined stop and target, making the trade mechanically sound.
-  - catalysts: Upcoming earnings release in ~45 days, Festive season retail demand boost, Positive retail trade sentiment in India, Potential share buy‑back or dividend announcement
-  - risks: Overall bearish market regime may suppress upside, India VIX at 13.1 indicating elevated volatility, Retail sector slowdown or inventory concerns, Earnings miss could trigger rapid downside
-  - watch: A break below the stop level of 664.67 or a sharp fall in ADX below 20 would invalidate the trade; conversely, a strong earnings beat could accelerate the move toward the T1 target.
+- **VSSL** [high] Vardhman Special Steels Limited is in a clear bullish technical trend (ADX ≈ 35) and is trading well above its 52‑week high by only 7.2%, offering upside to the 1‑month target of 459.7 with a 2:1 reward‑to‑risk. The stock outperforms both the Nifty and its sector (≈+11% and +15% over 1 month) and shows strong delivery (≈66%), supporting a short‑term swing in a bearish market regime. With earnings due in ~34 days, the setup aligns with a ≤1‑month swing horizon.
+  - catalysts: Quarterly earnings release, Improving steel demand in domestic market, Favorable raw material price trends
+  - risks: Overall bearish market pressure, Elevated India VIX indicating volatility, Potential earnings miss or guidance downgrade
+  - watch: A break below the stop level of 378.48 or a sharp drop in ADX below 25 would invalidate the trade, while a strong earnings beat could accelerate the move toward the target.
+- **SONACOMS** [high] The stock shows a bullish trend with ADX above 25 and RSI near 69, indicating strong momentum. Delivery is high at 67% and relative strength outperforms both Nifty and sector, supporting a short‑term upside. The entry at 1034 targets 1137 in roughly 16 days, fitting a ≤1‑month swing.
+  - catalysts: Upcoming earnings announcement in ~26 days, Positive order flow in precision forging sector, Improving industrial demand in India
+  - risks: Bearish overall market regime and elevated India VIX, Sector slowdown for producer manufacturing, Potential miss on earnings or guidance, Price hitting stop at 982.26
+  - watch: If price breaks below the stop level or ADX falls below 20, the setup is invalidated; a move above 1137 confirms the target.
+- **KALYANKJIL** [medium] The stock shows a bullish short‑term trend with a 8.3% one‑month gain and a 2:1 risk‑reward target reachable in about 16 days, fitting a ≤1‑month swing. Technicals are supportive – ADX ~25 indicating a strengthening trend, RSI around 57 and delivery at 44% suggest genuine buying interest. Relative strength outperforms both the Nifty (+9.6%) and the retail sector (+11.7%), providing momentum in a generally bearish market.
+  - catalysts: Upcoming festive season jewelry demand, Potential earnings surprise in ~45 days, Positive retail sector sentiment
+  - risks: Bearish macro backdrop and elevated India VIX, Retail sector slowdown, Possible price correction if broader market rallies down
+  - watch: A break below the stop level of 664.67 would invalidate the trade, while failure to breach the 800‑815 target range by the 16‑day horizon signals weakening momentum.
 
 ### Claude feed
 
-Regime: Bearish Nifty, Low VIX, Medium risk. Stance: Defensive. Top ideas: VSSL, SONACOMS, KALYANKJIL (Buy band, 2R targets). Caveats: Score coverage 65%, 35% of KB‑14 points missing, R:R based on constant 0.67, no win‑rate history.
+Regime: Bearish Nifty, Low VIX, Medium risk. Stance: Defensive. Top ideas: VSSL, SONACOMS, KALYANKJIL – all strong buy bands with 2R targets. Open positions: Bank stocks hitting T1, partial exits advised; earnings pressure on AXISBANK, RBLBANK, MANKIND. Caveats: Score coverage only 65%, many KB metrics unavailable, R:R based on constant 0.67, hold periods are estimates.
 
+
+## Market news (AI top impact)
+
+1. **[high]** General Updates (BRITANNIA) — Britannia is a bellwether FMCG stock; a major regulatory update flagged as a catalyst can move the consumer‑goods sector and influence broader market sentiment in a bearish regime.
+2. **[high]** Action(s) taken or orders passed (ICICIGI) — ICICI Lombard is a leading insurer. Disclosure under SEBI Listing Obligations often signals material corporate actions that can affect the insurance sector and overall risk perception.
+3. **[high]** Press Release (NDLVENTURE) — Announces completion of the merger of Hinduja Leyland Finance with NDL Ventures, a significant consolidation in the non‑bank finance space that could reshape credit supply and impact the financial services index.
+4. **[medium]** Scheme of Arrangement (NDLVENTURE) — A scheme of arrangement may lead to restructuring of assets or liabilities, affecting shareholder value and potentially setting a precedent for similar finance companies.
+5. **[medium]** Disruption of Operations (MIDWESTLTD) — Operational disruption at Midwest Limited can affect its supply chain and the broader manufacturing sector, especially if the issue spreads to related vendors.
+6. **[medium]** Updates (NAZARA) — Nazara Technologies operates in the fast‑growing gaming and digital entertainment space; regulatory updates can influence investor sentiment toward the tech sector.
+7. **[medium]** Trading Window (SDE) — Closure of the insider‑trading window for Sagar Defence Engineering signals heightened regulatory scrutiny, which can affect the defence manufacturing subsector.
+8. **[low]** Trading Window (KBUILD) — Similar insider‑trading window closure for Krishna Buildspace, limited to a small construction firm, carries modest sector impact.
+9. **[low]** Press Release (LEMONTREE) — Opening of a new Lemon Tree hotel adds capacity in hospitality but is unlikely to shift market‑wide sentiment.
+10. **[low]** General Updates (KITEX) — Routine corporate update from Kitex Garments; minimal effect on broader market indices.
 
 ## Deep-dive URLs (after push)
 

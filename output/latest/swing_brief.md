@@ -12,16 +12,15 @@ Regime **Bearish**. Sector leader Health Technology (0.89% 1m), laggard Industri
 
 Regime is unfavourable. Fewer and smaller positions are the correct response, and a large cash weight is an active position rather than a failure to find ideas (KB-07, KB-09 Ch.4).
 
-## Open suggestions (29)
+## Open suggestions (28)
 
-**7 need action today.**
+**6 need action today.**
 
 | Symbol | Opened | Entry | Now | P/L | R | Held | Action |
 |---|---|---|---|---|---|---|---|
 | AXISBANK | 2026-12-04 | ₹1,443 | ₹1,396 | -3.29% | -0.68R | 19/16d | EARNINGS AHEAD |
 | HMVL | 2026-12-21 | ₹101 | ₹100 | -0.76% | -0.1R | 8/8d | TIGHTEN / REVIEW |
 | ICICIBANK | 2026-11-05 | ₹1,477 | ₹1,612 | 9.12% | 2.37R | 40/17d | BANK PARTIAL — T1 REACHED |
-| ITCHOTELS | 2026-11-30 | ₹198 | ₹200 | 1.03% | 0.17R | 23/17d | EXIT — TIME STOP |
 | KOTAKBANK | 2026-10-29 | ₹459 | ₹506 | 10.31% | 2.32R | 45/16d | BANK PARTIAL — T1 REACHED |
 | MANKIND | 2026-12-15 | ₹2,805 | ₹2,775 | -1.07% | -0.27R | 12/16d | EARNINGS AHEAD |
 | RBLBANK | 2026-12-10 | ₹412 | ₹408 | -1.08% | -0.16R | 15/22d | EARNINGS AHEAD |
@@ -51,7 +50,6 @@ Regime is unfavourable. Fewer and smaller positions are the correct response, an
 - **AXISBANK** — EARNINGS AHEAD: results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print. Best 2.63% / worst -4.78% while held.
 - **HMVL** — TIGHTEN / REVIEW: ADX 23 — trend no longer tradeable — one condition gone, thesis thinning. Best 3.24% / worst -3.5% while held.
 - **ICICIBANK** — BANK PARTIAL — T1 REACHED: ₹1,612.00 above T1 ₹1,590.85 — bank part, trail the rest, move stop to breakeven ₹1,477.30. Best 14.07% / worst -2.13% while held.
-- **ITCHOTELS** — EXIT — TIME STOP: 23 trading days held, past the 22-day horizon and still at +1.03% — capital has an opportunity cost. Best 4.83% / worst -3.44% while held.
 - **KOTAKBANK** — BANK PARTIAL — T1 REACHED: ₹506.30 above T1 ₹499.77 — bank part, trail the rest, move stop to breakeven ₹459.00. Best 17% / worst -4.3% while held.
 - **MANKIND** — EARNINGS AHEAD: results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print. Best 2.13% / worst -1.94% while held.
 - **RBLBANK** — EARNINGS AHEAD: results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print. Best 2.92% / worst -4.32% while held.
@@ -77,8 +75,6 @@ Regime is unfavourable. Fewer and smaller positions are the correct response, an
 - **SONACOMS** — HOLD: +0.00% (+0.00R), 1d held, ~15d left to the T1 horizon. Best 0% / worst -3.19% while held.
 - **SUDEEPPHRM** — HOLD: +7.06% (+0.88R), 20d held, ~0d left to the T1 horizon. Best 14.49% / worst -6.35% while held.
 - **VSSL** — HOLD: +0.00% (+0.00R), 1d held, ~10d left to the T1 horizon. Best 3.43% / worst -0.91% while held.
-
-Closed today: ITCHOTELS — moved to `trades/closed.csv`.
 
 ### Measured so far
 
