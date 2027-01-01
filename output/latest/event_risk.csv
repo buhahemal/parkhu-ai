@@ -9,7 +9,7 @@ TCS,True,11.0,2027-01-12,False,,0,3
 BAJFINANCE,True,19.0,2027-01-20,False,,0,3
 LT,False,33.0,2027-02-03,False,,0,0
 SUNPHARMA,False,34.0,2027-02-04,False,,0,0
-KOTAKBANK,False,22.0,2027-01-23,False,,2,2
+KOTAKBANK,False,22.0,2027-01-23,False,,0,0
 HINDUNILVR,False,41.0,2027-02-11,False,,0,0
 LICI,False,41.0,2027-02-11,False,,0,0
 INFY,True,12.0,2027-01-13,False,,0,3
@@ -31,10 +31,10 @@ NTPC,False,34.0,2027-02-04,False,,0,0
 BEL,True,21.0,2027-01-22,False,,0,3
 BAJAJFINSV,False,33.0,2027-02-03,False,,0,0
 BAJAJ_AUTO,True,20.0,2027-01-21,False,,0,3
-ONGC,False,38.0,2027-02-08,False,,0,0
+ONGC,False,38.0,2027-02-08,False,,1,1
 POWERGRID,False,40.0,2027-02-10,False,,0,0
 NESTLEIND,False,28.0,2027-01-29,False,,0,0
-COALINDIA,False,45.0,2027-02-15,False,,0,0
+COALINDIA,False,45.0,2027-02-15,False,,1,1
 ASIANPAINT,True,18.0,2027-01-19,False,,0,3
 EICHERMOT,False,46.0,2027-02-16,False,,0,0
 DMART,True,10.0,2027-01-11,False,,0,3
@@ -63,20 +63,20 @@ ABB,False,41.0,2027-02-11,False,,0,0
 GROWW,False,61.0,2027-03-03,False,,0,0
 UNIONBANK,True,14.0,2027-01-15,False,,0,3
 BANKBARODA,False,28.0,2027-01-29,False,,0,0
+CHOLAFIN,False,32.0,2027-02-02,False,,0,0
 BHEL,False,34.0,2027-02-04,False,,0,0
 ICICIAMC,False,61.0,2027-03-03,False,,0,0
 ADANIENSOL,True,18.0,2027-01-19,False,,0,3
 HYUNDAI,False,32.0,2027-02-02,False,,0,0
-CHOLAFIN,False,32.0,2027-02-02,False,,0,0
 LAURUSLABS,False,27.0,2027-01-28,False,,0,0
 TATACAP,True,18.0,2027-01-19,False,,0,3
-TMCV,False,61.0,2027-03-03,False,,0,0
+TMCV,False,61.0,2027-03-03,False,,1,1
 VBL,False,59.0,2027-03-01,False,,0,0
 APOLLOHOSP,False,35.0,2027-02-05,False,,0,0
 JIOFIN,True,20.0,2027-01-21,False,,0,3
 SIEMENS,False,35.0,2027-02-05,False,,0,0
 VAML,False,61.0,2027-03-03,False,,0,0
-ZYDUSLIFE,False,44.0,2027-02-14,False,,0,0
+ZYDUSLIFE,False,44.0,2027-02-14,False,,1,1
 INDHOTEL,False,32.0,2027-02-02,False,,0,0
 POWERINDIA,False,40.0,2027-02-10,False,,0,0
 LENSKART,False,61.0,2027-03-03,False,,0,0
@@ -113,7 +113,7 @@ MANIPALHOS,False,61.0,2027-03-03,False,,0,0
 PERSISTENT,False,26.0,2027-01-27,False,,0,0
 COFORGE,True,21.0,2027-01-22,False,,0,3
 POLYCAB,True,20.0,2027-01-21,False,,0,3
-PFC,False,41.0,2027-02-11,False,,0,0
+PFC,False,41.0,2027-02-11,False,,1,1
 SBIFUNDS,False,61.0,2027-03-03,False,,0,0
 GVT&D,False,44.0,2027-02-14,False,,0,0
 MCX,False,27.0,2027-01-28,False,,0,0
@@ -140,7 +140,7 @@ LLOYDSME,False,35.0,2027-02-05,False,,0,0
 MOTILALOFS,False,27.0,2027-01-28,False,,0,0
 OFSS,True,19.0,2027-01-20,False,,0,3
 SHREECEM,False,34.0,2027-02-04,False,,0,0
-AMBUJACEM,False,33.0,2027-02-03,False,,5,3
+AMBUJACEM,False,33.0,2027-02-03,False,,0,0
 AUBANK,False,27.0,2027-01-28,False,,0,0
 ASHOKLEY,False,41.0,2027-02-11,False,,0,0
 JSWINFRA,False,44.0,2027-02-14,False,,0,0
@@ -253,7 +253,7 @@ RVNL,False,44.0,2027-02-14,False,,0,0
 NHIT,False,,,False,,0,0
 RUBICON,False,61.0,2027-03-03,False,,0,0
 SHYAMMETL,False,32.0,2027-02-02,False,,0,0
-FORCEMOT,False,,,False,,1,1
+FORCEMOT,False,,,False,,0,0
 GODREJIND,False,,,False,,0,0
 AEGISVOPAK,False,61.0,2027-03-03,False,,0,0
 PPLPHARMA,False,32.0,2027-02-02,False,,0,0
@@ -282,7 +282,7 @@ LICHSGFIN,False,28.0,2027-01-29,False,,0,0
 THERMAX,False,39.0,2027-02-09,False,,0,0
 NEULANDLAB,False,45.0,2027-02-15,False,,0,0
 STLTECH,True,19.0,2027-01-20,False,,0,3
-HUDCO,False,35.0,2027-02-05,False,,1,1
+HUDCO,False,35.0,2027-02-05,False,,0,0
 3MINDIA,False,44.0,2027-02-14,False,,0,0
 CONCOR,False,34.0,2027-02-04,False,,0,0
 GABRIEL,False,38.0,2027-02-08,False,,0,0
@@ -375,7 +375,7 @@ AWL,False,33.0,2027-02-03,False,,0,0
 SHADOWFAX,False,61.0,2027-03-03,False,,0,0
 IGL,False,44.0,2027-02-14,False,,0,0
 MINDACORP,False,34.0,2027-02-04,False,,0,0
-ACC,False,32.0,2027-02-02,False,,2,2
+ACC,False,32.0,2027-02-02,False,,0,0
 PIIND,False,44.0,2027-02-14,False,,0,0
 IGIL,False,33.0,2027-02-03,False,,0,0
 AGARWALEYE,False,42.0,2027-02-12,False,,0,0
@@ -510,7 +510,7 @@ GMDCLTD,False,41.0,2027-02-11,False,,0,0
 SKFINDUS,False,61.0,2027-03-03,False,,0,0
 TI,False,39.0,2027-02-09,False,,0,0
 CENTURYPLY,False,39.0,2027-02-09,False,,0,0
-BHARATCOAL,False,,,False,,0,0
+BHARATCOAL,False,,,False,,1,1
 CHAMBLFERT,False,39.0,2027-02-09,False,,0,0
 VEDPOWER,False,,,False,,0,0
 ZENSARTECH,False,44.0,2027-02-14,False,,0,0
@@ -559,12 +559,12 @@ INCRDFIN,False,,,False,,0,0
 TEGA,False,35.0,2027-02-05,False,,0,0
 KSB,False,55.0,2027-02-25,False,,0,0
 TMB,False,,,False,,0,0
-HEGAM,True,0.0,2027-01-01,False,,0,3
+HEGAM,True,0.0,2027-01-01,False,,2,5
 EIDPARRY,False,39.0,2027-02-09,False,,0,0
 MGL,False,39.0,2027-02-09,False,,0,0
 THANGAMAYL,False,44.0,2027-02-14,False,,0,0
 AARTIPHARM,False,40.0,2027-02-10,False,,0,0
-SETL,False,,,False,,1,1
+SETL,False,,,False,,0,0
 JMFINANCIL,False,44.0,2027-02-14,False,,0,0
 TECHNOE,False,46.0,2027-02-16,False,,0,0
 BLUEDART,False,28.0,2027-01-29,False,,0,0
@@ -576,7 +576,7 @@ ATLANTAELE,False,61.0,2027-03-03,False,,0,0
 BLACKBUCK,False,40.0,2027-02-10,False,,0,0
 SVATANTRA,False,,,False,,0,0
 LLOYDSENGG,False,44.0,2027-02-14,False,,0,0
-KTKBANK,False,27.0,2027-01-28,False,,0,0
+KTKBANK,False,27.0,2027-01-28,False,,1,1
 DYNAMATECH,False,35.0,2027-02-05,False,,0,0
 SGMART,False,61.0,2027-03-03,False,,0,0
 JLHL,False,35.0,2027-02-05,False,,0,0
@@ -588,7 +588,7 @@ KWIL,False,,,False,,0,0
 GRAVITA,False,26.0,2027-01-27,False,,0,0
 UNIMECH,False,42.0,2027-02-12,False,,0,0
 FIVESTAR,False,34.0,2027-02-04,False,,0,0
-MANORAMA,False,41.0,2027-02-11,False,,0,0
+MANORAMA,False,41.0,2027-02-11,False,,1,1
 YATHARTH,False,35.0,2027-02-05,False,,0,0
 TIMETECHNO,False,44.0,2027-02-14,False,,0,0
 NSLNISP,False,,,False,,0,0
@@ -710,8 +710,8 @@ ETHOSLTD,False,48.0,2027-02-18,False,,0,0
 MPIMANIPAL,False,,,False,,0,0
 NEPHROPLUS,False,61.0,2027-03-03,False,,0,0
 EPL,False,40.0,2027-02-10,False,,0,0
-TANFACIND,False,61.0,2027-03-03,False,,0,0
 TEJASNET,True,19.0,2027-01-20,False,,0,3
+TANFACIND,False,61.0,2027-03-03,False,,0,0
 RENTOMOJO,False,,,False,,0,0
 POWERMECH,False,46.0,2027-02-16,False,,0,0
 INTEGRIS,False,,,False,,0,0
@@ -739,7 +739,7 @@ SUNFLAG,False,,,False,,0,0
 JKPAPER,False,40.0,2027-02-10,False,,0,0
 GMMPFAUDLR,False,34.0,2027-02-04,False,,0,0
 EMBDL,False,45.0,2027-02-15,False,,0,0
-SMT,False,,,False,,0,0
+SMT,False,,,False,,1,1
 IXIGO,False,32.0,2027-02-02,False,,0,0
 SHARDAMOTR,False,40.0,2027-02-10,False,,0,0
 AEROFLEX,False,27.0,2027-01-28,False,,0,0
@@ -825,7 +825,7 @@ GSFC,False,39.0,2027-02-09,False,,0,0
 INDIGOPNTS,False,35.0,2027-02-05,False,,0,0
 ARTEMISMED,False,44.0,2027-02-14,False,,0,0
 GOKULAGRO,False,,,False,,0,0
-KPIGREEN,True,17.0,2027-01-18,False,,0,3
+KPIGREEN,True,17.0,2027-01-18,False,,1,4
 SAATVIKGL,False,61.0,2027-03-03,False,,0,0
 RCF,False,,,False,,0,0
 CYIENTDLM,True,18.0,2027-01-19,False,,0,3
@@ -932,7 +932,7 @@ SEITINVIT,False,,,False,,0,0
 DBREALTY,False,,,False,,0,0
 RPTECH,False,,,False,,0,0
 CMRGREEN,False,,,False,,0,0
-SGFIN,False,41.0,2027-02-11,False,,0,0
+SGFIN,False,41.0,2027-02-11,False,,1,1
 FUSIONCX,False,,,False,,0,0
 DHANUKA,False,34.0,2027-02-04,False,,0,0
 PTC,False,45.0,2027-02-15,False,,0,0
@@ -1014,7 +1014,7 @@ UNIVCABLES,False,,,False,,0,0
 ORIENTHOT,False,,,False,,0,0
 KIRLOSIND,False,,,False,,0,0
 KITEX,False,,,False,,0,0
-SASKEN,False,,,False,,1,1
+SASKEN,False,,,False,,0,0
 MAHLOG,False,24.0,2027-01-25,False,,0,0
 MPSLTD,False,27.0,2027-01-28,False,,0,0
 JASH,False,35.0,2027-02-05,False,,0,0
@@ -1051,7 +1051,7 @@ AONESTEELS,False,,,False,,0,0
 VARMORA,False,61.0,2027-03-03,False,,0,0
 GSPLTRANS,False,61.0,2027-03-03,False,,0,0
 ARVSMART,False,27.0,2027-01-28,False,,0,0
-XPROINDIA,False,,,False,,0,0
+XPROINDIA,False,,,False,,1,1
 ASHOKA,False,35.0,2027-02-05,False,,0,0
 KABRAEXTRU,False,,,False,,0,0
 VMARCIND,False,,,False,,0,0
@@ -1131,7 +1131,7 @@ TASTYBITE,False,,,False,,0,0
 JTLIND,True,13.0,2027-01-14,False,,0,3
 VAIBHAVGBL,False,27.0,2027-01-28,False,,0,0
 EFCIL,False,40.0,2027-02-10,False,,0,0
-MONARCH,False,,,False,,0,0
+MONARCH,False,,,True,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,0,2
 MANGLMCEM,False,35.0,2027-02-05,False,,0,0
 NSIL,False,,,False,,0,0
 REFEX,False,,,False,,0,0
@@ -1178,7 +1178,7 @@ FUSION,False,41.0,2027-02-11,False,,0,0
 PENIND,False,35.0,2027-02-05,False,,0,0
 EVEREADY,False,44.0,2027-02-14,False,,0,0
 SAKAR,False,,,False,,0,0
-ORIENTCEM,True,20.0,2027-01-21,False,,2,5
+ORIENTCEM,True,20.0,2027-01-21,False,,0,3
 STOVEKRAFT,False,40.0,2027-02-10,False,,0,0
 GIPCL,False,46.0,2027-02-16,False,,0,0
 ESAFSFB,False,,,False,,0,0
@@ -1386,7 +1386,7 @@ SUMMITSEC,False,,,False,,0,0
 GYFTR,False,,,False,,0,0
 RSL,False,,,False,,0,0
 IGPL,False,47.0,2027-02-17,False,,0,0
-BLSPOLY,False,,,False,,0,0
+BLSPOLY,False,,,False,,1,1
 AHCL,False,,,False,,0,0
 YUKEN,False,,,False,,0,0
 VIDHIING,False,,,False,,0,0
@@ -1397,7 +1397,7 @@ JAGRAN,False,40.0,2027-02-10,False,,0,0
 ROTO,False,,,False,,0,0
 5PAISA,True,12.0,2027-01-13,False,,0,3
 SHALBY,False,39.0,2027-02-09,False,,0,0
-BHAGERIA,False,,,False,,0,0
+BHAGERIA,False,,,False,,1,1
 SYSTMTXC,False,,,False,,0,0
 GPTINFRA,False,,,False,,0,0
 INVPRECQ,False,,,False,,0,0
@@ -1415,14 +1415,14 @@ IPL,False,28.0,2027-01-29,False,,0,0
 APPLCONTNR,False,,,False,,0,0
 NRAIL,False,,,False,,0,0
 IMPAL,False,,,False,,0,0
-KALAMANDIR,False,38.0,2027-02-08,False,,0,0
+KALAMANDIR,False,38.0,2027-02-08,False,,1,1
 VIDYAWIRES,False,61.0,2027-03-03,False,,0,0
 UTTAMSUGAR,False,,,False,,0,0
 AKCAPIT,False,,,False,,0,0
 LINCOLN,False,,,False,,0,0
+ASIANENE,False,47.0,2027-02-17,False,,0,0
 CAPITALSFB,False,34.0,2027-02-04,False,,0,0
 GCSL,False,,,False,,0,0
-ASIANENE,False,47.0,2027-02-17,False,,0,0
 SUNRAKSHAK,False,,,False,,0,0
 DCW,False,,,False,,0,0
 TCIEXG,False,44.0,2027-02-14,False,,0,0
@@ -1466,6 +1466,7 @@ CEINSYS,False,45.0,2027-02-15,False,,0,0
 EXPLEOSOL,False,44.0,2027-02-14,False,,0,0
 SPMLINFRA,False,45.0,2027-02-15,False,,0,0
 SKMEGGPROD,False,,,False,,0,0
+STEELXIND,False,,,False,,0,0
 TGVSL,False,,,False,,0,0
 TIRUMALCHM,False,,,False,,0,0
 ICEMAKE,False,,,False,,0,0
@@ -1486,7 +1487,6 @@ JPOLYINVST,False,,,False,,0,0
 MWL,False,,,False,,0,0
 MBECL,False,,,False,,0,0
 MKJEWELS,False,,,False,,0,0
-STEELXIND,False,,,False,,0,0
 DEN,False,,,False,,0,0
 VHL,False,,,False,,0,0
 SHRIAHIMSA,False,,,False,,0,0
@@ -1550,7 +1550,7 @@ PRIMESECU,False,,,False,,0,0
 DVL,False,,,False,,0,0
 REGAAL,False,,,False,,0,0
 ZSARACOM,False,,,False,,0,0
-SCPL,False,,,False,,0,0
+SCPL,False,,,True,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share,0,2
 TEMBO,False,,,False,,0,0
 TCC,False,,,False,,0,0
 KOTIC,False,,,False,,0,0
@@ -1731,7 +1731,7 @@ VEEGALAND,False,,,False,,0,0
 WELINV,False,,,False,,0,0
 NCLIND,False,35.0,2027-02-05,False,,0,0
 MANBA,False,,,False,,0,0
-KOKUYOCMLN,True,21.0,2027-01-22,False,,1,4
+KOKUYOCMLN,True,21.0,2027-01-22,False,,0,3
 GFLLIMITED,False,,,False,,0,0
 UNIENTER,False,,,False,,0,0
 MVGJL,False,,,False,,0,0
@@ -2014,7 +2014,7 @@ METALIC,False,,,False,,0,0
 MATANGI,False,,,False,,0,0
 SINCLAIR,False,,,False,,0,0
 BBTCL,False,,,False,,0,0
-SARVESHWAR,False,,,False,,1,1
+SARVESHWAR,False,,,False,,0,0
 E2ERAIL,False,,,False,,0,0
 MENNPIS,False,,,False,,0,0
 ADISOFT,False,,,False,,0,0
@@ -2111,6 +2111,7 @@ KALYANIFRG,False,,,False,,0,0
 VARDHACRLC,False,,,False,,0,0
 PURPLEUTED,False,,,False,,0,0
 EUROBOND,False,,,False,,0,0
+CINELINE,False,,,False,,0,0
 AUTOIND,False,,,False,,0,0
 ABMKNO,False,,,False,,0,0
 RADIANTCMS,False,,,False,,0,0
@@ -2164,7 +2165,6 @@ PUSHPA,False,,,False,,0,0
 EFACTOR,False,,,False,,0,0
 FELIX,False,,,False,,0,0
 SAPPL,False,,,False,,0,0
-CINELINE,False,,,False,,0,0
 AXITA,False,,,False,,0,0
 C2C,False,,,False,,0,0
 DAVANGERE,False,,,False,,0,0
@@ -2414,7 +2414,6 @@ PRATHAM,False,,,False,,0,0
 RMC,False,,,False,,0,0
 BPL,False,,,False,,0,0
 CENTEXT,False,,,False,,0,0
-CENTEXTPP.E1,False,,,False,,0,0
 CUDML,False,,,False,,0,0
 WATERBASE,False,,,False,,0,0
 AVPINFRA,False,,,False,,0,0
@@ -2650,7 +2649,7 @@ GANGESSECU,False,,,False,,0,0
 ESPRIT,False,,,False,,0,0
 SONAL,False,,,False,,0,0
 LOYALTEX,False,,,False,,0,0
-MUKTAARTS,False,,,False,,1,1
+MUKTAARTS,False,,,False,,0,0
 RUCHINFRA,False,,,False,,0,0
 BCPL,False,,,False,,0,0
 TBI,False,,,False,,0,0
@@ -2686,7 +2685,7 @@ POLYSIL,False,,,False,,0,0
 AIRPRO,False,,,False,,0,0
 RELCHEMQ,False,,,False,,0,0
 AMARJOTHI,False,,,False,,0,0
-INVENTURE,False,,,False,,0,0
+INVENTURE,False,,,False,,1,1
 MITCON,False,,,False,,0,0
 RSDFIN,False,,,False,,0,0
 ADROITINFO,False,,,False,,0,0
@@ -2860,7 +2859,7 @@ KHAITANLTD,False,,,False,,0,0
 CTE,False,,,False,,0,0
 JHS,False,,,False,,0,0
 SEMAC,False,,,False,,0,0
-BALKRISHNA,False,,,False,,0,0
+BALKRISHNA,False,,,False,,1,1
 SHKSIL,False,,,False,,0,0
 NAGREEKEXP,False,,,False,,0,0
 PARASPETRO,False,,,False,,0,0
@@ -3007,7 +3006,7 @@ BANG,False,,,False,,0,0
 CELEBRITY,False,,,False,,0,0
 PRANIK,False,,,False,,0,0
 SIEL,False,,,False,,0,0
-JAIPURKURT,False,,,False,,1,1
+JAIPURKURT,False,,,False,,0,0
 SANWARIA,False,,,False,,0,0
 VINOD,False,,,False,,0,0
 GAYAHWS,False,,,False,,0,0
@@ -3024,7 +3023,7 @@ MADHUCON,False,,,False,,0,0
 DHATRE,False,,,False,,0,0
 ASPIRE,False,,,False,,0,0
 GANGAFORGE,False,,,False,,0,0
-AKSHAR,False,,,False,,1,1
+AKSHAR,False,,,False,,0,0
 ARCIIL,False,,,False,,0,0
 GENSOL,False,,,False,,0,0
 MANUGRAPH,False,,,False,,0,0
@@ -3059,7 +3058,7 @@ VLINFRA,False,,,False,,0,0
 MADHAV,False,,,False,,0,0
 BABAFP,False,,,False,,0,0
 DECCANTRAN,False,,,False,,0,0
-LFIC,False,,,False,,0,0
+LFIC,False,,,False,,1,1
 GOLDENTOBC,False,,,False,,0,0
 REXPRO,False,,,False,,0,0
 ATCENERGY,False,,,False,,0,0
@@ -3067,7 +3066,6 @@ NAGREEKCAP,False,,,False,,0,0
 KAUSHALYA,False,,,False,,0,0
 AROGRANITE,False,,,False,,0,0
 ASHOKAMET,False,,,False,,0,0
-QFIL,False,,,False,,0,0
 ORIENTALTL,False,,,False,,0,0
 GTECJAINX,False,,,False,,0,0
 KANCOTEA,False,,,False,,0,0
@@ -3225,6 +3223,7 @@ VASA,False,,,False,,0,0
 ACETEC,False,,,False,,0,0
 ADVIKCA,False,,,False,,0,0
 AGASTYAEN,False,,,False,,0,0
+AHIMSA,False,,,False,,0,0
 AILIMITED,False,,,False,,0,0
 APOORVA,False,,,False,,0,0
 APSISAERO,False,,,False,,0,0
@@ -3265,3 +3264,4 @@ TIMESCAN,False,,,False,,0,0
 TRIVENIPT,False,,,False,,0,0
 UMA,False,,,False,,0,0
 WALPAR,False,,,False,,0,0
+TITANSEC,False,,,False,,0,0
