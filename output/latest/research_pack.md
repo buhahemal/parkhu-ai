@@ -1,14 +1,14 @@
-# Parkhu research pack — 2027-01-01
+# Parkhu research pack — 2027-01-02
 
-- **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2027-01-01T18:10:40.590504+05:30
+- **session_date:** 2026-07-24 (trading day: False)
+- **generated_at_ist:** 2027-01-02T01:55:21.435598+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
 
-- market_regime: **Neutral**
-- nifty: Neutral (-0.14%)
-- india_vix: 13.36 (Low)
+- market_regime: **Bullish**
+- nifty: Bullish (0.92%)
+- india_vix: 13.37 (Low)
 - fii_net: -683.65 | dii_net: -1215.61
 - overall_risk: Low | global_risk: Risk-Off
 
@@ -20,8 +20,8 @@
 - price > EMA50: 523
 - ADX14 > 25: 273
 - RSI14 in 40-80: 264
-- RS > 0 vs NIFTY and sector: 168
-- delivery% >= 40: 77
+- RS > 0 vs NIFTY and sector: 172
+- delivery% >= 40: 80
 - relative_volume >= 1: 10
 - no earnings within 21d: 10
 - event_risk_score <= 1: 10
@@ -33,11 +33,11 @@
 - **BANARBEADS** [idea] score 88.2 — selected as idea
 - **MINDACORP** [watchlist] score 75.6 — score in Watch band (70–80)
 - **MRF** [rejected] score 74.9 — T1 needs more than 22 trading days (~1 month)
-- **SPECTRUM** [watchlist] score 74.6 — score in Watch band (70–80)
+- **SPECTRUM** [watchlist] score 74.8 — score in Watch band (70–80)
 - **APOLLOTYRE** [rejected] score 69.1 — score below Watch band
 - **BAHETI** [rejected] score 68.3 — score below Watch band
 - **EIMCOELECO** [rejected] score 66.3 — score below Watch band
-- **SHYAMCENT** [rejected] score 56.5 — T1 needs more than 22 trading days (~1 month)
+- **SHYAMCENT** [rejected] score 56.4 — T1 needs more than 22 trading days (~1 month)
 - **PPLPHARMA** [rejected] score 54.0 — score below Watch band
 
 ## Ideas
@@ -74,7 +74,7 @@
 - **VSSL** status=open entry=405.55 last=410.25 mfe=3.93 mae=-1.32 opened=2026-12-30
 - **EICHERMOT** status=open entry=8485.5 last=8846.0 mfe=5.05 mae=-2.81 opened=2026-12-31
 - **ORIENTHOT** status=open entry=182.83 last=181.1 mfe=0.37 mae=-2.63 opened=2026-12-31
-- **BANARBEADS** status=open entry=118.92 last=118.92 mfe=0.0 mae=0.0 opened=2027-01-01
+- **BANARBEADS** status=open entry=118.92 last=118.92 mfe=0.91 mae=-5.82 opened=2027-01-01
 
 ## Needs action
 
@@ -85,27 +85,23 @@
 - **MANKIND**: EARNINGS AHEAD — results inside 21 days — KB-05 says reduce or stand aside rather than hold through the print
 - **RBLBANK**: TIGHTEN / REVIEW — ADX 23 — trend no longer tradeable — one condition gone, thesis thinning
 
-## Closed today
-
-- MANAKSTEEL: {'trade_id': '2026-12-14-MANAKSTEEL', 'symbol': 'MANAKSTEEL', 'company': 'Manaksia Steels Ltd', 'risk_sector': 'Non-Energy Minerals', 'date_opened': '2026-12-14', 'taken': None, 'entry': 157.26, 'stop': 144.68, 't1': 182.42, 't2': 195.0, 't3': 207.58, 'structure_invalidation': 125.07, 'horizon_days_t1': 11, 'horizon_days_t2': 22, 'score_at_open': 86.9, 'qty': 63, 'risk_rupees': 793.0, 'status': 'closed', 'last_price': 138.48, 'last_checked': '2027-01-01', 'mfe_pct': 26.08, 'mae_pct': -11.94, 'gap_flag': True, 'hit_t1': True, 'hit_t2': False, 'reconfirmed_count': 22, 'notes': None, 'date_closed': '2027-01-01', 'exit_price': 138.48, 'exit_reason': 'stop', 'pct_return': -11.94, 'r_multiple': -1.49, 'days_held': 14}
-
 ## Swing candidates (top)
 
-- BAHETI: score=14 rs_nifty=7.98 deliv=54.98
-- APOLLOTYRE: score=14 rs_nifty=3.11 deliv=83.51
-- MINDACORP: score=14 rs_nifty=13.44 deliv=42.07
-- GREAVESCOT: score=13 rs_nifty=3.09 deliv=42.59
-- SETL: score=13 rs_nifty=40.11 deliv=45.8
-- AARTIPHARM: score=13 rs_nifty=13.75 deliv=42.9
-- NITINSPIN: score=13 rs_nifty=4.88 deliv=43.62
-- QPOWER: score=13 rs_nifty=9.06 deliv=42.09
-- SAMBHV: score=13 rs_nifty=6.9 deliv=43.5
-- TRENT: score=13 rs_nifty=4.49 deliv=57.16
-- TALBROAUTO: score=13 rs_nifty=10.66 deliv=41.52
-- HLEGLAS: score=13 rs_nifty=24.38 deliv=51.9
-- TOTAL: score=13 rs_nifty=9.89 deliv=42.84
-- MMFL: score=13 rs_nifty=8.52 deliv=40.14
-- MEDANTA: score=13 rs_nifty=11.46 deliv=59.35
+- BAHETI: score=14 rs_nifty=8.69 deliv=54.98
+- MINDACORP: score=14 rs_nifty=14.15 deliv=42.07
+- APOLLOTYRE: score=14 rs_nifty=3.82 deliv=83.51
+- QPOWER: score=13 rs_nifty=9.77 deliv=42.09
+- AMAGI: score=13 rs_nifty=6.54 deliv=49.19
+- GREAVESCOT: score=13 rs_nifty=3.8 deliv=42.59
+- KHADIM: score=13 rs_nifty=23.52 deliv=67.41
+- ITCHOTELS: score=13 rs_nifty=3.69 deliv=49.04
+- TIJARIA: score=13 rs_nifty=8.35 deliv=72.29
+- SAMBHV: score=13 rs_nifty=7.61 deliv=43.5
+- UCAL: score=13 rs_nifty=2.31 deliv=90.3
+- OILCOUNTUB: score=13 rs_nifty=12.09 deliv=82.33
+- CORONA: score=13 rs_nifty=21.93 deliv=36.08
+- SETL: score=13 rs_nifty=40.82 deliv=45.8
+- MMFL: score=13 rs_nifty=9.23 deliv=40.14
 
 ## World markets (India cues)
 
@@ -141,34 +137,48 @@
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** neutral
+- **stance:** selective_aggressive
 
-Indian markets are range‑bound with Nifty flat and VIX low, signalling limited directional bias. FII and DII outflows continue but overall risk remains low. Bank stocks have surged, pushing several positions above their T1 targets, while consumer‑durable exposure shows upside potential.
+The market remains bullish with Nifty up 0.92% and VIX at a low 13.37, indicating subdued volatility. FII and DII flows are net negative but overall risk is still low. Macro cues from Asia and Europe are mixed, keeping the focus on domestic momentum.
 
-- **BANARBEADS** [consider_entry/high] entry=118.92 stop=109.41 t1=137.95 hold=10d — Buy band, parkhu score 88.2, RR 2.0, entry 118.92
-- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price 1627 > T1 1590, trail stop to breakeven 1477
-- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — Price 519 > T1 499, trail stop to breakeven 459
-- **AXISBANK** [watch/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings due in 21 days, potential volatility
-- **MANKIND** [watch/medium] entry=2805.0 stop=2693.06 t1=3028.89 hold=16d — Earnings upcoming, thin thesis
-- **RBLBANK** [manage_open/medium] entry=412.45 stop=384.11 t1=469.13 hold=22d — ADX weakening trend, tighten stop
+- **BANARBEADS** [consider_entry/high] entry=118.92 stop=109.41 t1=137.95 hold=10d — Parkhu score 88.2, 2R target in a bullish regime; entry at 118.92 offers attractive upside.
+- **KOTAKBANK** [manage_open/high] entry=459.0 stop=438.62 t1=499.77 hold=16d — Price 519.10 > T1 499.77; partial exit recommended and stop moved to breakeven 459.
+- **ICICIBANK** [manage_open/high] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price 1627.4 > T1 1590.85; trail remaining position and set stop at breakeven 1477.3.
+- **AXISBANK** [stand_aside/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings due in 21 days; KB‑05 advises reduction or standby rather than holding through the print.
+- **MANKIND** [stand_aside/medium] entry=2805.0 stop=2693.06 t1=3028.89 hold=16d — Earnings upcoming; risk of volatility suggests scaling down or standing aside.
+- **RBLBANK** [stand_aside/medium] entry=412.45 stop=384.11 t1=469.13 hold=22d — ADX indicates trend loss; thesis thinning, recommend tightening or exiting.
+- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — Near‑entry price with modest MFE; monitor for further upside.
+- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — Above entry with 10.6% MFE; hold but no active trade.
+- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — Strong MFE but still early; watch for continuation.
+- **HONASA** [watch/low] entry=554.7 stop=518.03 t1=628.04 hold=16d — Positive price action; maintain observation.
+- **ACE** [watch/low] entry=1321.8 stop=1244.4 t1=1476.61 hold=16d — Slight upside above entry; keep under watch.
+- **PGIL** [watch/low] entry=1643.8 stop=1514.13 t1=1903.15 hold=17d — MFE above 10%; monitor for further gains.
+- **NYKAA** [watch/low] entry=385.0 stop=365.19 t1=424.62 hold=16d — Marginal move above entry; watch for trend confirmation.
 
 ### AI stock reviews
 
-- **BANARBEADS** [high] Banaras Beads Ltd shows a strong bullish momentum with an ADX of 39 and RSI at 68, indicating a robust uptrend. The stock’s delivery percentage of 88.6% and relative strength outperforming both Nifty and its sector suggest sustained buying interest. With a target of 137.95 reachable within ~10 days and a risk‑reward of 2:1, the setup aligns with a short‑term swing horizon.
-  - catalysts: Quarterly earnings release, Festive season demand surge for consumer durables, Potential new product line rollout, Positive sector sentiment in consumer durables
-  - risks: Broad market pullback if VIX spikes, Weakening consumer spending, Regulatory changes affecting durables, Unexpected earnings miss
-  - watch: A break below the stop level 109.41 or a sharp decline in ADX below 25 would invalidate the bullish case; sustained RSI drop below 55 could also signal weakening momentum.
+- **BANARBEADS** [high] Banaras Beads Ltd is in a strong bullish trend with an ADX of 39 and a 1‑month return of 16.8%, supporting a short‑term upside to the target of 137.95 within roughly ten trading days. The high delivery percentage (88.6%) and strong relative strength versus the Nifty and sector suggest momentum can sustain a ≤1‑month swing from the entry at 118.92.
+  - catalysts: Q4 earnings beat, Launch of new bead product line, Improving consumer durables demand, Favourable macro sentiment in bullish regime
+  - risks: Earnings miss or guidance downgrade, Regulatory changes affecting consumer durables, Broader market pullback despite low VIX, Rapid price correction from overbought RSI
+  - watch: A break below the stop level of 109.41 or a failure to break above the entry price on strong volume would invalidate the trade; watch the upcoming earnings release for catalyst confirmation.
 
 ### Claude feed
 
-Regime: Neutral, Low VIX, Low overall risk. Stance: neutral. Top idea: BANARBEADS (high conviction buy). Open book actions: partial exits on ICICIBANK and KOTAKBANK, watch AXISBANK and MANKIND ahead of earnings, tighten RBLBANK. Caveats: score coverage only 65%, several KB metrics missing, RR based on constant 0.67, no win‑rate history.
+Regime: Bullish Nifty, low VIX, overall risk low. Stance: selective_aggressive. Top ideas: BANARBEADS entry, manage open positions in KOTAKBANK and ICICIBANK (partial exits, stop to breakeven). Caveats: score coverage 65%, missing governance data, R:R floor applied without historic resistance, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Bagging/Receiving of orders/contracts (RVNL) — RVNL secured a revised Letter of Acceptance from Central Railway, indicating a sizable infrastructure order that can boost earnings and positively influence the transport and infrastructure sector, lifting overall market sentiment.
-2. **[high]** Updates (PVP) — PVP Ventures disclosed a certificate regarding payment of interest, signalling potential cash‑flow stress or regulatory scrutiny that could affect its credit profile and weigh on the broader small‑cap and financial risk sentiment.
-3. **[high]** Updates (WELENT) — Welspun Enterprises reported a material update under SEBI Regulation 30, typically used for significant contracts or financing events; such disclosures can move the consumer‑goods and infrastructure space and impact risk appetite.
+1. **[high]** Completion of acquisition of additional 26% equity stake in Couch Commerce Private Limited (HONASA) — Expands Honasa's footprint in the e‑commerce and digital retail space, potentially boosting revenue and margins; signals consolidation in the consumer tech sector, which can lift related indices.
+2. **[high]** Disclosure of material issue – Outcome of the meeting of QIP Committee regarding closure of the Issue, Issue Price etc. (PCJEWELLER) — A qualified institutional placement (QIP) of a large equity block raises fresh capital for PC Jeweller, but also creates dilution; such capital‑raising moves are closely watched by investors and can affect sentiment in the jewellery and consumer discretionary space.
+3. **[high]** Change in Management – Appointment of Chief Operating Officer (JKIPL) — Leadership change at Jinkushal Industries may drive operational improvements in the manufacturing sector; COO appointments often precede strategic shifts that can influence sector performance and investor confidence.
+4. **[medium]** Shareholders meeting – Notice of Extraordinary General Meeting (EGM) of Yes Bank Limited (YESBANK) — EGMs can lead to significant corporate actions (e.g., capital restructuring, asset sales) in a major private‑sector bank; any adverse outcome could weigh on banking indices and risk sentiment.
+5. **[medium]** Disclosure of material issue – Allotment of 36,73,46,936 equity shares & consequential changes in paid‑up equity share capital (PCJEWELLER) — Further equity allotment increases share count and capital base; while it strengthens balance sheet, the dilution effect may pressure the stock and affect the broader jewellery sector.
+6. **[low]** Press Release – Shankara Buildpro reports Q3FY27 volumes of 2.76 lakh tonnes, up 6% YoY; 9MFY27 volumes grow 14% YoY to 8.29 lakh tonnes (BUILDPRO) — Shows solid demand growth in construction materials, a positive sign for the infrastructure and cement sectors, but the impact is limited to a niche player.
+7. **[low]** Action(s) initiated or orders passed (SBIN) — Regulatory or compliance actions against State Bank of India can affect its stock and banking sentiment, though details are not disclosed, limiting market impact.
+8. **[low]** Allotment of Securities – ESOP/ESPS allotment of 155,220 securities (IIFLCAPS) — Employee stock option allotments are routine and have minimal effect on market sentiment or sector performance.
+9. **[low]** Updates – Change in the place of maintenance of books of accounts, other relevant books & papers and financial statements (HINDOILEXP) — Administrative update with negligible impact on the oil exploration sector or broader market indices.
+10. **[low]** Resignation of Director/KMP/SMP (INDIGOPNTS) — Director resignation is a routine corporate event with limited immediate effect on Indigo Paints' operations or sector sentiment.
 
 ## Deep-dive URLs (after push)
 
@@ -181,6 +191,6 @@ Regime: Neutral, Low VIX, Low overall risk. Stance: neutral. Top idea: BANARBEAD
 - `market_summary.csv`: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/latest/market_summary.csv
 
 - index: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/index.json
-- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-01/research_pack.json
+- pack json: https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-02/research_pack.json
 
 Start with this pack. Use urls.deep_dive for symbol-level CSVs. Prefer output/latest/ stable paths after the run is pushed. Do not require latest.zip. Capital / deployment sizing is for Claude; the Pages desk is process and market visibility only.
