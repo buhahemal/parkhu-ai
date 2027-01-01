@@ -5,7 +5,7 @@
   "is_trading_day": true,
   "run_mode": "post_close",
   "source_brief_date": "2027-01-01",
-  "generated_at_ist": "2027-01-01T01:44:19.271359+05:30",
+  "generated_at_ist": "2027-01-01T06:10:40.892215+05:30",
   "data_quality": {
     "critical_ok": true,
     "reasons": [],
@@ -40,14 +40,14 @@
     "worst_sector_perf_1m": -10.14,
     "fii_net": 1492.62,
     "dii_net": 1282.5,
-    "crude": 80.98,
-    "crude_pct_change": 6.05,
-    "usdinr": 93.58,
-    "usdinr_pct_change": 0.01,
-    "us_sp500_pct": -1.02,
-    "us_dow_pct": -1.0,
-    "us_vix": 18.15,
-    "us_vix_pct": 7.91,
+    "crude": 80.64,
+    "crude_pct_change": 5.61,
+    "usdinr": 93.68,
+    "usdinr_pct_change": 0.12,
+    "us_sp500_pct": -0.9,
+    "us_dow_pct": -0.88,
+    "us_vix": 17.69,
+    "us_vix_pct": 5.17,
     "dxy": 107.45,
     "dxy_pct": 0.42,
     "us_10y": 5.2,
@@ -55,7 +55,7 @@
     "europe_cue": "Mixed",
     "global_risk": "Risk-Off",
     "overall_risk": "Medium",
-    "generated_at_ist": "2027-01-01T01:44:00.384411+05:30"
+    "generated_at_ist": "2027-01-01T06:10:29.940554+05:30"
   },
   "world_markets": [
     {
@@ -117,10 +117,10 @@
         {
           "label": "FTSE 100",
           "metric": "FTSE",
-          "value": 10960.29,
-          "pct_change": 0.11,
+          "value": 10948.6,
+          "pct_change": 0.03,
           "tone": "neutral",
-          "session_date": "2026-12-31"
+          "session_date": "2026-12-30"
         },
         {
           "label": "DAX",
@@ -146,32 +146,32 @@
         {
           "label": "S&P 500",
           "metric": "US_SP500",
-          "value": 7256.57,
-          "pct_change": -1.02,
+          "value": 7265.61,
+          "pct_change": -0.9,
           "tone": "bear",
           "session_date": "2026-12-31"
         },
         {
           "label": "Nasdaq",
           "metric": "US_NASDAQ",
-          "value": 24462.9,
-          "pct_change": -1.08,
+          "value": 24493.17,
+          "pct_change": -0.96,
           "tone": "bear",
           "session_date": "2026-12-31"
         },
         {
           "label": "Dow",
           "metric": "US_DOW",
-          "value": 49461.23,
-          "pct_change": -1.0,
+          "value": 49520.78,
+          "pct_change": -0.88,
           "tone": "bear",
           "session_date": "2026-12-31"
         },
         {
           "label": "US VIX",
           "metric": "US_VIX",
-          "value": 18.15,
-          "pct_change": 7.91,
+          "value": 17.69,
+          "pct_change": 5.17,
           "tone": "bear",
           "session_date": "2026-12-31"
         }
@@ -183,24 +183,24 @@
         {
           "label": "USDINR",
           "metric": "USDINR",
-          "value": 93.58,
-          "pct_change": 0.01,
+          "value": 93.68,
+          "pct_change": 0.12,
           "tone": "neutral",
           "session_date": "2026-12-31"
         },
         {
           "label": "Crude WTI",
           "metric": "CRUDE_WTI",
-          "value": 80.98,
-          "pct_change": 6.05,
+          "value": 80.64,
+          "pct_change": 5.61,
           "tone": "bull",
           "session_date": "2026-12-31"
         },
         {
           "label": "Brent",
           "metric": "CRUDE_BRENT",
-          "value": 90.25,
-          "pct_change": 3.7,
+          "value": 90.26,
+          "pct_change": 3.71,
           "tone": "bull",
           "session_date": "2026-12-31"
         },
@@ -223,16 +223,16 @@
         {
           "label": "India ETF",
           "metric": "INDIA_ETF",
-          "value": 51.1,
-          "pct_change": -0.05,
+          "value": 51.09,
+          "pct_change": -0.08,
           "tone": "neutral",
           "session_date": "2026-12-31"
         },
         {
           "label": "EM ETF",
           "metric": "EM_ETF",
-          "value": 56.35,
-          "pct_change": -0.04,
+          "value": 56.42,
+          "pct_change": 0.09,
           "tone": "neutral",
           "session_date": "2026-12-31"
         }
@@ -1223,7 +1223,7 @@
         "oi_change_pct": 5.94,
         "tech_rating": "Buy",
         "analyst_rec": 1.355263,
-        "price_target_avg": 8689.052632,
+        "price_target_avg": 8696.947368,
         "days_to_earnings": 46.0,
         "trend_score": 100.0,
         "momentum_score": 60,
@@ -3240,7 +3240,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 4,
+        "reconfirmed_count": 5,
         "notes": null
       },
       {
@@ -3269,7 +3269,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 1,
+        "reconfirmed_count": 2,
         "notes": null
       },
       {
@@ -3298,7 +3298,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 1,
+        "reconfirmed_count": 2,
         "notes": null
       }
     ],
@@ -4005,22 +4005,40 @@
       "sector": "Health Technology"
     },
     {
-      "symbol": "AMAGI",
-      "close": 599.3,
+      "symbol": "MACPOWER",
+      "close": 2431.7,
       "score": 13,
-      "perf_1m": 1.7919320594,
-      "rs_vs_nifty_1m": 5.89,
-      "rs_vs_sector_1m": 6.86,
-      "deliv_pct": 62.02,
+      "perf_1m": 7.2793047161,
+      "rs_vs_nifty_1m": 11.38,
+      "rs_vs_sector_1m": 13.17,
+      "deliv_pct": 41.55,
       "pct_change_oi": null,
-      "upside_to_target_pct": 21.37,
-      "atr": 22.579260393,
-      "stop_1_5atr": 565.43,
-      "target_5pct": 629.26,
+      "upside_to_target_pct": 13.76,
+      "atr": 134.0321361009,
+      "stop_1_5atr": 2230.65,
+      "target_5pct": 2553.28,
       "earnings_within_21d": false,
       "event_risk_score": 0,
-      "tech_rating": "Strong buy",
-      "sector": "Technology Services"
+      "tech_rating": "Buy",
+      "sector": "Producer Manufacturing"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "close": 8485.5,
+      "score": 13,
+      "perf_1m": 5.9297172461,
+      "rs_vs_nifty_1m": 10.03,
+      "rs_vs_sector_1m": 9.46,
+      "deliv_pct": 51.42,
+      "pct_change_oi": 5.94,
+      "upside_to_target_pct": 2.49,
+      "atr": 168.2701860002,
+      "stop_1_5atr": 8233.09,
+      "target_5pct": 8909.78,
+      "earnings_within_21d": false,
+      "event_risk_score": 0,
+      "tech_rating": "Buy",
+      "sector": "Consumer Durables"
     },
     {
       "symbol": "INDOCO",
@@ -4041,108 +4059,72 @@
       "sector": "Health Technology"
     },
     {
-      "symbol": "MACPOWER",
-      "close": 2431.7,
+      "symbol": "KRISHNADEF",
+      "close": 1445.0,
       "score": 13,
-      "perf_1m": 7.2793047161,
-      "rs_vs_nifty_1m": 11.38,
-      "rs_vs_sector_1m": 13.17,
-      "deliv_pct": 41.55,
+      "perf_1m": 8.4916285006,
+      "rs_vs_nifty_1m": 12.59,
+      "rs_vs_sector_1m": 13.56,
+      "deliv_pct": 38.29,
       "pct_change_oi": null,
-      "upside_to_target_pct": 13.76,
-      "atr": 134.0321361009,
-      "stop_1_5atr": 2230.65,
-      "target_5pct": 2553.28,
+      "upside_to_target_pct": 22.63,
+      "atr": 75.658810128,
+      "stop_1_5atr": 1331.51,
+      "target_5pct": 1517.25,
       "earnings_within_21d": false,
       "event_risk_score": 0,
       "tech_rating": "Buy",
-      "sector": "Producer Manufacturing"
+      "sector": "Electronic Technology"
     },
     {
-      "symbol": "GREAVESCOT",
-      "close": 361.95,
+      "symbol": "SASKEN",
+      "close": 2208.6,
       "score": 13,
-      "perf_1m": 8.0447761194,
-      "rs_vs_nifty_1m": 12.14,
-      "rs_vs_sector_1m": 13.93,
-      "deliv_pct": 44.15,
+      "perf_1m": 14.7324675325,
+      "rs_vs_nifty_1m": 18.83,
+      "rs_vs_sector_1m": 19.8,
+      "deliv_pct": 53.39,
       "pct_change_oi": null,
-      "upside_to_target_pct": 10.43,
-      "atr": 19.2265705043,
-      "stop_1_5atr": 333.11,
-      "target_5pct": 380.05,
+      "upside_to_target_pct": 25.88,
+      "atr": 93.4312998341,
+      "stop_1_5atr": 2068.45,
+      "target_5pct": 2319.03,
+      "earnings_within_21d": false,
+      "event_risk_score": 1,
+      "tech_rating": "Buy",
+      "sector": "Technology Services"
+    },
+    {
+      "symbol": "BLSE",
+      "close": 182.98,
+      "score": 13,
+      "perf_1m": 19.5947712418,
+      "rs_vs_nifty_1m": 23.69,
+      "rs_vs_sector_1m": 24.66,
+      "deliv_pct": 40.37,
+      "pct_change_oi": null,
+      "upside_to_target_pct": 8.04,
+      "atr": 8.0639599963,
+      "stop_1_5atr": 170.88,
+      "target_5pct": 192.13,
       "earnings_within_21d": false,
       "event_risk_score": 0,
       "tech_rating": "Buy",
-      "sector": "Producer Manufacturing"
+      "sector": "Technology Services"
     },
     {
-      "symbol": "SPAL",
-      "close": 225.45,
+      "symbol": "ZOTA",
+      "close": 1404.0,
       "score": 13,
-      "perf_1m": 14.6744659207,
-      "rs_vs_nifty_1m": 18.77,
-      "rs_vs_sector_1m": 20.61,
-      "deliv_pct": 46.21,
+      "perf_1m": 7.8341013825,
+      "rs_vs_nifty_1m": 11.93,
+      "rs_vs_sector_1m": 1.41,
+      "deliv_pct": 57.17,
       "pct_change_oi": null,
-      "upside_to_target_pct": 14.84,
-      "atr": 14.4643342916,
-      "stop_1_5atr": 203.75,
-      "target_5pct": 236.72,
-      "earnings_within_21d": false,
-      "event_risk_score": 0,
-      "tech_rating": "Buy",
-      "sector": "Consumer Non-Durables"
-    },
-    {
-      "symbol": "EIHOTEL",
-      "close": 352.05,
-      "score": 13,
-      "perf_1m": 0.4852290567,
-      "rs_vs_nifty_1m": 4.59,
-      "rs_vs_sector_1m": 6.43,
-      "deliv_pct": 47.51,
-      "pct_change_oi": null,
-      "upside_to_target_pct": 11.72,
-      "atr": 12.2076831669,
-      "stop_1_5atr": 333.74,
-      "target_5pct": 369.65,
-      "earnings_within_21d": false,
-      "event_risk_score": 0,
-      "tech_rating": "Buy",
-      "sector": "Consumer Services"
-    },
-    {
-      "symbol": "LANCORHOL",
-      "close": 29.79,
-      "score": 13,
-      "perf_1m": 7.5451263538,
-      "rs_vs_nifty_1m": 11.65,
-      "rs_vs_sector_1m": 14.52,
-      "deliv_pct": 92.63,
-      "pct_change_oi": null,
-      "upside_to_target_pct": 40.15,
-      "atr": 2.2511929673,
-      "stop_1_5atr": 26.41,
-      "target_5pct": 31.28,
-      "earnings_within_21d": false,
-      "event_risk_score": 0,
-      "tech_rating": "Strong buy",
-      "sector": "Finance"
-    },
-    {
-      "symbol": "RUBICON",
-      "close": 2128.6,
-      "score": 13,
-      "perf_1m": 13.7984496124,
-      "rs_vs_nifty_1m": 17.9,
-      "rs_vs_sector_1m": 7.38,
-      "deliv_pct": 38.51,
-      "pct_change_oi": null,
-      "upside_to_target_pct": 5.66,
-      "atr": 102.9288898835,
-      "stop_1_5atr": 1974.21,
-      "target_5pct": 2235.03,
+      "upside_to_target_pct": 19.59,
+      "atr": 45.5914914154,
+      "stop_1_5atr": 1335.61,
+      "target_5pct": 1474.2,
       "earnings_within_21d": false,
       "event_risk_score": 0,
       "tech_rating": "Buy",
@@ -4167,22 +4149,40 @@
       "sector": "Health Services"
     },
     {
-      "symbol": "ZOTA",
-      "close": 1404.0,
+      "symbol": "LANCORHOL",
+      "close": 29.79,
       "score": 13,
-      "perf_1m": 7.8341013825,
-      "rs_vs_nifty_1m": 11.93,
-      "rs_vs_sector_1m": 1.41,
-      "deliv_pct": 57.17,
+      "perf_1m": 7.5451263538,
+      "rs_vs_nifty_1m": 11.65,
+      "rs_vs_sector_1m": 14.52,
+      "deliv_pct": 92.63,
       "pct_change_oi": null,
-      "upside_to_target_pct": 19.59,
-      "atr": 45.5914914154,
-      "stop_1_5atr": 1335.61,
-      "target_5pct": 1474.2,
+      "upside_to_target_pct": 40.15,
+      "atr": 2.2511929673,
+      "stop_1_5atr": 26.41,
+      "target_5pct": 31.28,
+      "earnings_within_21d": false,
+      "event_risk_score": 0,
+      "tech_rating": "Strong buy",
+      "sector": "Finance"
+    },
+    {
+      "symbol": "STARHEALTH",
+      "close": 639.85,
+      "score": 13,
+      "perf_1m": 11.3848028549,
+      "rs_vs_nifty_1m": 15.48,
+      "rs_vs_sector_1m": 15.46,
+      "deliv_pct": 46.01,
+      "pct_change_oi": null,
+      "upside_to_target_pct": 5.82,
+      "atr": 21.1551048467,
+      "stop_1_5atr": 608.12,
+      "target_5pct": 671.84,
       "earnings_within_21d": false,
       "event_risk_score": 0,
       "tech_rating": "Buy",
-      "sector": "Health Technology"
+      "sector": "Finance"
     },
     {
       "symbol": "SAMBHV",
@@ -4203,22 +4203,22 @@
       "sector": "Non-Energy Minerals"
     },
     {
-      "symbol": "AKUMS",
-      "close": 906.9,
+      "symbol": "CORDSCABLE",
+      "close": 294.3,
       "score": 13,
-      "perf_1m": 18.9767136766,
-      "rs_vs_nifty_1m": 23.08,
-      "rs_vs_sector_1m": 12.56,
-      "deliv_pct": 48.81,
+      "perf_1m": 0.1020408163,
+      "rs_vs_nifty_1m": 4.2,
+      "rs_vs_sector_1m": 5.99,
+      "deliv_pct": 43.57,
       "pct_change_oi": null,
-      "upside_to_target_pct": 7.7,
-      "atr": 35.0316264484,
-      "stop_1_5atr": 854.35,
-      "target_5pct": 952.24,
+      "upside_to_target_pct": 38.28,
+      "atr": 14.0373010278,
+      "stop_1_5atr": 273.24,
+      "target_5pct": 309.02,
       "earnings_within_21d": false,
       "event_risk_score": 0,
-      "tech_rating": "Buy",
-      "sector": "Health Technology"
+      "tech_rating": "Strong buy",
+      "sector": "Producer Manufacturing"
     }
   ],
   "urls": {
@@ -4284,15 +4284,14 @@
       }
     ],
     "fallback_used": false,
-    "generated_at_ist": "2027-01-01T01:44:21.719797+05:30",
-    "market_brief": "The Indian market remains in a bearish regime with Nifty down 0.78% and VIX low, indicating limited fear but a downward bias. FII inflows are strong while DII remains supportive, creating a mixed liquidity backdrop. Despite the macro drag, Parkhu flags three high\u2011conviction long ideas in consumer durables, services and minerals, and several bank positions now require active management as targets are hit or earnings loom.",
-    "stance": "selective_aggressive",
+    "generated_at_ist": "2027-01-01T06:10:43.382333+05:30",
+    "market_brief": "The Nifty remains in a bearish trend with a -0.78% move, while the India VIX is low at 13.4, indicating limited volatility. Overall risk is medium and Asian cues are bullish, offering a modest offset. Banking stocks are under earnings pressure, and sector rotation is favoring consumer durables and services. Caution is warranted given the bearish macro backdrop.",
+    "stance": "defensive",
     "focus": [
-      "Bearish macro bias",
-      "Low VIX suggests limited panic",
-      "FII net inflow supports upside picks",
-      "Sector exposure: consumer durables, services, minerals",
-      "Bank earnings and trend decay risk"
+      "Bearish macro outlook",
+      "Banking earnings volatility",
+      "Sector rotation to consumer durables",
+      "Asian market tailwinds"
     ],
     "suggestions": [
       {
@@ -4303,7 +4302,7 @@
         "stop": 8148.96,
         "t1": 9158.58,
         "hold_days": 17,
-        "rationale": "Parkhu score 86, 2R target at 9158.58, sector resilient despite bearish macro",
+        "rationale": "Parkhu score 86, 2R target at 9158.6, consumer durables resilient in a weak market",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4314,7 +4313,7 @@
         "stop": 171.19,
         "t1": 206.11,
         "hold_days": 20,
-        "rationale": "Parkhu score 82.7, 2R target at 206.11, consumer services upside in a weak market",
+        "rationale": "Score 82.7, clear 2R upside to 206.1, consumer services demand remains steady",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4325,7 +4324,7 @@
         "stop": 384.79,
         "t1": 485.17,
         "hold_days": 15,
-        "rationale": "Parkhu score 81.6, 2R target at 485.17, non\u2011energy minerals benefit from commodity tailwinds",
+        "rationale": "Score 81.6, 2R target at 485.2, non\u2011energy minerals benefit from lower input costs",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4336,7 +4335,7 @@
         "stop": 438.62,
         "t1": 499.77,
         "hold_days": 16,
-        "rationale": "T2 reached, trail remainder toward T3 540.53 per KB-05",
+        "rationale": "Price above T2 (520.15); trail remainder toward T3 540.5 as per KB\u201105",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4347,267 +4346,158 @@
         "stop": 1420.52,
         "t1": 1590.85,
         "hold_days": 17,
-        "rationale": "T1 reached, take partial profit and move stop to breakeven 1477.30",
+        "rationale": "Price breached T1 (1590.85); take partial profit and move stop to breakeven 1477.3",
         "levels_source": "parkhu_deterministic"
       },
       {
         "symbol": "AXISBANK",
         "action": "manage_open",
-        "conviction": "medium",
+        "conviction": "low",
         "entry": 1443.0,
         "stop": 1372.89,
         "t1": 1583.23,
         "hold_days": 16,
-        "rationale": "Earnings in 21 days, reduce exposure as per KB-05 guidance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "RBLBANK",
-        "action": "manage_open",
-        "conviction": "medium",
-        "entry": 412.45,
-        "stop": 384.11,
-        "t1": 469.13,
-        "hold_days": 22,
-        "rationale": "ADX 24 signals trend loss, tighten stop",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "MANKIND",
-        "action": "manage_open",
-        "conviction": "medium",
-        "entry": 2805.0,
-        "stop": 2693.06,
-        "t1": 3028.89,
-        "hold_days": 16,
-        "rationale": "Earnings ahead, consider reduction per KB-05",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "KRISHNADEF",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1426.4,
-        "stop": 1312.29,
-        "t1": 1654.62,
-        "hold_days": 11,
-        "rationale": "No immediate trigger, monitor performance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "METROPOLIS",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 614.95,
-        "stop": 575.22,
-        "t1": 694.41,
-        "hold_days": 17,
-        "rationale": "No immediate trigger, monitor performance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "SUDEEPPHRM",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1441.3,
-        "stop": 1326.0,
-        "t1": 1671.91,
-        "hold_days": 13,
-        "rationale": "No immediate trigger, monitor performance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "HONASA",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 554.7,
-        "stop": 518.03,
-        "t1": 628.04,
-        "hold_days": 16,
-        "rationale": "No immediate trigger, monitor performance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "MANAKSTEEL",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 157.26,
-        "stop": 144.68,
-        "t1": 182.42,
-        "hold_days": 11,
-        "rationale": "No immediate trigger, monitor performance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "ACE",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1321.8,
-        "stop": 1244.4,
-        "t1": 1476.61,
-        "hold_days": 16,
-        "rationale": "No immediate trigger, monitor performance",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "PGIL",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1643.8,
-        "stop": 1514.13,
-        "t1": 1903.15,
-        "hold_days": 17,
-        "rationale": "No immediate trigger, monitor performance",
+        "rationale": "Earnings due in 21 days; consider reducing exposure ahead of the print",
         "levels_source": "parkhu_deterministic"
       }
     ],
     "open_book_notes": [
-      "KOTAKBANK: trail to T3 540.53 after T2 breach",
-      "ICICIBANK: partial profit, stop moved to breakeven 1477.30",
-      "AXISBANK: reduce ahead of earnings",
-      "RBLBANK: tighten stop due to ADX trend loss",
-      "MANKIND: consider reduction before earnings"
+      "KOTAKBANK: trail to T3 after breaching T2",
+      "ICICIBANK: partial profit, shift stop to breakeven",
+      "AXISBANK: earnings upcoming, tighten position",
+      "RBLBANK: ADX high, trend thinning \u2013 review exposure",
+      "MANKIND: earnings ahead, reduce or stand aside"
     ],
-    "claude_feed": "Regime: Bearish (Nifty -0.78%, low VIX). Stance: selective_aggressive. Top ideas: EICHERMOT, ORIENTHOT, VSSL (high Parkhu scores, 2R targets). Open book actions: manage KOTAKBANK, ICICIBANK, AXISBANK, RBLBANK, MANKIND per KB-05 signals. Caveats: score coverage only 65%, several KB modules missing, R:R based on flat assumptions, no win\u2011rate history.",
+    "claude_feed": "Regime: Bearish Nifty, low VIX, medium risk, Asian bullish offset. Stance: defensive. Top ideas: EICHERMOT, ORIENTHOT, VSSL (high scores, 2R targets). Open positions needing action: KOTAKBANK (trail to T3), ICICIBANK (partial profit, stop to breakeven), AXISBANK (earnings risk), RBLBANK & MANKIND (trend weakening). Caveats: score coverage only 65%, several KB modules missing, R:R based on constant 0.67, no win\u2011rate history.",
     "stock_reviews": [
       {
         "symbol": "EICHERMOT",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "Eicher Motors exhibits a clear bullish technical setup with ADX above 30, RSI in the mid\u201160s and delivery exceeding 50%, while out\u2011performing both the Nifty and its consumer durables peers. The projected target of 9,158.58 is reachable within the estimated 17\u2011day horizon, aligning with a sub\u2011one\u2011month swing timeframe. Strong demand fundamentals and an upcoming earnings catalyst further support the short\u2011term upside potential.",
+        "thesis": "Eicher Motors displays a strong bullish trend with an ADX of 36.5, RSI at 64, and a delivery percentage above 50%, supporting a short\u2011term upside to the first target within the projected 17\u2011day horizon. The stock\u2019s relative strength versus Nifty and its sector, combined with a favorable technical rating, makes it suitable for a \u22641\u2011month swing trade.",
         "catalysts": [
-          "Q4 earnings release in ~46 days",
-          "Launch of new commercial vehicle models",
-          "Improving consumer durables demand in India",
-          "Favorable pricing power amid inflation"
+          "Upcoming earnings release in ~46 days",
+          "New product launches in consumer durables",
+          "Improving demand in two\u2011wheelers segment"
         ],
         "risks": [
-          "Earnings miss or guidance downgrade",
-          "Macro slowdown affecting vehicle demand",
-          "Rising raw material or fuel costs",
-          "Regulatory or policy shifts impacting automotive sector"
+          "Bearish overall market regime",
+          "Elevated India VIX indicating volatility",
+          "Potential earnings miss or guidance downgrade"
         ],
-        "what_to_watch": "A break below the stop level of 8,148.96 would invalidate the trade, while a significant earnings surprise or a sharp drop in delivery volume could also trigger an early exit.",
+        "what_to_watch": "A break below the stop level (8148.96) or failure to stay above the entry (8485.5) would invalidate the trade; a sharp negative earnings surprise could also trigger an early exit.",
         "entry": 8485.5,
         "stop": 8148.96,
         "t1": 9158.58,
         "hold_days": 17,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2027-01-01T01:44:22.721923+05:30"
+        "generated_at_ist": "2027-01-01T06:10:44.484615+05:30"
       },
       {
         "symbol": "ORIENTHOT",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "Oriental Hotels shows a bullish technical trend with ADX above 30 and RSI near 60, indicating momentum in a bearish market regime. The stock trades near its 52\u2011week high and offers a risk\u2011reward of 2:1 to the target within 20 days, fitting a \u22641\u2011month swing.",
+        "thesis": "Oriental Hotels displays a bullish daily trend with ADX above 30 and RSI near 60, signalling strong short\u2011term momentum. The stock is trading near its 52\u2011week high and the target of 206.11 lies within the 20\u2011day horizon, making it a suitable \u22641\u2011month swing in a generally bearish market where consumer services can still outperform.",
         "catalysts": [
-          "Seasonal travel demand surge in Q1",
-          "Potential rollout of new hotel properties",
-          "Improved occupancy rates post\u2011pandemic"
+          "Quarterly earnings beat",
+          "Higher occupancy rates",
+          "Positive tourism data",
+          "Favourable foreign exchange rates"
         ],
         "risks": [
-          "Continued macro\u2011economic slowdown affecting consumer spending",
-          "Rising input costs for hospitality sector",
-          "Regulatory changes impacting hotel operations"
+          "Persisting macro\u2011bearish pressure",
+          "Rising input costs",
+          "Weak tourism demand",
+          "Regulatory changes in hospitality sector"
         ],
-        "what_to_watch": "A break below the stop at 171.19 or a failure to hold above the entry level would invalidate the setup; a decisive move past the T1 target of 206.11 would confirm the thesis.",
+        "what_to_watch": "A break below the stop level of 171.19 or inability to stay above the entry price would invalidate the setup; a sharp decline in ADX or RSI dropping below 50 would also be warning signs.",
         "entry": 182.83,
         "stop": 171.19,
         "t1": 206.11,
         "hold_days": 20,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2027-01-01T01:44:24.545441+05:30"
+        "generated_at_ist": "2027-01-01T06:10:46.555528+05:30"
       },
       {
         "symbol": "VSSL",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "Vardhman Special Steels Limited is in a bullish technical trend with ADX above 30, RSI around 60 and strong delivery, out\u2011performing both Nifty and its sector while trading just 4% below its 52\u2011week high, making it a tight \u22641\u2011month swing candidate.",
+        "thesis": "Vardhman Special Steels Ltd displays a clear bullish technical setup with a strong ADX above 30, RSI around 60 and a delivery rate exceeding 55%, indicating robust buying interest. It is outperforming both the Nifty and its sector by over 17% and 21% respectively, and the target price of 485.17 is reachable within the estimated 15\u2011day hold, making it a suitable \u22641\u2011month swing trade.",
         "catalysts": [
-          "Q4 earnings release in ~33 days",
-          "Improving steel demand from infrastructure projects",
-          "Favorable raw material price environment",
-          "Potential policy support for metals sector"
+          "Upcoming earnings in ~33 days",
+          "Improving steel demand in domestic market",
+          "Favorable raw material price trends",
+          "Sector tailwinds from infrastructure spending"
         ],
         "risks": [
-          "Overall market remains bearish",
-          "Rising interest rates could pressure valuations",
-          "Steel price volatility",
+          "Overall bearish market regime",
+          "Elevated India VIX indicating volatility",
+          "Potential commodity price swings",
           "Earnings miss or guidance downgrade"
         ],
-        "what_to_watch": "A break below the stop level of 384.79 or failure to reach the target of 485.17 within the 15\u2011day horizon would invalidate the trade; watch ADX weakening below 25 as a warning sign.",
+        "what_to_watch": "A break below the stop level of 384.79 or failure to sustain momentum above the entry would invalidate the trade; a sharp earnings miss would also trigger an exit.",
         "entry": 418.25,
         "stop": 384.79,
         "t1": 485.17,
         "hold_days": 15,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2027-01-01T01:44:26.717499+05:30"
+        "generated_at_ist": "2027-01-01T06:10:48.577894+05:30"
       }
     ]
   },
   "market_news_top10": [
     {
       "rank": 1,
-      "headline": "Ambuja Cements Limited announces effectiveness of Scheme of Amalgamation with Orient Cement Limited",
+      "headline": "Ambuja Cements Limited announces Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
       "symbol": "AMBUJACEM",
       "impact": "high",
-      "why_it_matters": "Creates a larger cement player, reshapes sector dynamics and weightage in construction\u2011related indices; merger news often moves broader market sentiment in a bearish regime.",
+      "why_it_matters": "Creates the largest cement player in India, reshapes the cement sector weight in Nifty, and signals consolidation amid a bearish market, potentially boosting sector sentiment.",
       "source_date": "01-Jan-2027 01:40:04",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-01T01:44:30.005906+05:30"
+      "generated_at_ist": "2027-01-01T06:10:51.894816+05:30"
     },
     {
       "rank": 2,
-      "headline": "Kirloskar Brothers Limited files SEBI LODR intimation (regulatory update)",
-      "symbol": "KIRLOSBROS",
+      "headline": "ACC Limited announces Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
+      "symbol": "ACC",
       "impact": "high",
-      "why_it_matters": "Regulatory disclosure flagged as a major catalyst and risk event; potential compliance or penalty implications can affect industrials sentiment and FII perception.",
-      "source_date": "31-Dec-2026 22:36:54",
+      "why_it_matters": "Confirms the merger completion, affecting ACC shareholders and cement sector exposure; the combined entity will have a higher index weighting, influencing market breadth.",
+      "source_date": "01-Jan-2027 01:49:24",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-01T01:44:30.005937+05:30"
+      "generated_at_ist": "2027-01-01T06:10:51.894850+05:30"
     },
     {
       "rank": 3,
-      "headline": "Kotak Mahindra Bank updates Key Managerial Personnel list",
-      "symbol": "KOTAKBANK",
-      "impact": "medium",
-      "why_it_matters": "Change in senior management may influence governance perception and banking sector risk assessment, relevant in a bearish market with heightened scrutiny on banks.",
-      "source_date": "01-Jan-2027 00:17:14",
+      "headline": "Ambuja Cements Limited announces Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "symbol": "AMBUJACEM",
+      "impact": "high",
+      "why_it_matters": "Further consolidates the cement space, adding Orient's capacity to Ambuja; strengthens the sector\u2019s fundamentals and may lift related index performance.",
+      "source_date": "01-Jan-2027 02:03:23",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-01T01:44:30.005940+05:30"
+      "generated_at_ist": "2027-01-01T06:10:51.894853+05:30"
     },
     {
       "rank": 4,
-      "headline": "Jaipurkurt (Nandani Creation Ltd) announces Trading Window closure",
-      "symbol": "JAIPURKURT",
+      "headline": "Kotak Mahindra Bank updates Key Managerial Personnel list",
+      "symbol": "KOTAKBANK",
       "impact": "medium",
-      "why_it_matters": "Insider\u2011trading restrictions can curb short\u2011term liquidity for the stock and signal heightened compliance focus, affecting sentiment in small\u2011cap space.",
-      "source_date": "31-Dec-2026 23:09:38",
+      "why_it_matters": "Highlights governance changes at a major private bank; could affect investor confidence in banking sector during a bearish regime.",
+      "source_date": "01-Jan-2027 00:17:14",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-01T01:44:30.005943+05:30"
+      "generated_at_ist": "2027-01-01T06:10:51.894855+05:30"
     },
     {
       "rank": 5,
-      "headline": "Yes Bank Limited reports Credit Rating update",
-      "symbol": "YESBANK",
-      "impact": "low",
-      "why_it_matters": "Credit rating changes affect borrowing costs for the bank; however, no major catalyst flagged, so limited immediate market impact.",
-      "source_date": "31-Dec-2026 22:43:23",
+      "headline": "Nandani Creation Limited announces Trading Window closure",
+      "symbol": "JAIPURKURT",
+      "impact": "medium",
+      "why_it_matters": "Signals heightened regulatory scrutiny and insider trading risk for the company; may cause short\u2011term price volatility in a risk\u2011averse market.",
+      "source_date": "31-Dec-2026 23:09:38",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-01T01:44:30.005946+05:30"
-    },
-    {
-      "rank": 6,
-      "headline": "Newgen Software Technologies receives purchase order for loan origination solution",
-      "symbol": "NEWGEN",
-      "impact": "low",
-      "why_it_matters": "New contract boosts revenue outlook for a niche software provider but is unlikely to move broader indices or sector sentiment.",
-      "source_date": "31-Dec-2026 22:51:58",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-01T01:44:30.005949+05:30"
+      "generated_at_ist": "2027-01-01T06:10:51.894858+05:30"
     }
   ]
 }

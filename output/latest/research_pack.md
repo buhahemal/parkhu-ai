@@ -1,7 +1,7 @@
 # Parkhu research pack — 2027-01-01
 
 - **session_date:** 2026-07-24 (trading day: True)
-- **generated_at_ist:** 2027-01-01T01:44:19.271359+05:30
+- **generated_at_ist:** 2027-01-01T06:10:40.892215+05:30
 - **kb:** KB v1.0 (2026-06-21) | capital: 100000.0
 
 ## Regime
@@ -103,18 +103,18 @@
 - TIJARIA: score=14 rs_nifty=19.61 deliv=42.08
 - MROTEK: score=14 rs_nifty=9.29 deliv=79.86
 - CORONA: score=14 rs_nifty=19.93 deliv=55.64
-- AMAGI: score=13 rs_nifty=5.89 deliv=62.02
-- INDOCO: score=13 rs_nifty=17.42 deliv=43.84
 - MACPOWER: score=13 rs_nifty=11.38 deliv=41.55
-- GREAVESCOT: score=13 rs_nifty=12.14 deliv=44.15
-- SPAL: score=13 rs_nifty=18.77 deliv=46.21
-- EIHOTEL: score=13 rs_nifty=4.59 deliv=47.51
-- LANCORHOL: score=13 rs_nifty=11.65 deliv=92.63
-- RUBICON: score=13 rs_nifty=17.9 deliv=38.51
-- ASTERDM: score=13 rs_nifty=18.11 deliv=56.9
+- EICHERMOT: score=13 rs_nifty=10.03 deliv=51.42
+- INDOCO: score=13 rs_nifty=17.42 deliv=43.84
+- KRISHNADEF: score=13 rs_nifty=12.59 deliv=38.29
+- SASKEN: score=13 rs_nifty=18.83 deliv=53.39
+- BLSE: score=13 rs_nifty=23.69 deliv=40.37
 - ZOTA: score=13 rs_nifty=11.93 deliv=57.17
+- ASTERDM: score=13 rs_nifty=18.11 deliv=56.9
+- LANCORHOL: score=13 rs_nifty=11.65 deliv=92.63
+- STARHEALTH: score=13 rs_nifty=15.48 deliv=46.01
 - SAMBHV: score=13 rs_nifty=6.64 deliv=44.85
-- AKUMS: score=13 rs_nifty=23.08 deliv=48.81
+- CORDSCABLE: score=13 rs_nifty=4.2 deliv=43.57
 
 ## World markets (India cues)
 
@@ -127,77 +127,67 @@
 - ASX 200: -0.90% (bear)
 
 ### Europe
-- FTSE 100: +0.11% (neutral)
+- FTSE 100: +0.03% (neutral)
 - DAX: +0.35% (bull)
 - Euro Stoxx 50: -0.17% (bear)
 
 ### US
-- S&P 500: -1.02% (bear)
-- Nasdaq: -1.08% (bear)
-- Dow: -1.00% (bear)
-- US VIX: +7.91% (bear)
+- S&P 500: -0.90% (bear)
+- Nasdaq: -0.96% (bear)
+- Dow: -0.88% (bear)
+- US VIX: +5.17% (bear)
 
 ### Macro
-- USDINR: +0.01% (neutral)
-- Crude WTI: +6.05% (bull)
-- Brent: +3.70% (bull)
+- USDINR: +0.12% (neutral)
+- Crude WTI: +5.61% (bull)
+- Brent: +3.71% (bull)
 - DXY: +0.42% (bear)
 - US 10Y: +2.85% (bear)
-- India ETF: -0.05% (neutral)
-- EM ETF: -0.04% (neutral)
+- India ETF: -0.08% (neutral)
+- EM ETF: +0.09% (neutral)
 
 
 ## Groq desk note
 
 - **model:** openai/gpt-oss-120b
-- **stance:** selective_aggressive
+- **stance:** defensive
 
-The Indian market remains in a bearish regime with Nifty down 0.78% and VIX low, indicating limited fear but a downward bias. FII inflows are strong while DII remains supportive, creating a mixed liquidity backdrop. Despite the macro drag, Parkhu flags three high‑conviction long ideas in consumer durables, services and minerals, and several bank positions now require active management as targets are hit or earnings loom.
+The Nifty remains in a bearish trend with a -0.78% move, while the India VIX is low at 13.4, indicating limited volatility. Overall risk is medium and Asian cues are bullish, offering a modest offset. Banking stocks are under earnings pressure, and sector rotation is favoring consumer durables and services. Caution is warranted given the bearish macro backdrop.
 
-- **EICHERMOT** [consider_entry/high] entry=8485.5 stop=8148.96 t1=9158.58 hold=17d — Parkhu score 86, 2R target at 9158.58, sector resilient despite bearish macro
-- **ORIENTHOT** [consider_entry/high] entry=182.83 stop=171.19 t1=206.11 hold=20d — Parkhu score 82.7, 2R target at 206.11, consumer services upside in a weak market
-- **VSSL** [consider_entry/high] entry=418.25 stop=384.79 t1=485.17 hold=15d — Parkhu score 81.6, 2R target at 485.17, non‑energy minerals benefit from commodity tailwinds
-- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — T2 reached, trail remainder toward T3 540.53 per KB-05
-- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — T1 reached, take partial profit and move stop to breakeven 1477.30
-- **AXISBANK** [manage_open/medium] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings in 21 days, reduce exposure as per KB-05 guidance
-- **RBLBANK** [manage_open/medium] entry=412.45 stop=384.11 t1=469.13 hold=22d — ADX 24 signals trend loss, tighten stop
-- **MANKIND** [manage_open/medium] entry=2805.0 stop=2693.06 t1=3028.89 hold=16d — Earnings ahead, consider reduction per KB-05
-- **KRISHNADEF** [watch/low] entry=1426.4 stop=1312.29 t1=1654.62 hold=11d — No immediate trigger, monitor performance
-- **METROPOLIS** [watch/low] entry=614.95 stop=575.22 t1=694.41 hold=17d — No immediate trigger, monitor performance
-- **SUDEEPPHRM** [watch/low] entry=1441.3 stop=1326.0 t1=1671.91 hold=13d — No immediate trigger, monitor performance
-- **HONASA** [watch/low] entry=554.7 stop=518.03 t1=628.04 hold=16d — No immediate trigger, monitor performance
-- **MANAKSTEEL** [watch/low] entry=157.26 stop=144.68 t1=182.42 hold=11d — No immediate trigger, monitor performance
-- **ACE** [watch/low] entry=1321.8 stop=1244.4 t1=1476.61 hold=16d — No immediate trigger, monitor performance
-- **PGIL** [watch/low] entry=1643.8 stop=1514.13 t1=1903.15 hold=17d — No immediate trigger, monitor performance
+- **EICHERMOT** [consider_entry/high] entry=8485.5 stop=8148.96 t1=9158.58 hold=17d — Parkhu score 86, 2R target at 9158.6, consumer durables resilient in a weak market
+- **ORIENTHOT** [consider_entry/high] entry=182.83 stop=171.19 t1=206.11 hold=20d — Score 82.7, clear 2R upside to 206.1, consumer services demand remains steady
+- **VSSL** [consider_entry/high] entry=418.25 stop=384.79 t1=485.17 hold=15d — Score 81.6, 2R target at 485.2, non‑energy minerals benefit from lower input costs
+- **KOTAKBANK** [manage_open/medium] entry=459.0 stop=438.62 t1=499.77 hold=16d — Price above T2 (520.15); trail remainder toward T3 540.5 as per KB‑05
+- **ICICIBANK** [manage_open/medium] entry=1477.3 stop=1420.52 t1=1590.85 hold=17d — Price breached T1 (1590.85); take partial profit and move stop to breakeven 1477.3
+- **AXISBANK** [manage_open/low] entry=1443.0 stop=1372.89 t1=1583.23 hold=16d — Earnings due in 21 days; consider reducing exposure ahead of the print
 
 ### AI stock reviews
 
-- **EICHERMOT** [high] Eicher Motors exhibits a clear bullish technical setup with ADX above 30, RSI in the mid‑60s and delivery exceeding 50%, while out‑performing both the Nifty and its consumer durables peers. The projected target of 9,158.58 is reachable within the estimated 17‑day horizon, aligning with a sub‑one‑month swing timeframe. Strong demand fundamentals and an upcoming earnings catalyst further support the short‑term upside potential.
-  - catalysts: Q4 earnings release in ~46 days, Launch of new commercial vehicle models, Improving consumer durables demand in India, Favorable pricing power amid inflation
-  - risks: Earnings miss or guidance downgrade, Macro slowdown affecting vehicle demand, Rising raw material or fuel costs, Regulatory or policy shifts impacting automotive sector
-  - watch: A break below the stop level of 8,148.96 would invalidate the trade, while a significant earnings surprise or a sharp drop in delivery volume could also trigger an early exit.
-- **ORIENTHOT** [high] Oriental Hotels shows a bullish technical trend with ADX above 30 and RSI near 60, indicating momentum in a bearish market regime. The stock trades near its 52‑week high and offers a risk‑reward of 2:1 to the target within 20 days, fitting a ≤1‑month swing.
-  - catalysts: Seasonal travel demand surge in Q1, Potential rollout of new hotel properties, Improved occupancy rates post‑pandemic
-  - risks: Continued macro‑economic slowdown affecting consumer spending, Rising input costs for hospitality sector, Regulatory changes impacting hotel operations
-  - watch: A break below the stop at 171.19 or a failure to hold above the entry level would invalidate the setup; a decisive move past the T1 target of 206.11 would confirm the thesis.
-- **VSSL** [high] Vardhman Special Steels Limited is in a bullish technical trend with ADX above 30, RSI around 60 and strong delivery, out‑performing both Nifty and its sector while trading just 4% below its 52‑week high, making it a tight ≤1‑month swing candidate.
-  - catalysts: Q4 earnings release in ~33 days, Improving steel demand from infrastructure projects, Favorable raw material price environment, Potential policy support for metals sector
-  - risks: Overall market remains bearish, Rising interest rates could pressure valuations, Steel price volatility, Earnings miss or guidance downgrade
-  - watch: A break below the stop level of 384.79 or failure to reach the target of 485.17 within the 15‑day horizon would invalidate the trade; watch ADX weakening below 25 as a warning sign.
+- **EICHERMOT** [high] Eicher Motors displays a strong bullish trend with an ADX of 36.5, RSI at 64, and a delivery percentage above 50%, supporting a short‑term upside to the first target within the projected 17‑day horizon. The stock’s relative strength versus Nifty and its sector, combined with a favorable technical rating, makes it suitable for a ≤1‑month swing trade.
+  - catalysts: Upcoming earnings release in ~46 days, New product launches in consumer durables, Improving demand in two‑wheelers segment
+  - risks: Bearish overall market regime, Elevated India VIX indicating volatility, Potential earnings miss or guidance downgrade
+  - watch: A break below the stop level (8148.96) or failure to stay above the entry (8485.5) would invalidate the trade; a sharp negative earnings surprise could also trigger an early exit.
+- **ORIENTHOT** [high] Oriental Hotels displays a bullish daily trend with ADX above 30 and RSI near 60, signalling strong short‑term momentum. The stock is trading near its 52‑week high and the target of 206.11 lies within the 20‑day horizon, making it a suitable ≤1‑month swing in a generally bearish market where consumer services can still outperform.
+  - catalysts: Quarterly earnings beat, Higher occupancy rates, Positive tourism data, Favourable foreign exchange rates
+  - risks: Persisting macro‑bearish pressure, Rising input costs, Weak tourism demand, Regulatory changes in hospitality sector
+  - watch: A break below the stop level of 171.19 or inability to stay above the entry price would invalidate the setup; a sharp decline in ADX or RSI dropping below 50 would also be warning signs.
+- **VSSL** [high] Vardhman Special Steels Ltd displays a clear bullish technical setup with a strong ADX above 30, RSI around 60 and a delivery rate exceeding 55%, indicating robust buying interest. It is outperforming both the Nifty and its sector by over 17% and 21% respectively, and the target price of 485.17 is reachable within the estimated 15‑day hold, making it a suitable ≤1‑month swing trade.
+  - catalysts: Upcoming earnings in ~33 days, Improving steel demand in domestic market, Favorable raw material price trends, Sector tailwinds from infrastructure spending
+  - risks: Overall bearish market regime, Elevated India VIX indicating volatility, Potential commodity price swings, Earnings miss or guidance downgrade
+  - watch: A break below the stop level of 384.79 or failure to sustain momentum above the entry would invalidate the trade; a sharp earnings miss would also trigger an exit.
 
 ### Claude feed
 
-Regime: Bearish (Nifty -0.78%, low VIX). Stance: selective_aggressive. Top ideas: EICHERMOT, ORIENTHOT, VSSL (high Parkhu scores, 2R targets). Open book actions: manage KOTAKBANK, ICICIBANK, AXISBANK, RBLBANK, MANKIND per KB-05 signals. Caveats: score coverage only 65%, several KB modules missing, R:R based on flat assumptions, no win‑rate history.
+Regime: Bearish Nifty, low VIX, medium risk, Asian bullish offset. Stance: defensive. Top ideas: EICHERMOT, ORIENTHOT, VSSL (high scores, 2R targets). Open positions needing action: KOTAKBANK (trail to T3), ICICIBANK (partial profit, stop to breakeven), AXISBANK (earnings risk), RBLBANK & MANKIND (trend weakening). Caveats: score coverage only 65%, several KB modules missing, R:R based on constant 0.67, no win‑rate history.
 
 
 ## Market news (AI top impact)
 
-1. **[high]** Ambuja Cements Limited announces effectiveness of Scheme of Amalgamation with Orient Cement Limited (AMBUJACEM) — Creates a larger cement player, reshapes sector dynamics and weightage in construction‑related indices; merger news often moves broader market sentiment in a bearish regime.
-2. **[high]** Kirloskar Brothers Limited files SEBI LODR intimation (regulatory update) (KIRLOSBROS) — Regulatory disclosure flagged as a major catalyst and risk event; potential compliance or penalty implications can affect industrials sentiment and FII perception.
-3. **[medium]** Kotak Mahindra Bank updates Key Managerial Personnel list (KOTAKBANK) — Change in senior management may influence governance perception and banking sector risk assessment, relevant in a bearish market with heightened scrutiny on banks.
-4. **[medium]** Jaipurkurt (Nandani Creation Ltd) announces Trading Window closure (JAIPURKURT) — Insider‑trading restrictions can curb short‑term liquidity for the stock and signal heightened compliance focus, affecting sentiment in small‑cap space.
-5. **[low]** Yes Bank Limited reports Credit Rating update (YESBANK) — Credit rating changes affect borrowing costs for the bank; however, no major catalyst flagged, so limited immediate market impact.
-6. **[low]** Newgen Software Technologies receives purchase order for loan origination solution (NEWGEN) — New contract boosts revenue outlook for a niche software provider but is unlikely to move broader indices or sector sentiment.
+1. **[high]** Ambuja Cements Limited announces Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited (AMBUJACEM) — Creates the largest cement player in India, reshapes the cement sector weight in Nifty, and signals consolidation amid a bearish market, potentially boosting sector sentiment.
+2. **[high]** ACC Limited announces Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited (ACC) — Confirms the merger completion, affecting ACC shareholders and cement sector exposure; the combined entity will have a higher index weighting, influencing market breadth.
+3. **[high]** Ambuja Cements Limited announces Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited (AMBUJACEM) — Further consolidates the cement space, adding Orient's capacity to Ambuja; strengthens the sector’s fundamentals and may lift related index performance.
+4. **[medium]** Kotak Mahindra Bank updates Key Managerial Personnel list (KOTAKBANK) — Highlights governance changes at a major private bank; could affect investor confidence in banking sector during a bearish regime.
+5. **[medium]** Nandani Creation Limited announces Trading Window closure (JAIPURKURT) — Signals heightened regulatory scrutiny and insider trading risk for the company; may cause short‑term price volatility in a risk‑averse market.
 
 ## Deep-dive URLs (after push)
 
