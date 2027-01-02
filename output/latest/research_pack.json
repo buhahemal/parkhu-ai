@@ -5,7 +5,7 @@
   "is_trading_day": false,
   "run_mode": "post_close",
   "source_brief_date": "2027-01-02",
-  "generated_at_ist": "2027-01-02T01:55:21.435598+05:30",
+  "generated_at_ist": "2027-01-02T06:10:09.052755+05:30",
   "data_quality": {
     "critical_ok": true,
     "reasons": [],
@@ -42,8 +42,8 @@
     "dii_net": -1215.61,
     "crude": 80.87,
     "crude_pct_change": 5.91,
-    "usdinr": 93.56,
-    "usdinr_pct_change": -0.13,
+    "usdinr": 93.68,
+    "usdinr_pct_change": 0.12,
     "us_sp500_pct": -0.9,
     "us_dow_pct": -0.88,
     "us_vix": 17.69,
@@ -55,7 +55,7 @@
     "europe_cue": "Mixed",
     "global_risk": "Risk-Off",
     "overall_risk": "Low",
-    "generated_at_ist": "2027-01-02T01:55:05.848988+05:30"
+    "generated_at_ist": "2027-01-02T06:09:53.241442+05:30"
   },
   "world_markets": [
     {
@@ -183,10 +183,10 @@
         {
           "label": "USDINR",
           "metric": "USDINR",
-          "value": 93.56,
-          "pct_change": -0.13,
+          "value": 93.68,
+          "pct_change": 0.12,
           "tone": "neutral",
-          "session_date": "2027-01-01"
+          "session_date": "2026-12-31"
         },
         {
           "label": "Crude WTI",
@@ -3089,7 +3089,7 @@
         "gap_flag": false,
         "hit_t1": false,
         "hit_t2": false,
-        "reconfirmed_count": 1,
+        "reconfirmed_count": 2,
         "notes": null
       }
     ],
@@ -4075,15 +4075,15 @@
       }
     ],
     "fallback_used": false,
-    "generated_at_ist": "2027-01-02T01:55:24.657142+05:30",
-    "market_brief": "The market remains bullish with Nifty up 0.92% and VIX at a low 13.37, indicating subdued volatility. FII and DII flows are net negative but overall risk is still low. Macro cues from Asia and Europe are mixed, keeping the focus on domestic momentum.",
+    "generated_at_ist": "2027-01-02T06:10:11.689164+05:30",
+    "market_brief": "The Indian market remains in a bullish regime with Nifty up 0.9% and VIX at a low 13.4, indicating low overall risk. FII and DII flows are net negative but the bullish trend persists. Sectoral bottlenecks are narrowing, especially on delivery and volume filters. Trading day is off, so positioning can be refined ahead of the next session.",
     "stance": "selective_aggressive",
     "focus": [
-      "Bullish Nifty momentum",
-      "Low volatility environment",
-      "Banking sector partial exits",
-      "Earnings risk in mid\u2011caps",
-      "Consumer durables upside"
+      "Bullish Nifty trend",
+      "Low volatility",
+      "Bank earnings cycle",
+      "Consumer durables upside",
+      "ADX weakening on select banks"
     ],
     "suggestions": [
       {
@@ -4094,18 +4094,7 @@
         "stop": 109.41,
         "t1": 137.95,
         "hold_days": 10,
-        "rationale": "Parkhu score 88.2, 2R target in a bullish regime; entry at 118.92 offers attractive upside.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "KOTAKBANK",
-        "action": "manage_open",
-        "conviction": "high",
-        "entry": 459.0,
-        "stop": 438.62,
-        "t1": 499.77,
-        "hold_days": 16,
-        "rationale": "Price 519.10 > T1 499.77; partial exit recommended and stop moved to breakeven 459.",
+        "rationale": "Buy band with Parkhu score 88.2; entry 118.92, stop 109.41, target 137.95 gives 2R; consumer durables sector in bullish tailwinds.",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4116,7 +4105,18 @@
         "stop": 1420.52,
         "t1": 1590.85,
         "hold_days": 17,
-        "rationale": "Price 1627.4 > T1 1590.85; trail remaining position and set stop at breakeven 1477.3.",
+        "rationale": "Price 1627.4 above T1 1590.85; partial profit take and move stop to breakeven 1477.3 as per needs_action.",
+        "levels_source": "parkhu_deterministic"
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "action": "manage_open",
+        "conviction": "high",
+        "entry": 459.0,
+        "stop": 438.62,
+        "t1": 499.77,
+        "hold_days": 16,
+        "rationale": "Price 519.1 above T1 499.77; partial profit take and tighten stop to entry 459.0 per guidance.",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4127,7 +4127,7 @@
         "stop": 1372.89,
         "t1": 1583.23,
         "hold_days": 16,
-        "rationale": "Earnings due in 21 days; KB\u201105 advises reduction or standby rather than holding through the print.",
+        "rationale": "Earnings due within 21 days; KB-05 recommends reducing or standing aside rather than holding through the print.",
         "levels_source": "parkhu_deterministic"
       },
       {
@@ -4138,235 +4138,108 @@
         "stop": 2693.06,
         "t1": 3028.89,
         "hold_days": 16,
-        "rationale": "Earnings upcoming; risk of volatility suggests scaling down or standing aside.",
+        "rationale": "Earnings upcoming; KB-05 suggests scaling down exposure.",
         "levels_source": "parkhu_deterministic"
       },
       {
         "symbol": "RBLBANK",
-        "action": "stand_aside",
+        "action": "manage_open",
         "conviction": "medium",
         "entry": 412.45,
         "stop": 384.11,
         "t1": 469.13,
         "hold_days": 22,
-        "rationale": "ADX indicates trend loss; thesis thinning, recommend tightening or exiting.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "KRISHNADEF",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1426.4,
-        "stop": 1312.29,
-        "t1": 1654.62,
-        "hold_days": 11,
-        "rationale": "Near\u2011entry price with modest MFE; monitor for further upside.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "METROPOLIS",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 614.95,
-        "stop": 575.22,
-        "t1": 694.41,
-        "hold_days": 17,
-        "rationale": "Above entry with 10.6% MFE; hold but no active trade.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "SUDEEPPHRM",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1441.3,
-        "stop": 1326.0,
-        "t1": 1671.91,
-        "hold_days": 13,
-        "rationale": "Strong MFE but still early; watch for continuation.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "HONASA",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 554.7,
-        "stop": 518.03,
-        "t1": 628.04,
-        "hold_days": 16,
-        "rationale": "Positive price action; maintain observation.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "ACE",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1321.8,
-        "stop": 1244.4,
-        "t1": 1476.61,
-        "hold_days": 16,
-        "rationale": "Slight upside above entry; keep under watch.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "PGIL",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 1643.8,
-        "stop": 1514.13,
-        "t1": 1903.15,
-        "hold_days": 17,
-        "rationale": "MFE above 10%; monitor for further gains.",
-        "levels_source": "parkhu_deterministic"
-      },
-      {
-        "symbol": "NYKAA",
-        "action": "watch",
-        "conviction": "low",
-        "entry": 385.0,
-        "stop": 365.19,
-        "t1": 424.62,
-        "hold_days": 16,
-        "rationale": "Marginal move above entry; watch for trend confirmation.",
+        "rationale": "ADX 23 signals trend loss; tighten stop and review position per needs_action.",
         "levels_source": "parkhu_deterministic"
       }
     ],
     "open_book_notes": [
-      "ICICIBANK \u2013 partial exit, move stop to breakeven 1477.3",
-      "KOTAKBANK \u2013 partial exit, move stop to breakeven 459",
-      "AXISBANK \u2013 earnings ahead, consider reducing exposure",
-      "MANKIND \u2013 earnings ahead, consider reducing exposure",
-      "RBLBANK \u2013 trend weakening, tighten stop or exit"
+      "ICICIBANK \u2013 partial profit, move stop to breakeven",
+      "KOTAKBANK \u2013 partial profit, move stop to entry",
+      "AXISBANK \u2013 earnings ahead, consider reducing",
+      "MANKIND \u2013 earnings ahead, consider reducing",
+      "RBLBANK \u2013 ADX high, tighten stop"
     ],
-    "claude_feed": "Regime: Bullish Nifty, low VIX, overall risk low. Stance: selective_aggressive. Top ideas: BANARBEADS entry, manage open positions in KOTAKBANK and ICICIBANK (partial exits, stop to breakeven). Caveats: score coverage 65%, missing governance data, R:R floor applied without historic resistance, no win\u2011rate history.",
+    "claude_feed": "Regime: Bullish, Low volatility. Stance: selective_aggressive. Top idea: BANARBEADS (high conviction). Open book actions: ICICIBANK & KOTAKBANK partial profit, AXISBANK & MANKIND earnings watch, RBLBANK tighten. Caveats: score coverage 65%, missing governance data, R:R based on constant, no win\u2011rate history.",
     "stock_reviews": [
       {
         "symbol": "BANARBEADS",
         "status": "ok",
         "model": "openai/gpt-oss-120b",
         "conviction": "high",
-        "thesis": "Banaras Beads Ltd is in a strong bullish trend with an ADX of 39 and a 1\u2011month return of 16.8%, supporting a short\u2011term upside to the target of 137.95 within roughly ten trading days. The high delivery percentage (88.6%) and strong relative strength versus the Nifty and sector suggest momentum can sustain a \u22641\u2011month swing from the entry at 118.92.",
+        "thesis": "Banaras Beads Ltd shows strong bullish momentum with an ADX of 39 and RSI at 68, out\u2011performing both the Nifty and its Consumer Durables peers by ~16% over the past month. The stock is trading near its 52\u2011week high with high delivery (88.6%) and a clear buy band, making a \u22641\u2011month swing to the target of 137.95 realistic.",
         "catalysts": [
-          "Q4 earnings beat",
-          "Launch of new bead product line",
-          "Improving consumer durables demand",
-          "Favourable macro sentiment in bullish regime"
+          "Q4 earnings release",
+          "Festival season demand surge",
+          "Positive consumer durables sentiment",
+          "Potential new product launch"
         ],
         "risks": [
           "Earnings miss or guidance downgrade",
-          "Regulatory changes affecting consumer durables",
-          "Broader market pullback despite low VIX",
-          "Rapid price correction from overbought RSI"
+          "Macro slowdown or rising VIX",
+          "Sector rotation to defensive stocks",
+          "Technical reversal if price falls below stop"
         ],
-        "what_to_watch": "A break below the stop level of 109.41 or a failure to break above the entry price on strong volume would invalidate the trade; watch the upcoming earnings release for catalyst confirmation.",
+        "what_to_watch": "A break below the stop at 109.41 or a sharp RSI drop below 60 would invalidate the trade; a sustained ADX decline below 30 could also signal weakening momentum.",
         "entry": 118.92,
         "stop": 109.41,
         "t1": 137.95,
         "hold_days": 10,
         "levels_source": "parkhu_deterministic",
-        "generated_at_ist": "2027-01-02T01:55:25.649631+05:30"
+        "generated_at_ist": "2027-01-02T06:10:12.728104+05:30"
       }
     ]
   },
   "market_news_top10": [
     {
       "rank": 1,
-      "headline": "Completion of acquisition of additional 26% equity stake in Couch Commerce Private Limited",
-      "symbol": "HONASA",
+      "headline": "Disclosure of material issue \u2013 Outcome of QIP Committee regarding closure of the Issue, Issue Price etc.",
+      "symbol": "PCJEWELLER",
       "impact": "high",
-      "why_it_matters": "Expands Honasa's footprint in the e\u2011commerce and digital retail space, potentially boosting revenue and margins; signals consolidation in the consumer tech sector, which can lift related indices.",
-      "source_date": "01-Jan-2027 21:20:49",
+      "why_it_matters": "The QIP raises fresh equity capital, potentially diluting existing shareholders and signalling funding needs for the jewellery group. Such a capital raise can affect valuation metrics across the jewellery sector and influence broader market sentiment on equity issuances.",
+      "source_date": "01-Jan-2027 20:46:33",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858086+05:30"
+      "generated_at_ist": "2027-01-02T06:10:15.795761+05:30"
     },
     {
       "rank": 2,
-      "headline": "Disclosure of material issue \u2013 Outcome of the meeting of QIP Committee regarding closure of the Issue, Issue Price etc.",
-      "symbol": "PCJEWELLER",
-      "impact": "high",
-      "why_it_matters": "A qualified institutional placement (QIP) of a large equity block raises fresh capital for PC Jeweller, but also creates dilution; such capital\u2011raising moves are closely watched by investors and can affect sentiment in the jewellery and consumer discretionary space.",
-      "source_date": "01-Jan-2027 20:46:33",
+      "headline": "Completion of acquisition of additional 26% equity stake in Couch Commerce Private Limited",
+      "symbol": "HONASA",
+      "impact": "medium",
+      "why_it_matters": "The deal expands Honasa\u2019s footprint in the e\u2011commerce ecosystem, boosting its digital capabilities and revenue outlook. A sizable acquisition in a fast\u2011growing online retail space can lift the consumer\u2011tech sector and add bullish bias to risk\u2011on sentiment.",
+      "source_date": "01-Jan-2027 21:20:49",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858115+05:30"
+      "generated_at_ist": "2027-01-02T06:10:15.795790+05:30"
     },
     {
       "rank": 3,
-      "headline": "Change in Management \u2013 Appointment of Chief Operating Officer",
-      "symbol": "JKIPL",
-      "impact": "high",
-      "why_it_matters": "Leadership change at Jinkushal Industries may drive operational improvements in the manufacturing sector; COO appointments often precede strategic shifts that can influence sector performance and investor confidence.",
-      "source_date": "01-Jan-2027 22:17:01",
+      "headline": "Notice of Extraordinary General Meeting (EGM) of Yes Bank Limited",
+      "symbol": "YESBANK",
+      "impact": "medium",
+      "why_it_matters": "EGMs often address capital restructuring, governance or strategic decisions for a major lender. Any resolution affecting capital adequacy or asset quality can sway banking sector sentiment and impact risk\u2011off dynamics.",
+      "source_date": "01-Jan-2027 21:51:05",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858120+05:30"
+      "generated_at_ist": "2027-01-02T06:10:15.795795+05:30"
     },
     {
       "rank": 4,
-      "headline": "Shareholders meeting \u2013 Notice of Extraordinary General Meeting (EGM) of Yes Bank Limited",
-      "symbol": "YESBANK",
+      "headline": "Appointment of Chief Operating Officer at Jinkushal Industries Limited",
+      "symbol": "JKIPL",
       "impact": "medium",
-      "why_it_matters": "EGMs can lead to significant corporate actions (e.g., capital restructuring, asset sales) in a major private\u2011sector bank; any adverse outcome could weigh on banking indices and risk sentiment.",
-      "source_date": "01-Jan-2027 21:51:05",
+      "why_it_matters": "A senior management change in a diversified industrial player can influence operational execution and future growth plans, affecting the broader industrial and manufacturing segment\u2019s outlook.",
+      "source_date": "01-Jan-2027 22:17:01",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858123+05:30"
+      "generated_at_ist": "2027-01-02T06:10:15.795798+05:30"
     },
     {
       "rank": 5,
-      "headline": "Disclosure of material issue \u2013 Allotment of 36,73,46,936 equity shares & consequential changes in paid\u2011up equity share capital",
+      "headline": "Disclosure of material issue \u2013 Allotment of 36,73,46,936 equity shares and consequent increase in paid\u2011up capital",
       "symbol": "PCJEWELLER",
-      "impact": "medium",
-      "why_it_matters": "Further equity allotment increases share count and capital base; while it strengthens balance sheet, the dilution effect may pressure the stock and affect the broader jewellery sector.",
+      "impact": "low",
+      "why_it_matters": "Further equity allotment adds to share dilution and capital structure changes for PC Jeweller, but the impact is limited to the company and its immediate sector rather than the wider market.",
       "source_date": "01-Jan-2027 22:46:42",
       "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858126+05:30"
-    },
-    {
-      "rank": 6,
-      "headline": "Press Release \u2013 Shankara Buildpro reports Q3FY27 volumes of 2.76 lakh tonnes, up 6% YoY; 9MFY27 volumes grow 14% YoY to 8.29 lakh tonnes",
-      "symbol": "BUILDPRO",
-      "impact": "low",
-      "why_it_matters": "Shows solid demand growth in construction materials, a positive sign for the infrastructure and cement sectors, but the impact is limited to a niche player.",
-      "source_date": "01-Jan-2027 20:03:47",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858128+05:30"
-    },
-    {
-      "rank": 7,
-      "headline": "Action(s) initiated or orders passed",
-      "symbol": "SBIN",
-      "impact": "low",
-      "why_it_matters": "Regulatory or compliance actions against State Bank of India can affect its stock and banking sentiment, though details are not disclosed, limiting market impact.",
-      "source_date": "01-Jan-2027 20:37:22",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858131+05:30"
-    },
-    {
-      "rank": 8,
-      "headline": "Allotment of Securities \u2013 ESOP/ESPS allotment of 155,220 securities",
-      "symbol": "IIFLCAPS",
-      "impact": "low",
-      "why_it_matters": "Employee stock option allotments are routine and have minimal effect on market sentiment or sector performance.",
-      "source_date": "01-Jan-2027 19:35:54",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858134+05:30"
-    },
-    {
-      "rank": 9,
-      "headline": "Updates \u2013 Change in the place of maintenance of books of accounts, other relevant books & papers and financial statements",
-      "symbol": "HINDOILEXP",
-      "impact": "low",
-      "why_it_matters": "Administrative update with negligible impact on the oil exploration sector or broader market indices.",
-      "source_date": "01-Jan-2027 20:04:55",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858136+05:30"
-    },
-    {
-      "rank": 10,
-      "headline": "Resignation of Director/KMP/SMP",
-      "symbol": "INDIGOPNTS",
-      "impact": "low",
-      "why_it_matters": "Director resignation is a routine corporate event with limited immediate effect on Indigo Paints' operations or sector sentiment.",
-      "source_date": "01-Jan-2027 20:46:49",
-      "model": "openai/gpt-oss-120b",
-      "generated_at_ist": "2027-01-02T01:55:29.858139+05:30"
+      "generated_at_ist": "2027-01-02T06:10:15.795800+05:30"
     }
   ]
 }

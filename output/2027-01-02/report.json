@@ -5,8 +5,8 @@
   "is_trading_day": false,
   "run_mode": "post_close",
   "source_brief_date": "2027-01-02",
-  "generated_at_ist": "2027-01-02T01:55:21.435598+05:30",
-  "duration_seconds": 325.5,
+  "generated_at_ist": "2027-01-02T06:10:09.052755+05:30",
+  "duration_seconds": 268.8,
   "watchlist_size": 25,
   "swing_candidates_size": 20,
   "agents": [
@@ -14,7 +14,7 @@
       "agent": "tradingview",
       "status": "ok",
       "rows": 3270,
-      "seconds": 1.1
+      "seconds": 2.0
     },
     {
       "agent": "ohlc_history",
@@ -29,7 +29,7 @@
       "cold": 469,
       "new_symbols": 52,
       "retries": 2,
-      "seconds": 265.9
+      "seconds": 212.8
     },
     {
       "agent": "earnings",
@@ -42,31 +42,31 @@
       "status": "ok",
       "rows": 5,
       "stale": 0,
-      "seconds": 0.8
+      "seconds": 0.4
     },
     {
       "agent": "sectors",
       "status": "ok",
       "rows": 10,
-      "seconds": 1.5
+      "seconds": 0.8
     },
     {
       "agent": "smartmoney",
       "status": "ok",
       "rows": 3,
-      "seconds": 4.3
+      "seconds": 5.1
     },
     {
       "agent": "options",
       "status": "ok",
       "rows": 2,
-      "seconds": 5.4
+      "seconds": 4.4
     },
     {
       "agent": "derivatives",
       "status": "ok",
       "rows": 479,
-      "seconds": 5.2
+      "seconds": 4.5
     },
     {
       "agent": "stock_options",
@@ -79,25 +79,25 @@
       "agent": "delivery",
       "status": "ok",
       "rows": 2455,
-      "seconds": 4.7
+      "seconds": 4.6
     },
     {
       "agent": "corpactions",
       "status": "ok",
       "rows": 500,
-      "seconds": 3.3
+      "seconds": 3.6
     },
     {
       "agent": "news",
       "status": "ok",
       "rows": 20,
-      "seconds": 3.9
+      "seconds": 4.1
     },
     {
       "agent": "macro",
       "status": "ok",
       "rows": 30,
-      "seconds": 4.4
+      "seconds": 3.1
     },
     {
       "agent": "relative_strength",
@@ -142,7 +142,7 @@
       "with_structure": 2944,
       "lookback": 0,
       "source": "database/ohlc",
-      "seconds": 13.0
+      "seconds": 13.2
     },
     {
       "agent": "stock_analysis",
@@ -291,6 +291,10 @@
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-02/relative_strength.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2027-01-02/relative_strength.csv"
     },
+    "report.json": {
+      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-02/report.json",
+      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2027-01-02/report.json"
+    },
     "research_pack.json": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-02/research_pack.json",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2027-01-02/research_pack.json"
@@ -330,10 +334,6 @@
     "watchlist.csv": {
       "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-02/watchlist.csv",
       "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2027-01-02/watchlist.csv"
-    },
-    "report.json": {
-      "download_url": "https://raw.githubusercontent.com/buhahemal/parkhu-ai/main/output/2027-01-02/report.json",
-      "preview_url": "https://github.com/buhahemal/parkhu-ai/blob/main/output/2027-01-02/report.json"
     }
   }
 }
