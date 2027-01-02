@@ -24,4 +24,4 @@ trade_id,symbol,company,risk_sector,date_opened,taken,entry,stop,t1,t2,t3,struct
 2026-12-30-SONACOMS,SONACOMS,Sona BLW Precision Forgings Ltd.,Producer Manufacturing,2026-12-30,,1034.0,982.26,1137.48,1189.22,1240.97,930.05,16,22,81.4,9,466.0,open,1025.3,2027-01-02,0.38,-3.38,False,False,False,2,
 2026-12-31-EICHERMOT,EICHERMOT,Eicher Motors Limited,Consumer Durables,2026-12-31,,8485.5,8148.96,9158.58,9495.12,9831.66,8040.0,17,22,85.9,1,337.0,open,8846.0,2027-01-02,5.05,-2.81,False,False,False,3,
 2026-12-31-ORIENTHOT,ORIENTHOT,Oriental Hotels Limited,Consumer Services,2026-12-31,,182.83,171.19,206.11,217.75,229.39,173.86,20,22,82.7,54,629.0,open,181.1,2027-01-02,0.37,-2.63,False,False,False,2,
-2027-01-01-BANARBEADS,BANARBEADS,Banaras Beads Limited,Consumer Durables,2027-01-01,,118.92,109.41,137.95,147.46,156.97,111.33,10,21,88.2,84,799.0,open,118.92,2027-01-02,0.91,-5.82,False,False,False,2,
+2027-01-01-BANARBEADS,BANARBEADS,Banaras Beads Limited,Consumer Durables,2027-01-01,,118.92,109.41,137.95,147.46,156.97,111.33,10,21,88.2,84,799.0,open,118.92,2027-01-02,0.91,-5.82,False,False,False,3,

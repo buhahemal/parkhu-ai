@@ -1,7 +1,7 @@
 {
   "dataset": "Parkhu Data Collector \u2014 daily output",
   "date": "2027-01-02",
-  "generated_at_ist": "2027-01-02T06:10:09.049310+05:30",
+  "generated_at_ist": "2027-01-02T18:10:33.099344+05:30",
   "description": "Data dictionary for this day's collection. Read this first: each entry says what a file is, what it's for, its source and key columns. Check report.json for per-feed status before trusting a file.",
   "files": {
     "tradingview.csv": {
